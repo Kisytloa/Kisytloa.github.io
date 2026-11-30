@@ -54,6 +54,8 @@ footer .by{color:var(--ink);font-weight:600;display:flex;flex-wrap:wrap;align-it
 .ddb #raidCur{color:var(--gold)}
 .ddb i{font-style:normal;font-size:11px;transition:transform .2s}
 .ddb[aria-expanded=true] i{transform:rotate(180deg)}
+.ddp{display:none!important}
+.ddp.open{display:grid!important}
 .ddp{position:absolute;top:calc(100% + 6px);width:min(440px,calc(100vw - 32px));background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:8px;box-shadow:0 24px 60px -20px rgba(0,0,0,.85);display:grid;gap:4px;z-index:30;max-height:min(70vh,560px);overflow:auto}
 .ddp a{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:10px 12px;border-radius:10px;text-decoration:none;color:var(--ink);border:1px solid transparent}
 .ddp a:hover,.ddp a:focus-visible{background:var(--s2);border-color:var(--line);outline:none}
@@ -328,12 +330,12 @@ const nF=id=>DATA.filter(d=>d.raid===id).length;
 const panel=document.getElementById('raidPanel'),rbtn=document.getElementById('raidBtn');
 panel.innerHTML=RAIDS.map(r=>`<a href="#raid-${esc(r.id)}" data-raid="${esc(r.id)}" style="--c:${r.color}"><img src="${esc(r.cover)}" alt=""><b>${esc(r.name)}</b><em>${nF(r.id)} fiches</em><small>${esc(r.bosses.map(b=>b.name).join(' · '))}</small></a>`).join('')
  +(CFG.upcoming?`<div class="soon"><b>${esc(CFG.upcoming.name)}</b> · bientôt</div>`:'')+`<a class="all" href="#accueil" data-allraids>Voir tous les raids sur l'accueil</a>`;
-const ddClose=()=>{panel.hidden=true;rbtn.setAttribute('aria-expanded','false')};
-const ddOpen=()=>{panel.hidden=false;rbtn.setAttribute('aria-expanded','true');const b=rbtn.getBoundingClientRect(),w=panel.offsetWidth;panel.style.left=Math.max(16,Math.min(b.left,innerWidth-w-16))+'px';const f=panel.querySelector('a');if(f)f.focus({preventScroll:true})};
-rbtn.addEventListener('click',e=>{e.stopPropagation();panel.hidden?ddOpen():ddClose()});
-document.addEventListener('click',e=>{if(!panel.hidden&&!e.target.closest('#raidPanel'))ddClose();const a=e.target.closest('[data-allraids]');if(a)setTimeout(()=>document.getElementById('raids').scrollIntoView(),60)});
+const ddClose=()=>{panel.classList.remove('open');panel.hidden=true;rbtn.setAttribute('aria-expanded','false')};
+const ddOpen=()=>{panel.classList.add('open');panel.hidden=false;rbtn.setAttribute('aria-expanded','true');const b=rbtn.getBoundingClientRect(),w=panel.offsetWidth;panel.style.left=Math.max(16,Math.min(b.left,innerWidth-w-16))+'px';const f=panel.querySelector('a');if(f)f.focus({preventScroll:true})};
+rbtn.addEventListener('click',e=>{e.stopPropagation();panel.classList.contains('open')?ddClose():ddOpen()});
+document.addEventListener('click',e=>{if(panel.classList.contains('open')&&!e.target.closest('#raidPanel'))ddClose();const a=e.target.closest('[data-allraids]');if(a)setTimeout(()=>document.getElementById('raids').scrollIntoView(),60)});
 panel.addEventListener('click',e=>{if(e.target.closest('a'))ddClose()});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden){ddClose();rbtn.focus()}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&panel.classList.contains('open')){ddClose();rbtn.focus()}});
 addEventListener('resize',ddClose);
 document.getElementById('portals').innerHTML=RAIDS.map(r=>`<article class="portal" style="--c:${r.color}" data-fx="${esc(r.fx||'storm')}">
  <img src="${esc(r.cover)}" alt=""><h3><a href="#raid-${esc(r.id)}">${esc(r.name)}</a></h3><p class="what">${esc(r.desc)}</p>
