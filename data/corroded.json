@@ -1,0 +1,605 @@
+{
+ "fiches": [
+  {
+   "boss": "klaw",
+   "kind": "atk",
+   "n": "Pluie de poison",
+   "k": "Attaque 1",
+   "hp": null,
+   "img": "c-boss-1-attaque-pluie",
+   "p": [
+    "Klawfly plante ses mandibules dans le sol puis les lève : du poison tombe sur chaque joueur. Chaque impact fait de gros dégâts et ajoute 1 stack de poison. Répartissez-vous sur la carte : deux poisons au même endroit peuvent one-shot."
+   ],
+   "tip": "Inutile de courir partout : faites de petits cercles sur place.",
+   "warn": "",
+   "vid": "Elle se bloque aussi : si vous êtes coincé ou stacké avec d'autres, bloquez-la. Les distances s'écartent plus loin dans leur zone, les CàC se répartissent autour du boss.",
+   "sim": "klaw-pluie",
+   "diag": [],
+   "anchor": "#klawfly"
+  },
+  {
+   "boss": "klaw",
+   "kind": "atk",
+   "n": "Toiles",
+   "k": "Attaque 2",
+   "hp": null,
+   "img": "c-boss-1-attaque-toile",
+   "p": [
+    "Klawfly saute sur un bord de la carte, pose une zone de poison sous lui et agrippe tous les joueurs pour les tirer dedans. Courez ou dashez dans le sens opposé."
+   ],
+   "tip": "",
+   "warn": "À partir de 50 %, une zone rouge (ni blocable ni esquivable en parfait) s'ajoute au bout de chaque fil. NE VOUS STACKEZ PAS.",
+   "vid": "",
+   "sim": "klaw-toiles",
+   "diag": [],
+   "anchor": "#klawfly"
+  },
+  {
+   "boss": "klaw",
+   "kind": "atk",
+   "n": "AoE",
+   "k": "Attaque 3",
+   "hp": null,
+   "img": "c-boss-1-attaque-aoe",
+   "p": [
+    "Une énorme AoE sur la moitié de la carte autour de lui, puis une AoE qui couvre toute la zone. Elle tue beaucoup de joueurs, surtout à distance."
+   ],
+   "tip": "",
+   "warn": "",
+   "vid": "L'esquive parfaite est facile : dashez au moment où la zone disparaît. Sinon, sortez simplement de la zone. Au CàC, bloquez.",
+   "sim": "",
+   "diag": [],
+   "anchor": "#klawfly"
+  },
+  {
+   "boss": "klaw",
+   "kind": "atk",
+   "n": "Laser",
+   "k": "Attaque 4 · après ~75 %",
+   "hp": null,
+   "img": "c-boss-1-attaque-laser",
+   "p": [
+    "Klawfly tourne sur lui-même, crache un laser devant lui puis pivote de 90°. Impossible de prévoir de quel côté."
+   ],
+   "tip": "Allez directement derrière lui : c'est aussi une bonne fenêtre de burst.",
+   "warn": "",
+   "vid": "",
+   "sim": "klaw-laser",
+   "diag": [],
+   "anchor": "#klawfly"
+  },
+  {
+   "boss": "klaw",
+   "kind": "atk",
+   "n": "Poursuite",
+   "k": "Attaque 5 · après ~75 %",
+   "hp": null,
+   "img": "c-boss-1-attaque-enterre",
+   "p": [
+    "Klawfly s'enterre et poursuit un joueur, qui kite jusqu'à ce qu'il ressorte. En sortant, il frappe directement devant et derrière lui."
+   ],
+   "tip": "Le joueur poursuivi revient au centre pour replacer le boss.",
+   "warn": "",
+   "vid": "",
+   "sim": "klaw-poursuite",
+   "diag": [],
+   "anchor": "#klawfly"
+  },
+  {
+   "boss": "blatt",
+   "kind": "atk",
+   "n": "Charge + Cône",
+   "k": "Attaque 1",
+   "hp": null,
+   "img": "c-boss-2-attaque-dash-cone",
+   "p": [
+    "Blatt charge sa cible en faisant des dégâts tout le long du chemin, puis se retourne à 180° pour un large cône."
+   ],
+   "tip": "Les CàC peuvent bloquer pendant la charge.",
+   "warn": "",
+   "vid": "",
+   "sim": "blatt-charge",
+   "diag": [],
+   "anchor": "#blatt"
+  },
+  {
+   "boss": "blatt",
+   "kind": "atk",
+   "n": "Zikel",
+   "k": "Attaque 2",
+   "hp": null,
+   "img": "c-boss-2-attaque-zikel",
+   "p": [
+    "Blatt lève la main dans une aura violette et lance 3 lignes d'attaque. Ensuite, chaque joueur entre 15 et 30 m génère une ligne de plus, dans l'axe de son personnage (devant et derrière lui)."
+   ],
+   "tip": "À distance, rapprochez-vous à moins de 15 m pendant l'attaque pour ne rien déclencher.",
+   "warn": "",
+   "vid": "Iruminati parle d'une détection entre 15 et 40 m (le guide écrit 15 à 30 m). Les CàC peuvent bloquer ces lignes, les distances non : la plupart des wipes viennent de Rôdeurs restés loin qui ont fait apparaître 4 ou 5 lignes sur le raid.",
+   "sim": "blatt-zikel",
+   "diag": [],
+   "anchor": "#blatt"
+  },
+  {
+   "boss": "blatt",
+   "kind": "atk",
+   "n": "Yeux rouges",
+   "k": "Attaque 3",
+   "hp": null,
+   "img": "c-boss-2-attaque-yeux",
+   "p": [
+    "Blatt charge son poing vers le bas puis le plante dans le sol. Deux joueurs reçoivent un œil rouge (un au CàC, un à distance) et un cercle d'attaque autour d'eux. Une fois l'impact passé, ces zones deviennent des safe zones pour l'attaque suivante."
+   ],
+   "tip": "Au CàC, collez-vous à l'œil rouge, bloquez et restez dans la safe zone. Si vous portez l'œil à distance, éloignez-vous assez des CàC pour ne pas cumuler.",
+   "warn": "",
+   "vid": "",
+   "sim": "blatt-yeux",
+   "diag": [],
+   "anchor": "#blatt"
+  },
+  {
+   "boss": "blatt",
+   "kind": "atk",
+   "n": "Cross + Grab",
+   "k": "Attaque 4",
+   "hp": null,
+   "img": "c-boss-2-attaque-double-grab",
+   "p": [
+    "Blatt dash sur un joueur à distance et frappe en croix. Il cible ensuite un autre joueur à distance avec une large attaque très puissante qui attire les joueurs à son CàC."
+   ],
+   "tip": "",
+   "warn": "",
+   "vid": "",
+   "sim": "",
+   "diag": [],
+   "anchor": "#blatt"
+  },
+  {
+   "boss": "blatt",
+   "kind": "atk",
+   "n": "Cercles + Draupnir",
+   "k": "Attaque · après la 1re mécanique",
+   "hp": null,
+   "img": "c-vid-blatt-cercles",
+   "p": [
+    "Deux joueurs reçoivent un grand cercle marqué. Si quelqu'un d'autre se trouve dans votre cercle, il meurt. Séparez-vous et allez le plus loin possible : une vague type Draupnir part ensuite de ces deux joueurs, à sauter."
+   ],
+   "tip": "",
+   "warn": "",
+   "vid": "Attaque absente du texte du guide, montrée dans la vidéo vers 26:20.",
+   "sim": "",
+   "diag": [],
+   "anchor": "#blatt"
+  },
+  {
+   "boss": "blatt",
+   "kind": "atk",
+   "n": "In Out",
+   "k": "Attaque 5 · après la 1re mécanique",
+   "hp": null,
+   "img": "c-boss-2-attaque-in-out",
+   "p": [
+    "4 cercles partent de loin et se rapprochent du boss. Touché, vous êtes attrapé au CàC. À la fin, les joueurs au débuff violet font tomber une météorite sur eux."
+   ],
+   "tip": "Attendez que le cercle juste à l'extérieur de vous explose, puis dashez dehors.",
+   "warn": "",
+   "vid": "Iruminati préfère rentrer directement au CàC du boss : de là, la dernière AoE est plus facile à esquiver, avec un petit dash dehors quand elle explose.",
+   "sim": "blatt-inout",
+   "diag": [],
+   "anchor": "#blatt"
+  },
+  {
+   "boss": "barg",
+   "kind": "atk",
+   "n": "AoE ×3",
+   "k": "Attaque 1",
+   "hp": null,
+   "img": "c-boss-3-attaque-1-aoe",
+   "p": [
+    "Trois frappes circulaires : la 1re au corps à corps, la 2e au corps à corps mais plus large, la 3e à distance avec une safe zone au CàC et très loin."
+   ],
+   "tip": "",
+   "warn": "",
+   "vid": "",
+   "sim": "barg-aoe",
+   "diag": [],
+   "anchor": "#bargott"
+  },
+  {
+   "boss": "barg",
+   "kind": "atk",
+   "n": "Zone de feu + Split Damage",
+   "k": "Attaque 2",
+   "hp": null,
+   "img": "c-boss-3-attaque-2-zone-de-feu-sink",
+   "p": [
+    "Zone de feu : Bargott se téléporte au centre et envoie une vague de feu à sauter. Collez-vous ensuite au mur pour poser vos 3 zones de feu loin de l'arène, puis revenez vite sur le boss. Split Damage : 3 frappes, à gauche du boss (sa main droite), de l'autre côté, puis au centre. Un maximum de joueurs dans chaque zone pour partager les dégâts. Le joueur le plus loin se fait attraper : évitez que ce soit un Clerc."
+   ],
+   "tip": "Après l'attaque, 3 joueurs ont une aura rouge : ils peuvent marcher sur une zone de feu mal placée pour l'effacer (ça fait mal).",
+   "warn": "Quand l'attaque revient, le Draupnir fait exploser les zones déjà posées : placez les nouvelles sur un autre bord, ou restez un peu à l'écart de ce mur.",
+   "vid": "Deux façons de poser le feu : 1) en deux groupes (marqueurs étoile et lune) à gauche et à droite du boss, zones autour de lui, pour continuer de taper ; 2) tout le monde collé au mur du spawn, les zones restent au bord pour le reste du combat. Iruminati fait l'inverse du guide pour le grab : un Clerc se met exprès le plus loin, se fait attraper, reçoit l'aura de « lucioles » et court dans les zones de feu pour les effacer. Évitez aussi que les Assassins dashent sur Bargott : ça le fait tourner.",
+   "sim": "barg-feu",
+   "diag": [
+    [
+     "c-feu",
+     "Zone de feu posée au mur"
+    ]
+   ],
+   "anchor": "#bargott"
+  },
+  {
+   "boss": "barg",
+   "kind": "atk",
+   "n": "Roulades",
+   "k": "Attaque 3",
+   "hp": null,
+   "img": "c-boss-3-attaque-3-roulade",
+   "p": [
+    "Deux roulades : la 1re vers le joueur le plus éloigné, la 2e vers le plus proche. Ensuite viennent soit les trous noirs, soit le shotgun."
+   ],
+   "tip": "Avec un bon timing, la roulade se bloque.",
+   "warn": "",
+   "vid": "",
+   "sim": "barg-roulades",
+   "diag": [],
+   "anchor": "#bargott"
+  },
+  {
+   "boss": "barg",
+   "kind": "atk",
+   "n": "Laser",
+   "k": "Attaque 4",
+   "hp": null,
+   "img": "c-boss-3-attaque-4-laser",
+   "p": [
+    "Bargott se tape le ventre plusieurs fois, puis tire un laser très puissant en balayant 180° d'un côté ou de l'autre."
+   ],
+   "tip": "",
+   "warn": "",
+   "vid": "Il one-shot presque. Il se bloque ; l'esquive parfaite marcherait aussi (Iruminati n'en est pas sûr).",
+   "sim": "barg-laser",
+   "diag": [],
+   "anchor": "#bargott"
+  },
+  {
+   "boss": "barg",
+   "kind": "atk",
+   "n": "Blind + Orbes",
+   "k": "Attaque 5",
+   "hp": null,
+   "img": "c-boss-3-attaque-5-blind-orbes",
+   "p": [
+    "Le gantelet prend une aura bleue : Bargott saute et fait exploser une bombe aveuglante. Tournez le dos à Bargott pour éviter l'aveuglement. Ensuite, une volée d'orbes qui s'esquive facilement en courant vers la gauche."
+   ],
+   "tip": "L'aveuglement est faible : vous verrez assez pour esquiver les orbes.",
+   "warn": "",
+   "vid": "",
+   "sim": "barg-blind",
+   "diag": [],
+   "anchor": "#bargott"
+  },
+  {
+   "boss": "barg",
+   "kind": "atk",
+   "n": "Épées + Bombes",
+   "k": "Attaque 6",
+   "hp": null,
+   "img": "c-boss-3-attaque-6-epee-bombes",
+   "p": [
+    "Des joueurs ont une zone rouge qui fait tourner des épées autour d'eux. Allez sur les bombes de la carte pour les retirer. Un joueur touché par une épée est projeté et prend des dégâts. Après l'enrage, des bombes noires aveuglantes apparaissent aussi : évitez-les."
+   ],
+   "tip": "Avec une zone sur vous, bougez doucement au début pour ne toucher personne.",
+   "warn": "Toucher un joueur déjà au bord de l'arène peut le projeter dehors : il ne pourra plus revenir.",
+   "vid": "Quand la zone apparaît, arrêtez-vous, laissez les autres bouger, puis allez droit sur votre bombe. Deux épées qui se touchent disparaissent toutes les deux : la bombe n'est alors plus retirée.",
+   "sim": "",
+   "diag": [],
+   "anchor": "#bargott"
+  },
+  {
+   "boss": "barg",
+   "kind": "atk",
+   "n": "Trous noirs",
+   "k": "Attaque 7",
+   "hp": null,
+   "img": "c-boss-3-attaque-7-trous-noirs",
+   "p": [
+    "Bargott charge une attaque au ventre puis fait apparaître 2 trous noirs qui restent assez longtemps. Ils font des dégâts, attirent et ralentissent."
+   ],
+   "tip": "",
+   "warn": "",
+   "vid": "",
+   "sim": "",
+   "diag": [],
+   "anchor": "#bargott"
+  },
+  {
+   "boss": "klaw",
+   "kind": "mech",
+   "n": "Les pierres",
+   "k": "Mécanique",
+   "hp": "~80 / 20 %",
+   "hp2": "",
+   "img": "c-boss-1-mecanique-callioux",
+   "p": [
+    "Klawfly invoque des pierres et numérote 4 joueurs (numéros au-dessus de la tête). Il saute ensuite sur eux dans l'ordre.",
+    "Les joueurs numérotés se placent sur les pierres pour les casser. Objectif : casser les pierres mais en garder UNE en vie.",
+    "Le boss cast ensuite une AoE one-shot : tout le monde se cache derrière la pierre restante."
+   ],
+   "ol": [],
+   "tip": "Une pierre non détruite laisse une zone de poison pour le reste du combat. Quand l'AoE passe, la pierre derrière laquelle vous êtes explose : partez très vite. Vous pouvez sortir environ 1,5 s avant la fin du cast.",
+   "warn": "",
+   "vid": "",
+   "sim": "klaw-pierres",
+   "diag": [],
+   "anchor": "#m-klaw-0"
+  },
+  {
+   "boss": "klaw",
+   "kind": "mech",
+   "n": "Les orbes",
+   "k": "Mécanique",
+   "hp": "~50 %",
+   "hp2": "",
+   "img": "c-boss-1-mecanique-orbes",
+   "p": [
+    "Klawfly se téléporte au milieu et fait apparaître des orbes autour de lui. Prenez le placement en losange.",
+    "Les orbes se prennent dans l'ordre fixé au début du donjon avec les marqueurs. Une fois une orbe prise, les autres passent en orange : attendez qu'elles redeviennent violettes. Deux orbes prises en même temps infligent de lourds dégâts au raid."
+   ],
+   "ol": [],
+   "tip": "Les premiers numéros (1, 2, 3…) peuvent prendre les dernières orbes si d'autres joueurs sont morts.",
+   "warn": "La pluie de poison continue pendant la mécanique : la survie d'abord. Une orbe qui touche le mur extérieur = WIPE. S'il reste 2 orbes près du mur, mieux vaut les prendre et encaisser.",
+   "vid": "Prendre une orbe ORANGE déclenche une explosion sur toute la carte qui retire 80 % des PV de chacun, en dégâts fixes : la résistance n'y change rien.",
+   "sim": "klaw-orbes",
+   "diag": [
+    [
+     "c-placement-boss-1",
+     "Placement en losange 1 à 8"
+    ]
+   ],
+   "anchor": "#m-klaw-1"
+  },
+  {
+   "boss": "blatt",
+   "kind": "mech",
+   "n": "Tentacules",
+   "k": "Mécanique",
+   "hp": "~75 / 20 %",
+   "hp2": "",
+   "img": "c-boss-2-mecanique-tentacules",
+   "p": [
+    "Blatt revient au milieu avec une attaque en croix, puis des tentacules rouges et violettes apparaissent autour de lui. Gardez le placement d'avant combat.",
+    "Exemple : « Red blood bursts forth… » → d'abord les tentacules ROUGES, puis les VIOLETTES."
+   ],
+   "ol": [
+    "Le boss fait une voiceline : son PREMIER mot est une couleur. Retenez-la.",
+    "Il lance un projectile sur tous les joueurs : esquivez (restez assez loin pour que ce soit plus facile).",
+    "Prenez au sol une tentacule de la couleur annoncée : vous survivez à l'AoE one-shot.",
+    "Le boss relance le projectile.",
+    "Prenez la tentacule de l'autre couleur."
+   ],
+   "tip": "Si une tentacule apparaît sur vous et vous donne la mauvaise couleur, prenez volontairement le projectile pour retirer le buff. Le boss annonce le moment du projectile : regardez-le.",
+   "warn": "Le projectile peut casser les tentacules au sol. Utile s'il en reste trop parce que des joueurs sont morts.",
+   "vid": "Méthode d'Iruminati : placez-vous sur votre marqueur, entre une zone rouge et une violette (elles alternent sur deux cercles). Quand la jauge autour du boss est pleine, le missile se verrouille et part : dashez à ce moment dans la zone de votre couleur. Prendre la couleur avant le missile est risqué : s'il vous touche, vous perdez le buff et l'AoE vous tue. Les zones en trop peuvent être effacées en faisant passer exprès le missile dessus.<br><br>Les zones restantes deviennent des tentacules. Stade 1 (au sol) : entrez dedans pour la retirer, une orbe apparaît au-dessus de votre tête ; n'en prenez pas une autre tant que vous l'avez (gros dégâts). Stade 2 (sortie de terre) : y entrer vous immobilise, vos alliés doivent taper pour vous libérer. Retirez surtout celles posées sur les marqueurs.",
+   "sim": "blatt-tentacules",
+   "diag": [
+    [
+     "c-1-1",
+     "Exemple de voiceline : « Red blood… »"
+    ],
+    [
+     "c-1",
+     "Le boss annonce le projectile"
+    ]
+   ],
+   "anchor": "#m-blatt-0"
+  },
+  {
+   "boss": "blatt",
+   "kind": "mech",
+   "n": "Zone bleue",
+   "k": "Mécanique",
+   "hp": "~50 %",
+   "hp2": "~30 % dans la vidéo",
+   "img": "c-boss-2-mecanique-zones-bleus",
+   "p": [
+    "Blatt revient au centre avec une attaque CROSS. Reprenez le placement initial. Des zones bleues apparaissent avec un monstre au milieu. Deux fois de suite :",
+    "Le boss cast ensuite une attaque : le monstre du cercle doit mourir à 2 secondes ou moins de la fin du timer pour donner l'invulnérabilité pendant l'AoE."
+   ],
+   "ol": [
+    "Chaque joueur se met sur le bord extérieur de son cercle bleu.",
+    "Quand l'attaque du boss part, rentrez vers l'intérieur pour l'esquiver.",
+    "Placez-vous devant le monstre pour absorber le projectile du boss."
+   ],
+   "tip": "C'est le joueur avec le moins de PV qui absorbe le projectile : il remonte full vie. Le boss annonce ses attaques : regardez-le.",
+   "warn": "Tapez régulièrement le monstre pour le garder bas (5 à 10 stacks de vie, environ 20 %), afin de le tuer facilement au bon moment.",
+   "vid": "Si le missile touche le monstre, il lui rend 50 % de ses PV ; s'il dépasse 100 %, il explose sur toute la carte. Ses PV se comptent en nombre de coups, pas en dégâts. La protection dure très peu : ne tuez pas le monstre trop tôt. Ensuite, de grandes tentacules frappent les joueurs les plus proches de chaque côté de la carte, et une variante du Draupnir demande de partager une petite zone : souvent, on laisse mourir la cible et on la relève.",
+   "sim": "blatt-zones",
+   "diag": [
+    [
+     "c-placement-boss-2-1",
+     "Étape 1 : rentrer · étape 2 : devant le monstre"
+    ],
+    [
+     "c-4",
+     "La barre de cast de l'AoE"
+    ]
+   ],
+   "anchor": "#m-blatt-1"
+  },
+  {
+   "boss": "barg",
+   "kind": "mech",
+   "n": "Les bombes",
+   "k": "Mécanique",
+   "hp": "~80 / 25 %",
+   "hp2": "",
+   "img": "c-boss-3-mecanic-1-bombes",
+   "p": [
+    "Bargott disparaît et revient au centre. 8 joueurs reçoivent un numéro et des bombes apparaissent un peu partout. Il roule sur les joueurs dans l'ordre : il faut le faire rouler sur toutes les bombes.",
+    "Il existe 3 dispositions de bombes, mais des placements fixes marchent pour toutes.",
+    "Dès le début : tout le monde rush DEVANT le boss, lit son numéro, puis prend sa place."
+   ],
+   "ol": [],
+   "tip": "Les numéros éloignés (6, 7, 8) peuvent taper un peu le boss avant d'aller en place.",
+   "warn": "Si un joueur meurt pendant l'attribution, le boss roule vers le joueur le plus proche à sa place, et fait une roulade de plus à la fin sur le 8. Mieux vaut le faire rouler vers le centre pour le replacer.",
+   "vid": "Le 1 doit être rapide : restez au CàC avant la mécanique. Les classes qui bloquent peuvent bloquer la roulade. Si le 8 meurt, le 7 dash vers la position du 8 au moment où Bargott roule sur lui, pour que la roulade passe quand même sur la bombe du 8. Bargott roule deux fois sur le 8 : le 8 dash vers l'intérieur, en diagonale, pour que le boss finisse au milieu et pas au bord du vide.",
+   "sim": "barg-bombes",
+   "diag": [
+    [
+     "c-3-placmeents",
+     "Les 3 dispositions de bombes"
+    ],
+    [
+     "c-148",
+     "Placement 1-4-8"
+    ],
+    [
+     "c-184",
+     "Placement 1-8-4"
+    ]
+   ],
+   "anchor": "#m-barg-0"
+  },
+  {
+   "boss": "barg",
+   "kind": "mech",
+   "n": "La plateforme",
+   "k": "Mécanique",
+   "hp": "~50 %",
+   "hp2": "",
+   "img": "c-boss-3-mecanique-2-50",
+   "p": [
+    "Bargott se téléporte sur la plateforme derrière l'arène, attire tous les joueurs et tire des shotguns en continu.",
+    "Des bombes sont posées au hasard. Ramassez-en une (touche action), revenez au bord de l'arène face au boss, ciblez-le et appuyez sur la touche action pour la lui lancer. Il en faut 8."
+   ],
+   "ol": [],
+   "tip": "Les Clercs restent près de la zone du boss pour dissiper les brûlures et soigner. Les DPS vont chercher les bombes les plus éloignées.",
+   "warn": "Les marteaux continuent de tomber et il y a aussi des zones de poison. Vous avez le temps : la survie d'abord. Mourir avec une bombe en main la fait perdre.",
+   "vid": "",
+   "sim": "barg-plateforme",
+   "diag": [],
+   "anchor": "#m-barg-1"
+  }
+ ],
+ "quiz": [
+  {
+   "boss": "klaw",
+   "ref": "Les orbes",
+   "q": "Klawfly, orbes : quand prendre l'orbe suivante ?",
+   "opts": [
+    "Quand elles redeviennent violettes",
+    "Dès qu'elles passent en orange",
+    "Toutes en même temps",
+    "Quand elles touchent le mur"
+   ],
+   "why": "Une orbe orange déclenche 80 % des PV de dégâts sur tout le raid."
+  },
+  {
+   "boss": "klaw",
+   "ref": "Les orbes",
+   "q": "Klawfly : une orbe touche le mur extérieur ?",
+   "opts": [
+    "Wipe",
+    "Rien",
+    "Une flaque de poison",
+    "Le boss est étourdi"
+   ],
+   "why": "S'il reste 2 orbes près du mur, mieux vaut les prendre et encaisser."
+  },
+  {
+   "boss": "klaw",
+   "ref": "Les pierres",
+   "q": "Klawfly, Les pierres : combien de pierres garder ?",
+   "opts": [
+    "Une, pour se cacher derrière",
+    "Aucune",
+    "Deux",
+    "Toutes"
+   ],
+   "why": "Le boss lance ensuite une AoE one-shot : tout le monde derrière la dernière pierre."
+  },
+  {
+   "boss": "klaw",
+   "ref": "Laser",
+   "q": "Klawfly, Laser : où aller ?",
+   "opts": [
+    "Derrière le boss",
+    "Devant lui",
+    "Toujours à sa gauche",
+    "Au bord de la carte"
+   ],
+   "why": "Il tourne de 90° d'un côté imprévisible. Derrière, c'est safe et c'est une fenêtre de burst."
+  },
+  {
+   "boss": "blatt",
+   "ref": "Zikel",
+   "q": "Blatt, Zikel : que font les joueurs à distance ?",
+   "opts": [
+    "Se rapprocher à moins de 15 m",
+    "S'éloigner à plus de 30 m",
+    "Rester à 20 m",
+    "Rien de spécial"
+   ],
+   "why": "Entre 15 et 30 m (40 m selon la vidéo), chacun génère une ligne en plus."
+  },
+  {
+   "boss": "blatt",
+   "ref": "Tentacules",
+   "q": "Blatt, tentacules : quelle couleur prendre d'abord ?",
+   "opts": [
+    "Celle du premier mot de la voiceline",
+    "Toujours le rouge",
+    "La plus proche",
+    "Celle du dernier mot"
+   ],
+   "why": "« Red blood… » : d'abord le rouge, puis le violet."
+  },
+  {
+   "boss": "blatt",
+   "ref": "Zone bleue",
+   "q": "Blatt, Zone bleue : quand tuer le monstre ?",
+   "opts": [
+    "À 2 secondes ou moins de la fin du cast",
+    "Le plus tôt possible",
+    "Dès le début de la mécanique",
+    "Jamais"
+   ],
+   "why": "Sa mort donne l'invulnérabilité pendant l'AoE, mais elle dure peu."
+  },
+  {
+   "boss": "barg",
+   "ref": "Blind + Orbes",
+   "q": "Bargott, Blind : comment éviter l'aveuglement ?",
+   "opts": [
+    "Tourner le dos à Bargott",
+    "Le regarder",
+    "Sauter",
+    "Bloquer"
+   ],
+   "why": "Ensuite, la volée d'orbes s'esquive en courant vers la gauche."
+  },
+  {
+   "boss": "barg",
+   "ref": "Les bombes",
+   "q": "Bargott, Les bombes : que faire au tout début ?",
+   "opts": [
+    "Rush devant le boss pour lire son numéro",
+    "Aller directement dans un coin",
+    "S'éloigner du boss",
+    "Attendre au spawn"
+   ],
+   "why": "Puis chacun prend sa case (placement 1-4-8 ou 1-8-4)."
+  },
+  {
+   "boss": "barg",
+   "ref": "La plateforme",
+   "q": "Bargott à 50 % : combien de bombes faut-il lui lancer ?",
+   "opts": [
+    "8",
+    "4",
+    "10",
+    "Une par joueur vivant"
+   ],
+   "why": "Ramassez une bombe, revenez au bord face au boss, ciblez-le et lancez-la."
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "raids": [
+  {
+   "id": "ludra",
+   "file": "ludra.json",
+   "name": "Sanctuaire de Ludra",
+   "short": "Ludra",
+   "color": "#a35cff",
+   "fx": "storm",
+   "site": "https://kisytloa.github.io/LudraAion2/",
+   "cheat": "https://kisytloa.github.io/LudraAion2/cheatsheet/",
+   "cover": "img/l-cover.webp",
+   "desc": "Premier raid. Rahu et Ketu en deux groupes de 5, puis Ludra à 10 en deux phases.",
+   "facts": [
+    "10 joueurs",
+    "GS 2 700",
+    "4 combats"
+   ],
+   "bosses": [
+    {
+     "id": "rahu",
+     "name": "Rahu",
+     "color": "#ff8d6b",
+     "sub": "Mini-boss · 5 j."
+    },
+    {
+     "id": "ketu",
+     "name": "Ketu",
+     "color": "#6fbaff",
+     "sub": "Mini-boss · 5 j."
+    },
+    {
+     "id": "p1",
+     "name": "Ludra · P1",
+     "color": "#b98cff",
+     "sub": "100 → 50 %"
+    },
+    {
+     "id": "p2",
+     "name": "Ludra · P2",
+     "color": "#e6c27c",
+     "sub": "50 → 0 %"
+    }
+   ],
+   "fights": [
+    {
+     "id": "rahu",
+     "name": "Rahu",
+     "color": "#ff8d6b",
+     "bosses": [
+      "rahu"
+     ],
+     "states": []
+    },
+    {
+     "id": "ketu",
+     "name": "Ketu",
+     "color": "#6fbaff",
+     "bosses": [
+      "ketu"
+     ],
+     "states": [
+      {
+       "hp": 19,
+       "title": "Rage",
+       "text": "Lasers deux fois de suite et AoE en continu jusqu'à la fin."
+      }
+     ]
+    },
+    {
+     "id": "ludra",
+     "name": "Ludra · P1 + P2",
+     "color": "#b98cff",
+     "bosses": [
+      "p1",
+      "p2"
+     ],
+     "states": [
+      {
+       "hp": 49.5,
+       "title": "Phase 2",
+       "text": "Nouvelles attaques et placements fixes : bleus à gauche, rouges à droite."
+      },
+      {
+       "hp": 24,
+       "title": "Enragé",
+       "text": "Après le stagger du Shugo 2, Ludra attaque beaucoup plus."
+      }
+     ],
+     "split": 50,
+     "extra": [
+      {
+       "hp": 45,
+       "boss": "p2",
+       "ref": "Les orbes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cor",
+   "file": "corroded.json",
+   "name": "Corroded Decontamination Facility",
+   "short": "Corroded",
+   "color": "#9be15d",
+   "fx": "toxic",
+   "site": "https://kisytloa.github.io/CorrodedAion2/",
+   "cover": "img/c-cover.webp",
+   "desc": "Deuxième raid, en événementiel. Poison, sang noir et brûlures : Klawfly, Blatt puis Bargott.",
+   "facts": [
+    "10 joueurs",
+    "Stats normalisées",
+    "3 boss"
+   ],
+   "bosses": [
+    {
+     "id": "klaw",
+     "name": "Klawfly",
+     "color": "#9be15d",
+     "sub": "Boss 1 · poison"
+    },
+    {
+     "id": "blatt",
+     "name": "Blatt",
+     "color": "#ff6a7a",
+     "sub": "Boss 2 · saignement"
+    },
+    {
+     "id": "barg",
+     "name": "Bargott",
+     "color": "#ff9a4a",
+     "sub": "Final · brûlures"
+    }
+   ],
+   "fights": [
+    {
+     "id": "klaw",
+     "name": "Klawfly",
+     "color": "#9be15d",
+     "bosses": [
+      "klaw"
+     ],
+     "states": [
+      {
+       "hp": 49.5,
+       "title": "Enragé",
+       "text": "Pluie de poison passive sur toute la carte, et de petits adds."
+      }
+     ]
+    },
+    {
+     "id": "blatt",
+     "name": "Blatt",
+     "color": "#ff6a7a",
+     "bosses": [
+      "blatt"
+     ],
+     "states": []
+    },
+    {
+     "id": "barg",
+     "name": "Bargott",
+     "color": "#ff9a4a",
+     "bosses": [
+      "barg"
+     ],
+     "states": [
+      {
+       "hp": 79,
+       "title": "Marteaux",
+       "text": "Des marteaux non blocables tombent sur les cases jusqu'à la fin."
+      },
+      {
+       "hp": 49.5,
+       "title": "Enflammé",
+       "text": "Attaques plus rapides et plus fortes."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "upcoming": {
+  "name": "Prochain raid",
+  "text": "Le prochain raid d'Aion 2 sera ajouté ici dès sa sortie, avec son guide complet."
+ }
+}

@@ -1,0 +1,788 @@
+{
+ "fiches": [
+  {
+   "boss": "rahu",
+   "kind": "atk",
+   "n": "Cross",
+   "k": "Attaque 1",
+   "hp": null,
+   "img": "l-rahu-attaque-cross",
+   "p": [
+    "Une première croix sur les points cardinaux du boss, puis une seconde sur les diagonales."
+   ],
+   "tip": "Commence dans une diagonale : la 1re croix ne te touche pas et la 2e s'esquive facilement.",
+   "warn": "",
+   "vid": "",
+   "sim": "rahu-cross",
+   "diag": [],
+   "anchor": "#rahu"
+  },
+  {
+   "boss": "rahu",
+   "kind": "atk",
+   "n": "4 Cercles",
+   "k": "Attaque 2",
+   "hp": null,
+   "img": "l-rahu-attaque-4-cercles",
+   "p": [
+    "Rahu prend son épée à deux mains et frappe 4 cercles successifs, en partant du corps à corps."
+   ],
+   "tip": "Mieux vaut encaisser un cercle que d'essayer d'esquiver et d'en prendre deux.",
+   "warn": "",
+   "vid": "",
+   "sim": "rahu-cercles",
+   "diag": [],
+   "anchor": "#rahu"
+  },
+  {
+   "boss": "rahu",
+   "kind": "atk",
+   "n": "Stack rouge",
+   "k": "Attaque 3",
+   "hp": null,
+   "img": "l-rahu-attaque-stack",
+   "p": [
+    "Des cercles rouges apparaissent autour des joueurs avec une safe zone au centre. Ensuite part une vague type Draupnir, à sauter."
+   ],
+   "tip": "Mettez un marqueur sur un joueur (le tank en général) : tout le monde se stack dessus.",
+   "warn": "",
+   "vid": "",
+   "sim": "rahu-stack",
+   "diag": [],
+   "anchor": "#rahu"
+  },
+  {
+   "boss": "ketu",
+   "kind": "atk",
+   "n": "Faux",
+   "k": "Attaque 1",
+   "hp": null,
+   "img": null,
+   "p": [
+    "Ketu frappe dans son dos avec sa faux, sur 180°."
+   ],
+   "tip": "",
+   "warn": "",
+   "vid": "",
+   "sim": "",
+   "diag": [],
+   "anchor": "#ketu"
+  },
+  {
+   "boss": "ketu",
+   "kind": "atk",
+   "n": "Draupnir",
+   "k": "Attaque 2",
+   "hp": null,
+   "img": "l-ketu-attaque-draupnir",
+   "p": [
+    "Ketu dash sur un bord de la carte et vise un joueur marqué d'un œil rouge. Quand il retire son arme du sol, une vague part : il faut sauter par-dessus."
+   ],
+   "tip": "Un CàC ciblé peut bloquer l'attaque : la vague est alors annulée (2e clip).",
+   "warn": "Prendre la vague donne quelques secondes de débuff de résistance, souvent mortel.",
+   "vid": "",
+   "sim": "ketu-draupnir",
+   "diag": [],
+   "anchor": "#ketu"
+  },
+  {
+   "boss": "ketu",
+   "kind": "atk",
+   "n": "Faux rouges",
+   "k": "Attaque 3",
+   "hp": null,
+   "img": "l-ketu-attaque-faux-rouges",
+   "p": [
+    "Deux attaques rouges d'affilée, une à gauche puis une à droite. Rouges = ni esquive (même parfaite) ni blocage possibles."
+   ],
+   "tip": "Reste près du boss : elles t'évitent facilement.",
+   "warn": "",
+   "vid": "",
+   "sim": "ketu-faux-rouges",
+   "diag": [],
+   "anchor": "#ketu"
+  },
+  {
+   "boss": "ketu",
+   "kind": "atk",
+   "n": "Orbes",
+   "k": "Attaque 4",
+   "hp": null,
+   "img": "l-ketu-attaque-shugo",
+   "p": [
+    "Après une réplique du boss, deux orbes apparaissent au hasard sur la carte. Va au pied d'une orbe et saute pour la récupérer."
+   ],
+   "tip": "",
+   "warn": "",
+   "vid": "",
+   "sim": "",
+   "diag": [],
+   "anchor": "#ketu"
+  },
+  {
+   "boss": "ketu",
+   "kind": "atk",
+   "n": "Les faux",
+   "k": "Attaque 5",
+   "hp": null,
+   "img": "l-ketu-attaque-faux-guidees",
+   "p": [
+    "Des faux apparaissent sur les joueurs, à distance du boss. Pas dangereuses seules, mais mortelles si une autre mécanique tombe en même temps."
+   ],
+   "tip": "Tue d'abord les faux qui te suivent, puis suis le Clerc.",
+   "warn": "",
+   "vid": "",
+   "sim": "",
+   "diag": [],
+   "anchor": "#ketu"
+  },
+  {
+   "boss": "ketu",
+   "kind": "atk",
+   "n": "Lasers",
+   "k": "Attaque 6",
+   "hp": null,
+   "img": "l-ketu-attaque-laser",
+   "p": [
+    "Ketu fait tourner sa faux d'un côté : des lasers arrivent de ce côté, et il frappe en plus dans les 8 directions principales."
+   ],
+   "tip": "Mets ta caméra parallèle aux lasers. Derrière le boss, c'est généralement safe.",
+   "warn": "",
+   "vid": "",
+   "sim": "ketu-lasers",
+   "diag": [],
+   "anchor": "#ketu"
+  },
+  {
+   "boss": "ketu",
+   "kind": "atk",
+   "n": "Les yeux",
+   "k": "Attaque 7",
+   "hp": null,
+   "img": "l-ketu-attaque-yeux",
+   "p": [
+    "Seulement après la 2e mécanique. Ketu disparaît et 3 yeux apparaissent l'un après l'autre. Œil rouge : le regarder. Œil bleu : lui tourner le dos. Jamais 3 fois la même couleur (R/B/R ou B/R/B). À la fin, cours à l'endroit où était le boss : c'est la safe zone."
+   ],
+   "tip": "En difficulté ? Ne gère qu'une couleur : sur B/R/B, tourne le dos à tout et encaisse seulement le rouge.",
+   "warn": "",
+   "vid": "",
+   "sim": "ketu-yeux",
+   "diag": [],
+   "anchor": "#ketu"
+  },
+  {
+   "boss": "p1",
+   "kind": "atk",
+   "n": "Cône",
+   "k": "Attaque 1",
+   "hp": null,
+   "img": "l-ludra-phase-1-attaque-cone",
+   "p": [
+    "Un large cône de dégâts sur la cible du boss. On l'esquive en allant sur le côté."
+   ],
+   "tip": "",
+   "warn": "",
+   "vid": "",
+   "sim": "",
+   "diag": [],
+   "anchor": "#ludra1"
+  },
+  {
+   "boss": "p1",
+   "kind": "atk",
+   "n": "Laser",
+   "k": "Attaque 2",
+   "hp": null,
+   "img": "l-ludra-phase-1-attaque-laser",
+   "p": [
+    "Rare, seulement si vous manquez de dégâts. Ludra charge un laser sur sa cible, puis tire en restant immobile ou en tournant."
+   ],
+   "tip": "",
+   "warn": "",
+   "vid": "",
+   "sim": "",
+   "diag": [],
+   "anchor": "#ludra1"
+  },
+  {
+   "boss": "p1",
+   "kind": "atk",
+   "n": "Draupnir",
+   "k": "Attaque 3",
+   "hp": null,
+   "img": "l-ludra-phase-1-attaque-draupnir",
+   "p": [
+    "Ludra se lève et frappe le sol avec ses deux pattes. Chaque patte envoie une vague à sauter."
+   ],
+   "tip": "Du côté de la 2e patte, un seul saut passe les deux vagues. De l'autre côté, il faut sauter deux fois.",
+   "warn": "",
+   "vid": "",
+   "sim": "ludra-draupnir",
+   "diag": [],
+   "anchor": "#ludra1"
+  },
+  {
+   "boss": "p1",
+   "kind": "atk",
+   "n": "Météorites",
+   "k": "Attaque 4",
+   "hp": null,
+   "img": "l-ludra-phase-1-attaque-meteorites",
+   "p": [
+    "Ludra s'envole et des météorites tombent sur la carte. On les esquive en courant ou on les bloque."
+   ],
+   "tip": "",
+   "warn": "",
+   "vid": "",
+   "sim": "",
+   "diag": [],
+   "anchor": "#ludra1"
+  },
+  {
+   "boss": "p2",
+   "kind": "atk",
+   "n": "Draupnir",
+   "k": "Attaque 1",
+   "hp": null,
+   "img": "l-ludra-phase-2-attaque-draupnir",
+   "p": [
+    "Même principe qu'en phase 1, avec en plus des AoE au corps à corps."
+   ],
+   "tip": "",
+   "warn": "",
+   "vid": "",
+   "sim": "",
+   "diag": [],
+   "anchor": "#ludra2"
+  },
+  {
+   "boss": "p2",
+   "kind": "atk",
+   "n": "Zikel",
+   "k": "Attaque 2",
+   "hp": null,
+   "img": "l-ludra-phase-2-attaque-zikel",
+   "p": [
+    "Ludra s'envole loin de l'arène. Il montre une zone, elle explose puis devient une safe zone qui protège des lasers. 4 étapes, toujours aux mêmes endroits : lasers depuis le bas, la gauche, la droite puis le haut. Groupe bleu à gauche, groupe rouge à droite, puis chacun tourne autour du centre d'un Zikel à l'autre."
+   ],
+   "tip": "Tu as le temps : inutile d'entrer dans le Zikel trop tôt.",
+   "warn": "",
+   "vid": "",
+   "sim": "ludra-zikel",
+   "diag": [
+    [
+     "l-ludra-zikel",
+     "Zikel : les 4 étapes sur une image"
+    ],
+    [
+     "l-ludra-zikel-anim",
+     "Zikel animé"
+    ]
+   ],
+   "anchor": "#ludra2"
+  },
+  {
+   "boss": "p2",
+   "kind": "atk",
+   "n": "Laser",
+   "k": "Attaque 3",
+   "hp": null,
+   "img": "l-ludra-phase-2-attaque-laser",
+   "p": [
+    "Seulement si vous manquez de dégâts. Laser fixe ou qui tourne."
+   ],
+   "tip": "En dernier recours, on peut dash à travers le laser.",
+   "warn": "",
+   "vid": "",
+   "sim": "",
+   "diag": [],
+   "anchor": "#ludra2"
+  },
+  {
+   "boss": "p2",
+   "kind": "atk",
+   "n": "Éclairs ×2",
+   "k": "Attaque 4",
+   "hp": null,
+   "img": "l-ludra-phase-2-attaque-eclairs-x2",
+   "p": [
+    "Ludra penche la tête d'un côté puis frappe de l'autre. Des éclairs tombent deux fois de suite sur les joueurs. À esquiver absolument, les CàC peuvent bloquer."
+   ],
+   "tip": "Les éclairs visent ta position d'il y a quelques frames : bouge juste après l'animation et tu es dehors.",
+   "warn": "",
+   "vid": "",
+   "sim": "",
+   "diag": [],
+   "anchor": "#ludra2"
+  },
+  {
+   "boss": "p2",
+   "kind": "atk",
+   "n": "Safezones",
+   "k": "Attaque 5",
+   "hp": null,
+   "img": "l-ludra-phase-2-attaque-safezone",
+   "p": [
+    "Deux attaques consécutives, avec des safe zones toujours aux mêmes endroits."
+   ],
+   "tip": "",
+   "warn": "",
+   "vid": "",
+   "sim": "",
+   "diag": [],
+   "anchor": "#ludra2"
+  },
+  {
+   "boss": "rahu",
+   "kind": "mech",
+   "n": "Laser rouge",
+   "k": "Mécanique",
+   "hp": "~80 %",
+   "hp2": "+ 30 % / 15 %",
+   "img": "l-rahu-mecanique-laser-rouge",
+   "p": [
+    "Un joueur a un œil rouge au-dessus de la tête : le laser le vise.",
+    "Il se décale sur un des côtés de la safe zone, puis dash dedans vers 90 % de la barre de sort du boss, ou quand l'attaque se fige."
+   ],
+   "ol": [],
+   "tip": "Va assez loin du boss (donc près du laser) : c'est plus simple et tu évites de mettre le laser sur les autres.",
+   "warn": "Selon ton DPS, il peut revenir entre la mécanique principale et le Split Map, ou après la dernière mécanique.",
+   "vid": "",
+   "sim": "rahu-laser",
+   "diag": [],
+   "anchor": "#m-rahu-0"
+  },
+  {
+   "boss": "rahu",
+   "kind": "mech",
+   "n": "Mécanique principale",
+   "k": "Mécanique",
+   "hp": "~60 %",
+   "hp2": "",
+   "img": "l-rahu-mecanique-principale",
+   "p": [
+    "Rahu se téléporte au centre, dos à l'entrée. Les joueurs sont téléportés aux coins.",
+    "Rejoignez le centre au plus vite en esquivant. Un joueur reçoit une zone jaune : à la fin, tout le monde s'y pack."
+   ],
+   "ol": [
+    "Entre au corps à corps puis tourne autour du boss dans le sens des aiguilles d'une montre, entre les deux « pizzas ».",
+    "Classes mêlée : cours vers la zone et, quand le 1er cercle explose, dash directement au CàC.",
+    "Sans dash : attends au bord de la zone 2, laisse-la exploser, puis shift dedans sans dégâts.",
+    "En compo méta (Aède, Clerc), on peut aussi tout encaisser de face en tapant le boss."
+   ],
+   "tip": "",
+   "warn": "Ensuite, toujours : Bombardement (5 projectiles qui laissent des zones au sol, on se split), puis Laser en cône de 180° : va dans le dos du boss, le petit cône n'y fait pas mal. Le cercle violet continue pendant tout ce temps.",
+   "vid": "",
+   "sim": "rahu-principale",
+   "diag": [],
+   "anchor": "#m-rahu-1"
+  },
+  {
+   "boss": "rahu",
+   "kind": "mech",
+   "n": "Split Map",
+   "k": "Mécanique",
+   "hp": "~40 %",
+   "hp2": "",
+   "img": "l-rahu-mecanique-split-map",
+   "p": [
+    "Rahu se téléporte au centre et coupe la carte en 4. Regroupez-vous dans un des quarts proches de votre point d'arrivée."
+   ],
+   "ol": [],
+   "tip": "Suivez la personne qui porte le marqueur. Restez dans le coin le plus au bord, et pour le bombardement, séparez-vous le long de la zone de dégâts pour garder une grande safe zone au milieu.",
+   "warn": "Ensuite, toujours : Dash (le boss saute sur un joueur, peu de dégâts, restez packés), Bombardement, Cross, puis soit Laser 180°, soit Stack.",
+   "vid": "",
+   "sim": "rahu-split",
+   "diag": [],
+   "anchor": "#m-rahu-2"
+  },
+  {
+   "boss": "rahu",
+   "kind": "mech",
+   "n": "Dernière mécanique",
+   "k": "Mécanique",
+   "hp": "~20 %",
+   "hp2": "",
+   "img": "l-rahu-derniere-mecanique",
+   "p": [
+    "Rahu se téléporte au centre et 4 monstres apparaissent au hasard. Un joueur a l'œil rouge et est ciblé.",
+    "Il faut aligner le tir du boss sur un monstre pour le tuer. On n'esquive pas : on encaisse."
+   ],
+   "ol": [],
+   "tip": "Reste au corps à corps et continue de taper. Les joueurs mêlée peuvent bloquer le tir.",
+   "warn": "Un monstre raté = une flaque violette.",
+   "vid": "",
+   "sim": "rahu-derniere",
+   "diag": [],
+   "anchor": "#m-rahu-3"
+  },
+  {
+   "boss": "ketu",
+   "kind": "mech",
+   "n": "Mécanique principale",
+   "k": "Mécanique",
+   "hp": "~80 %",
+   "hp2": "",
+   "img": "l-ketu-mecanique-principale",
+   "p": [
+    "Prenez le placement de la vue d'ensemble. Ensuite :",
+    "Tuez tous les fantômes sans qu'aucun ne touche un triangle : Fantôme Fear (7 coups) = fear sur toute la carte, Fantôme Destruction (2 coups) = dégâts sur toute la carte. À la fin, une fois dans la safe zone derrière le boss, allez sur l'emplacement du boss : une zone qui augmente les soins reçus apparaît, le soigneur y donne tout."
+   ],
+   "ol": [
+    "Ketu se téléporte au centre, une zone violette qui fait des dégâts apparaît sous lui.",
+    "Des fantômes apparaissent partout et des météorites tombent sur toute la carte.",
+    "Des lasers arrivent depuis le spawn : ils font mal et étourdissent.",
+    "Des triangles lumineux font le tour de la carte."
+   ],
+   "tip": "Vous avez beaucoup de temps : concentrez-vous sur l'esquive des lasers et des zones. Dans la zone de soin, prenez des potions pour soulager le Clerc.",
+   "warn": "Après cette mécanique, Ketu fait toujours l'attaque des lasers.",
+   "vid": "",
+   "sim": "ketu-principale",
+   "diag": [],
+   "anchor": "#m-ketu-0"
+  },
+  {
+   "boss": "ketu",
+   "kind": "mech",
+   "n": "Mécanique principale 2",
+   "k": "Mécanique",
+   "hp": "~50 %",
+   "hp2": "",
+   "img": "l-ketu-mecanique-principale-2",
+   "p": [
+    "Exactement la même mécanique, avec les yeux en plus.",
+    "Quand les triangles lumineux sont à mi-chemin, 2 yeux apparaissent l'un après l'autre au niveau de la safe zone, de couleur aléatoire. Rouge : le regarder. Bleu : lui tourner le dos."
+   ],
+   "ol": [],
+   "tip": "",
+   "warn": "",
+   "vid": "",
+   "sim": "",
+   "diag": [],
+   "anchor": "#m-ketu-1"
+  },
+  {
+   "boss": "ketu",
+   "kind": "mech",
+   "n": "Last Mech",
+   "k": "Mécanique",
+   "hp": "~20 %",
+   "hp2": "",
+   "img": "l-ketu-mecanique-principale-3",
+   "p": [
+    "Ketu se téléporte au centre. D'énormes triangles rouges apparaissent sur les joueurs, avec de petites météorites.",
+    "Packez-vous, généralement vers le spawn. Quand les triangles se figent, dash sur un côté et cours vers les cristaux apparus.",
+    "Tape un cristal AU CORPS À CORPS pour quelques secondes d'invulnérabilité et encaisse les vagues de dégâts."
+   ],
+   "ol": [],
+   "tip": "2 cristaux suffisent : le 1er dès que possible, le 2e quelques secondes plus tard (ça relance le bonus, ça ne le prolonge pas). Les triangles se figent vers 4,5 s sur la barre de cast du boss.",
+   "warn": "Ensuite Ketu entre en rage : les lasers 2 fois d'affilée, des AoE en continu.",
+   "vid": "",
+   "sim": "ketu-last",
+   "diag": [],
+   "anchor": "#m-ketu-2"
+  },
+  {
+   "boss": "p1",
+   "kind": "mech",
+   "n": "Œil rouge",
+   "k": "Mécanique",
+   "hp": "100→50 %",
+   "hp2": "",
+   "img": "l-ludra-phase-1-mecanique-oeil-rouge",
+   "p": [
+    "Ludra la refait en boucle jusqu'à 50 %.",
+    "Les orbes : les bleues apparaissent au hasard hors de l'arène, on les prend avec un saut à leur pied. La rouge apparaît devant le boss, derrière le tank : elle doit être interceptée avec un BLOCAGE.",
+    "L'œil rouge, en 6 temps :",
+    "Pour finir, une énorme attaque prend tout le centre : soyez prêts à sortir et dash out dès que la zone extérieure est terminée."
+   ],
+   "ol": [
+    "La carte rétrécit. Un joueur a l'œil rouge : il est la cible du boss jusqu'à la fin (s'il meurt, un autre le reprend).",
+    "Ludra saute : des tornades partent vers l'extérieur (dégâts et projection en l'air) et des orbes bleues apparaissent, à récupérer.",
+    "Ludra se tourne vers la cible de l'œil rouge et fait un énorme cône.",
+    "Il frappe le sol et des zones jaunes suivent les joueurs. Très dangereux avec peu de gear : CD défensifs (shield du tank, Aède…), blocage pour les CàC, esquive parfaite pour les distances.",
+    "Nouveau saut, avec tornades et orbes bleues.",
+    "Nouveau cône sur la cible de l'œil rouge."
+   ],
+   "tip": "Cible de l'œil rouge : reste près du boss, annonce-toi en vocal et tourne le boss vers une zone sans orbes bleues. Assassin et Rôdeur peuvent esquiver avec leur backstab. Les distances peuvent taper pendant la dernière étape en restant près de la zone.",
+   "warn": "Au réatterrissage, attaque spéciale CROSS : évite les points cardinaux du boss, mets-toi dans les diagonales.",
+   "vid": "",
+   "sim": "ludra-oeil",
+   "diag": [],
+   "anchor": "#m-p1-0"
+  },
+  {
+   "boss": "p1",
+   "kind": "mech",
+   "n": "Shugo",
+   "k": "Mécanique",
+   "hp": "~50 %",
+   "hp2": "",
+   "img": "l-ludra-phase-1-mecanique-shugo",
+   "p": [
+    "Météorites, puis Ludra disparaît dans un portail. Le sol devient une grille de cases.",
+    "Les météorites tombent sur les joueurs et éclairent les cases. Il faut trouver la case sûre en découvrant un maximum de cases. Les zones jaunes suivent les joueurs avant de se figer : soit tu cours en cercle et sors de la case quand la zone se fige, soit tu restes immobile et tu shift dash vers la case suivante quand elle est chargée à 80 % ou plus.",
+    "Pendant ce temps, 2 lasers qui one-shot traversent le milieu des cases : commencez par les cases du centre pour les libérer avant.",
+    "CàC sur les cases intérieures, distances sur l'extérieur. Les bloqueurs (B) font leurs 3 cases le long du bord, vont bloquer l'orbe extérieure, puis reviennent sur leur case. Les deux joueurs du carré central font juste un quart de tour. Bloqueurs en trop : sur les bords, en backup.",
+    "Quand la case sûre est trouvée (elle brille plus que les autres), tout le monde y entre avant l'explosion de la météorite géante. Ludra est alors KO quelques secondes : grosse fenêtre de dégâts."
+   ],
+   "ol": [],
+   "tip": "À 3 s de la fin du timer, tu peux déjà sortir de la safe zone pour taper le boss.",
+   "warn": "Seulement 2 cases avant que le laser touche le milieu : ne pose jamais une météorite avant le laser. Attends la fin du laser pour entrer dans la case sûre, et attention aux météorites des autres en y allant.",
+   "vid": "",
+   "sim": "ludra-shugo1",
+   "diag": [
+    [
+     "l-ludra-shugo-p1",
+     "Shugo phase 1 : placement « parfait » à 10"
+    ]
+   ],
+   "anchor": "#m-p1-1"
+  },
+  {
+   "boss": "p2",
+   "kind": "mech",
+   "n": "Les orbes",
+   "k": "Mécanique",
+   "hp": "Cycle",
+   "hp2": "",
+   "img": "l-ludra-phase-2-mecanique-orbes",
+   "p": [
+    "5 orbes à chaque fois : 3 devant, 2 derrière. Celle du milieu devant est rouge et demande un blocage, les autres sont bleues et se prennent normalement.",
+    "Pendant cette mécanique, Ludra fait un Draupnir."
+   ],
+   "ol": [],
+   "tip": "Le joueur de l'orbe rouge encaisse le 1er Draupnir, bloque l'orbe, puis saute directement la 2e vague.",
+   "warn": "",
+   "vid": "",
+   "sim": "ludra-p2-orbes",
+   "diag": [
+    [
+     "l-ludra-p2-orbes",
+     "Orbes en phase 2 : 3 devant, 2 derrière"
+    ]
+   ],
+   "anchor": "#m-p2-0"
+  },
+  {
+   "boss": "p2",
+   "kind": "mech",
+   "n": "Les couleurs",
+   "k": "Mécanique",
+   "hp": "~35 %",
+   "hp2": "jusqu'à la fin",
+   "img": "l-ludra-phase-2-mecanique-couleurs",
+   "p": [
+    "Ludra fait apparaître de grandes orbes dans ses pattes, et chaque joueur reçoit 3 petites orbes rouges ou bleues qui tournent autour de lui.",
+    "On reprend la disposition des couleurs du boss : bleu à gauche, rouge à droite."
+   ],
+   "ol": [],
+   "tip": "Dès que les orbes apparaissent, cours de ton côté le plus vite possible pour limiter les dégâts des liens.",
+   "warn": "Si Ludra change de place, gardez le même placement, SAUF s'il part à l'opposé de la carte : chaque équipe reste alors de son côté.",
+   "vid": "",
+   "sim": "ludra-couleurs",
+   "diag": [
+    [
+     "l-ludra-p2-couleurs",
+     "Bleus à gauche, rouges à droite"
+    ]
+   ],
+   "anchor": "#m-p2-1"
+  },
+  {
+   "boss": "p2",
+   "kind": "mech",
+   "n": "Shugo (phase 2)",
+   "k": "Mécanique",
+   "hp": "~25 %",
+   "hp2": "",
+   "img": "l-ludra-phase-2-mecanique-shugo",
+   "p": [
+    "Même principe qu'en phase 1, mais plusieurs vagues de Draupnir remplacent les lasers.",
+    "Nouveau placement : chaque bloqueur part de son coin, fait sa case puis la voisine, va bloquer l'orbe du coin et revient sur sa case. Variante : partir de la case voisine du coin, faire la case du coin, bloquer l'orbe, revenir."
+   ],
+   "ol": [],
+   "tip": "Garde le boss dans ton champ de caméra pour voir arriver les Draupnir. Entre esquiver un Draupnir et une météorite, choisis le Draupnir.",
+   "warn": "Après le stagger, Ludra passe enragé et attaque beaucoup plus.",
+   "vid": "",
+   "sim": "ludra-shugo2",
+   "diag": [
+    [
+     "l-ludra-shugo-p2",
+     "Shugo phase 2"
+    ],
+    [
+     "l-ludra-shugo-p2-variante",
+     "Variante des bloqueurs"
+    ]
+   ],
+   "anchor": "#m-p2-2"
+  },
+  {
+   "boss": "p2",
+   "kind": "mech",
+   "n": "Zones de couleurs",
+   "k": "Mécanique",
+   "hp": "~10 %",
+   "hp2": "",
+   "img": "l-ludra-phase-2-mecanique-zones-de-couleurs",
+   "p": [
+    "Des zones apparaissent. Place-toi près d'une zone de ta couleur, attends environ 1,5 s sur la barre de sort du boss, puis entre dedans.",
+    "Une seule personne par zone."
+   ],
+   "ol": [],
+   "tip": "",
+   "warn": "",
+   "vid": "",
+   "sim": "ludra-zones",
+   "diag": [],
+   "anchor": "#m-p2-3"
+  }
+ ],
+ "quiz": [
+  {
+   "boss": "rahu",
+   "ref": "",
+   "q": "Rahu, cercle violet : quand il est plein, combien de joueurs faut-il dedans ?",
+   "opts": [
+    "Au moins 3 (le porteur + 2)",
+    "Le porteur seul",
+    "Les 5 obligatoirement",
+    "Personne, on s'écarte"
+   ],
+   "why": "Sinon une flaque violette apparaît ; à la 3e, tout le raid est one-shot."
+  },
+  {
+   "boss": "rahu",
+   "ref": "Mécanique principale",
+   "q": "Rahu à 60 % : dans quel sens tourne-t-on autour du boss ?",
+   "opts": [
+    "Sens des aiguilles d'une montre, entre les pizzas",
+    "Sens inverse des aiguilles d'une montre",
+    "On reste immobile dans son dos",
+    "On s'éloigne au bord de la carte"
+   ],
+   "why": "On entre au CàC puis on tourne dans le sens horaire entre les deux pizzas."
+  },
+  {
+   "boss": "rahu",
+   "ref": "Cross",
+   "q": "Rahu, Cross : où se placer au début ?",
+   "opts": [
+    "Dans une diagonale du boss",
+    "Sur un point cardinal",
+    "Collé devant le boss",
+    "Au bord de la carte"
+   ],
+   "why": "La 1re croix frappe les points cardinaux, la diagonale est épargnée."
+  },
+  {
+   "boss": "ketu",
+   "ref": "Faux rouges",
+   "q": "Ketu, Faux rouges : que faire ?",
+   "opts": [
+    "Rester près du boss",
+    "Faire une esquive parfaite",
+    "Bloquer",
+    "S'éloigner au maximum"
+   ],
+   "why": "Attaques rouges : ni esquive ni blocage. Près du boss, elles ne touchent pas."
+  },
+  {
+   "boss": "ketu",
+   "ref": "Les yeux",
+   "q": "Ketu : face à un œil BLEU ?",
+   "opts": [
+    "Lui tourner le dos",
+    "Le regarder",
+    "Sauter",
+    "Dasher vers lui"
+   ],
+   "why": "Rouge = le regarder, bleu = lui tourner le dos."
+  },
+  {
+   "boss": "ketu",
+   "ref": "Last Mech",
+   "q": "Ketu, Last Mech : combien de cristaux suffisent ?",
+   "opts": [
+    "2",
+    "1",
+    "4",
+    "Tous ceux de la carte"
+   ],
+   "why": "Le 1er dès que possible, le 2e quelques secondes plus tard pour relancer l'invulnérabilité."
+  },
+  {
+   "boss": "p1",
+   "ref": "Œil rouge",
+   "q": "Ludra P1 : comment intercepter l'orbe ROUGE ?",
+   "opts": [
+    "Avec un blocage",
+    "En sautant à son pied",
+    "En esquive parfaite",
+    "En la tapant"
+   ],
+   "why": "Les bleues se prennent d'un saut, la rouge (derrière le tank) avec un BLOCAGE."
+  },
+  {
+   "boss": "p1",
+   "ref": "Draupnir",
+   "q": "Ludra P1, Draupnir : du côté de la 2e patte ?",
+   "opts": [
+    "Un seul saut passe les deux vagues",
+    "Il faut sauter deux fois",
+    "On bloque",
+    "On recule hors de portée"
+   ],
+   "why": "Les deux vagues arrivent presque ensemble de ce côté."
+  },
+  {
+   "boss": "p1",
+   "ref": "Shugo",
+   "q": "Ludra, Shugo : quelles cases découvrir en premier ?",
+   "opts": [
+    "Celles du centre, avant le laser",
+    "Les coins",
+    "Les bords",
+    "Aucune, on attend la case sûre"
+   ],
+   "why": "Deux lasers one-shot traversent le milieu : on libère le centre avant."
+  },
+  {
+   "boss": "p2",
+   "ref": "Les couleurs",
+   "q": "Ludra P2, Les couleurs : quel placement ?",
+   "opts": [
+    "Bleus à gauche, rouges à droite",
+    "Rouges à gauche, bleus à droite",
+    "Tout le monde derrière le boss",
+    "Mélangés autour du boss"
+   ],
+   "why": "On copie les orbes du boss : bleu à gauche, rouge à droite."
+  },
+  {
+   "boss": "p2",
+   "ref": "Zones de couleurs",
+   "q": "Ludra à 10 % : combien de joueurs par zone ?",
+   "opts": [
+    "Un seul",
+    "Deux",
+    "Cinq",
+    "Autant qu'on veut"
+   ],
+   "why": "On attend ~1,5 s de cast près d'une zone de sa couleur, puis on entre seul."
+  },
+  {
+   "boss": "p2",
+   "ref": "Zikel",
+   "q": "Ludra, Zikel : quand entrer dans la zone ?",
+   "opts": [
+    "Juste après son explosion",
+    "Avant qu'elle explose",
+    "Seulement pendant les lasers",
+    "Jamais, on l'évite"
+   ],
+   "why": "La zone explose puis devient safe contre les lasers. Inutile d'y entrer trop tôt."
+  }
+ ]
+}
