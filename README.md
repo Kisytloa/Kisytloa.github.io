@@ -22,11 +22,11 @@ img/                les images
    Pour un combat en plusieurs phases, indiquez `"split": 50` et la liste des boss de chaque phase.
 4. **Prochain raid** : modifiez ou supprimez le bloc `upcoming` de `data/raids.json`.
 
-Le raid obtient automatiquement sa propre page (`#raid-<id>`) avec ses boss, ses paliers de PV et ses fiches, ainsi que son entrée dans le menu déroulant « Raids », son portail sur l'accueil et sa place dans les pages Combat, Mécaniques et Quiz.
+Le raid obtient automatiquement sa propre page avec quatre onglets (Boss et paliers, Fiches, Combat, Quiz), son entrée dans le menu déroulant « Raids », son portail sur l'accueil et sa place dans la page Mécaniques.
 
 ## Pages
 
-`#accueil`, `#raid-<id>` (une par raid), `#combat`, `#mecaniques`, `#quiz`.
+`#accueil`, `#mecaniques`, et pour chaque raid `#raid-<id>`, `#raid-<id>-fiches`, `#raid-<id>-combat`, `#raid-<id>-quiz`.
 
 ## Crédits
 

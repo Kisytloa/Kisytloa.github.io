@@ -68,7 +68,12 @@ footer .by{color:var(--ink);font-weight:600;display:flex;flex-wrap:wrap;align-it
 .ddp .soon b{color:var(--ink)}
 .ddp .all{display:block;text-align:center;font:600 13px var(--fb);color:var(--gold);padding:8px}
 .view>.band:first-child,section.view{padding-top:clamp(36px,5vw,64px)}
-.rhero{min-height:min(58svh,520px)}
+.rhero{min-height:min(46svh,420px);padding-block:90px 40px}
+.rtabwrap{position:sticky;top:calc(env(safe-area-inset-top,0px) + var(--hdr,57px));z-index:6;background:rgba(15,13,20,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.rtabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.rtabs a{flex:0 0 auto;padding:14px 16px 12px;font:600 15px var(--fb);color:var(--mut);text-decoration:none;border-bottom:2px solid transparent;white-space:nowrap}
+.rtabs a:hover{color:var(--ink)}
+.rtabs a.cur{color:var(--ink);border-bottom-color:var(--c)}
 .rhero .kick{font:600 14px var(--fb);color:var(--c);margin:0 0 6px;text-shadow:0 1px 8px rgba(0,0,0,.7)}
 .rhero .facts{margin-top:14px}
 .portal h3 a{color:inherit;text-decoration:none}
@@ -235,7 +240,7 @@ mark{background:color-mix(in srgb,var(--gold) 40%,transparent);color:inherit;bor
 .streak{font:600 15px var(--fb);color:var(--fire)}
 @media(max-width:900px){.player,.quiz{grid-template-columns:minmax(0,1fr)}.log{max-height:300px}}
 footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
-@media(max-width:600px){.top-dc{display:none}.top .in{row-gap:6px}.brand small{display:none}.hero{min-height:560px;padding-block:90px 48px}.hero>img{object-position:32% 30%}.hero::after{background:linear-gradient(180deg,rgba(10,14,30,.25),rgba(10,14,30,.62) 45%,var(--bg) 96%)}.top nav{order:3;flex-basis:100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.top nav a{white-space:nowrap;flex:0 0 auto;padding:6px 9px}.top nav{gap:2px;-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent);mask-image:linear-gradient(90deg,#000 90%,transparent)}.brand{font-size:17px;white-space:nowrap}.top .in{gap:10px}.brand{flex:1}}
+@media(max-width:600px){.rtabs a{padding:12px 10px 10px;font-size:14px}.top-dc{display:none}.top .in{row-gap:6px}.brand small{display:none}.hero{min-height:560px;padding-block:90px 48px}.hero>img{object-position:32% 30%}.hero::after{background:linear-gradient(180deg,rgba(10,14,30,.25),rgba(10,14,30,.62) 45%,var(--bg) 96%)}.top nav{order:3;flex-basis:100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.top nav a{white-space:nowrap;flex:0 0 auto;padding:6px 9px}.top nav{gap:2px;-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent);mask-image:linear-gradient(90deg,#000 90%,transparent)}.brand{font-size:17px;white-space:nowrap}.top .in{gap:10px}.brand{flex:1}}
 @media(max-width:820px){.portals{grid-template-columns:minmax(0,1fr)}.portal{min-height:360px}.raids2{grid-template-columns:minmax(0,1fr)}.tools{position:static}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.portal>img,.card,.go,.portal{transition:none}.now.hit{animation:none}}
 </style>
@@ -244,7 +249,7 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
 
 <header class="top"><div class="in">
   <a class="brand" href="#accueil">Grimoire Aion 2 <small>par Kisytloa</small></a>
-  <nav aria-label="Pages" id="mainNav"><a href="#accueil" data-nav="accueil">Accueil</a><div class="dd"><button type="button" class="ddb" id="raidBtn" aria-expanded="false" aria-controls="raidPanel">Raids <span id="raidCur"></span><i aria-hidden="true">▾</i></button></div><a href="#combat" data-nav="combat">Combat</a><a href="#mecaniques" data-nav="mecaniques">Mécaniques</a><a href="#quiz" data-nav="quiz">Quiz</a></nav>
+  <nav aria-label="Pages" id="mainNav"><a href="#accueil" data-nav="accueil">Accueil</a><div class="dd"><button type="button" class="ddb" id="raidBtn" aria-expanded="false" aria-controls="raidPanel">Raids <span id="raidCur"></span><i aria-hidden="true">▾</i></button></div><a href="#mecaniques" data-nav="mecaniques">Mécaniques</a></nav>
   <button type="button" class="dc top-dc" data-copy="Kiss_loa" title="Copier mon pseudo Discord"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M19.3 5.3A16.6 16.6 0 0 0 15.2 4l-.5 1a15.4 15.4 0 0 0-5.4 0l-.5-1a16.5 16.5 0 0 0-4.1 1.3C2 9.2 1.3 13 1.6 16.7a16.7 16.7 0 0 0 5 2.5l1.1-1.7c-.6-.2-1.2-.5-1.7-.9l.4-.3a11.9 11.9 0 0 0 11.2 0l.4.3c-.5.4-1.1.7-1.7.9l1.1 1.7a16.6 16.6 0 0 0 5-2.5c.4-4.3-.7-8-3.1-11.4ZM8.7 14.4c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Z"/></svg><span>Kiss_loa</span><em>Copié</em></button>
 </div><div class="ddp" id="raidPanel" hidden></div></header>
 
@@ -256,7 +261,7 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
     <p class="byline">Un site de <b>Kisytloa</b> · <button type="button" class="dc hero-dc" data-copy="Kiss_loa" title="Copier mon pseudo Discord"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M19.3 5.3A16.6 16.6 0 0 0 15.2 4l-.5 1a15.4 15.4 0 0 0-5.4 0l-.5-1a16.5 16.5 0 0 0-4.1 1.3C2 9.2 1.3 13 1.6 16.7a16.7 16.7 0 0 0 5 2.5l1.1-1.7c-.6-.2-1.2-.5-1.7-.9l.4-.3a11.9 11.9 0 0 0 11.2 0l.4.3c-.5.4-1.1.7-1.7.9l1.1 1.7a16.6 16.6 0 0 0 5-2.5c.4-4.3-.7-8-3.1-11.4ZM8.7 14.4c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Z"/></svg><span>Kiss_loa</span><em>Copié</em></button></p>
     <h1>Grimoire Aion 2</h1>
     <p class="sub">Tous les raids d'Aion 2, leurs boss et toutes leurs mécaniques au même endroit. Chaque fiche renvoie au guide complet du raid, avec ses clips et son arène 3D.</p>
-    <div class="acts"><button type="button" class="go big" style="--c:var(--gold)" id="toRaids">Choisir un raid</button><a class="go" style="--c:var(--gold)" href="#combat">Déroulé d'un combat</a><a class="go" style="--c:var(--gold)" href="#quiz">Quiz</a></div>
+    <div class="acts"><button type="button" class="go big" style="--c:var(--gold)" id="toRaids">Choisir un raid</button><a class="go" style="--c:var(--gold)" href="#mecaniques">Toutes les mécaniques</a></div>
   </div>
   <span class="credit">Illustration : Aion 2</span>
 </section>
@@ -301,7 +306,7 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
 
 <section class="band view" data-view="quiz" id="quiz" hidden><div class="in">
   <h2>Prêt pour le raid ?</h2>
-  <p class="sub">10 questions tirées au hasard sur tous les raids. Chaque réponse est expliquée, avec un lien vers la fiche.</p>
+  <p class="sub" id="quizSub">Chaque réponse est expliquée, avec un lien vers la fiche.</p>
   <div class="quiz">
     <div class="qcard" id="qcard"></div>
     <aside class="score" id="qscore"></aside>
@@ -316,9 +321,9 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
 <script>
 function run(CFG,DATA,QZ){
 const RAIDS=CFG.raids;
-const SITE={},RAID={},BOSS={},FIGHTS={},FN={},STATES={},FX={};
+const SITE={},RAID={},BOSS={},FIGHTS={},FN={},STATES={},FX={},FRAID={};
 RAIDS.forEach(r=>{SITE[r.id]=r.site;RAID[r.id]=r.short;r.bosses.forEach(b=>BOSS[b.id]=[b.name,b.color,r.id,b.sub]);
- (r.fights||[]).forEach(f=>{FX[f.id]=f;FIGHTS[f.id]=f.bosses;FN[f.id]=[f.name,f.color];STATES[f.id]=(f.states||[]).map(x=>[x.hp,x.title,x.text])})});
+ (r.fights||[]).forEach(f=>{FX[f.id]=f;FRAID[f.id]=r.id;FIGHTS[f.id]=f.bosses;FN[f.id]=[f.name,f.color];STATES[f.id]=(f.states||[]).map(x=>[x.hp,x.title,x.text])})});
 const order={};Object.keys(BOSS).forEach((k,i)=>order[k]=i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const rich=s=>esc(s).replace(/&lt;br&gt;/g,'<br>');
@@ -423,7 +428,7 @@ document.querySelectorAll('.portal').forEach((p,k)=>{
 const sent=t=>{const m=String(t||'').match(/^.*?[.!?](\s|$)/);return(m?m[0]:String(t||'')).trim()};
 const F={id:'',hp:100,play:false,speed:1,ev:[],idx:0,hold:0,cur:null,lastTick:100,atkI:0};
 const $=id=>document.getElementById(id);
-$('fightChips').innerHTML=Object.entries(FN).map(([k,[n,c]])=>`<button type="button" data-f="${k}" style="--b:${c}" aria-pressed="false">${esc(n)}</button>`).join('');
+const fightChips=rid=>{$('fightChips').innerHTML=Object.entries(FN).filter(([k])=>!rid||FRAID[k]===rid).map(([k,[n,c]])=>`<button type="button" data-f="${k}" style="--b:${c}" aria-pressed="${k===F.id}">${esc(n)}</button>`).join('')};fightChips(null);
 $('fightChips').addEventListener('click',e=>{const b=e.target.closest('button');if(b)loadFight(b.dataset.f)});
 function loadFight(id){F.id=id;F.hp=100;F.play=false;F.idx=0;F.hold=0;F.cur=null;F.lastTick=100;F.atkI=0;
  const bs=FIGHTS[id],ev=[];DATA.filter(d=>bs.includes(d.boss)&&d.kind==='mech').forEach(d=>hpNums(d).forEach(v=>ev.push({v,d})));
@@ -456,24 +461,24 @@ $('fSpeed').addEventListener('click',e=>{const b=e.target.closest('button');if(!
 loadFight(Object.keys(FIGHTS)[0]);
 
 /* ===== quiz ===== */
-const Q={deck:[],i:0,ok:0,streak:0,bestStreak:0,done:false,ans:false};
+const Q={pool:QZ,raid:'all',n:10,deck:[],i:0,ok:0,streak:0,bestStreak:0,done:false,ans:false};
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-function qStart(){Q.deck=shuffle(QZ).slice(0,10).map(q=>({q,opts:shuffle(q[3].map((t,k)=>[t,k===0]))}));Q.i=0;Q.ok=0;Q.streak=0;Q.bestStreak=0;Q.done=false;Q.ans=false;qRender()}
+function qStart(){Q.deck=shuffle(Q.pool).slice(0,10).map(q=>({q,opts:shuffle(q[3].map((t,k)=>[t,k===0]))}));Q.n=Q.deck.length;Q.i=0;Q.ok=0;Q.streak=0;Q.bestStreak=0;Q.done=false;Q.ans=false;qRender()}
 function qRender(){const c=$('qcard');
- if(Q.done){const best=+(lsGet('grimoire-quiz-best')||0);const msg=Q.ok>=9?'Prêt pour le pull.':Q.ok>=6?'Presque : relisez les fiches ratées.':'Un tour par les guides avant le raid.';
-  c.innerHTML=`<div class="qtop"><span>Résultat</span><span>meilleur : ${best}/10</span></div><h3>${Q.ok}/10 · ${esc(msg)}</h3><div class="acts"><button class="btn pri" type="button" id="qAgain">Rejouer avec 10 nouvelles questions</button></div>`;$('qAgain').onclick=qStart;qScore();return}
+ if(Q.done){const best=+(lsGet('grimoire-quiz-best-'+Q.raid)||0);const msg=Q.ok>=Q.n-1?'Prêt pour le pull.':Q.ok>=Math.ceil(Q.n*.6)?'Presque : relisez les fiches ratées.':'Un tour par les guides avant le raid.';
+  c.innerHTML=`<div class="qtop"><span>Résultat</span><span>meilleur : ${best}/${Q.n}</span></div><h3>${Q.ok}/${Q.n} · ${esc(msg)}</h3><div class="acts"><button class="btn pri" type="button" id="qAgain">Rejouer avec de nouvelles questions</button></div>`;$('qAgain').onclick=qStart;qScore();return}
  const it=Q.deck[Q.i],[b,ref,q]=it.q,bc=BOSS[b];
- c.innerHTML=`<div class="qtop"><span>Question ${Q.i+1}/10</span><span>${Q.ok} bonne${Q.ok>1?'s':''} réponse${Q.ok>1?'s':''}</span></div><div class="qprog"><i style="width:${Q.i*10}%"></i></div>
+ c.innerHTML=`<div class="qtop"><span>Question ${Q.i+1}/${Q.n}</span><span>${Q.ok} bonne${Q.ok>1?'s':''} réponse${Q.ok>1?'s':''}</span></div><div class="qprog"><i style="width:${Q.i*100/Q.n}%"></i></div>
  <span class="qtag" style="--b:${bc[1]}">${esc(RAID[bc[2]])} · ${esc(bc[0])}</span><h3>${esc(q)}</h3>
  <div class="opts">${it.opts.map(([t],k)=>`<button type="button" data-k="${k}">${esc(t)}</button>`).join('')}</div><div id="qAfter"></div>`;
  c.querySelector('.opts').onclick=e=>{const btn=e.target.closest('button');if(!btn||Q.ans)return;Q.ans=true;const k=+btn.dataset.k,good=it.opts[k][1];
   c.querySelectorAll('.opts button').forEach((x,j)=>{x.disabled=true;if(it.opts[j][1])x.classList.add('ok');else if(j===k)x.classList.add('ko')});
   if(good){Q.ok++;Q.streak++;Q.bestStreak=Math.max(Q.bestStreak,Q.streak)}else Q.streak=0;
   const d=ref?DATA.find(x=>x.boss===b&&x.n===ref):null;
-  $('qAfter').innerHTML=`<div class="why"><b>${good?'Bien vu.':'Pas tout à fait.'}</b> ${esc(it.q[4])}</div><div class="acts" style="margin-top:10px"><button class="btn pri" type="button" id="qNext">${Q.i<9?'Question suivante':'Voir le résultat'}</button>${d?`<button class="btn" type="button" data-i="${d.i}">Voir la fiche</button>`:''}</div>`;
-  $('qNext').onclick=()=>{Q.ans=false;if(Q.i<9){Q.i++;qRender()}else{Q.done=true;if(Q.ok>+(lsGet('grimoire-quiz-best')||0))lsSet('grimoire-quiz-best',Q.ok);qRender()}};qScore()};
+  $('qAfter').innerHTML=`<div class="why"><b>${good?'Bien vu.':'Pas tout à fait.'}</b> ${esc(it.q[4])}</div><div class="acts" style="margin-top:10px"><button class="btn pri" type="button" id="qNext">${Q.i<Q.n-1?'Question suivante':'Voir le résultat'}</button>${d?`<button class="btn" type="button" data-i="${d.i}">Voir la fiche</button>`:''}</div>`;
+  $('qNext').onclick=()=>{Q.ans=false;if(Q.i<Q.n-1){Q.i++;qRender()}else{Q.done=true;if(Q.ok>+(lsGet('grimoire-quiz-best-'+Q.raid)||0))lsSet('grimoire-quiz-best-'+Q.raid,Q.ok);qRender()}};qScore()};
  qScore()}
-function qScore(){const best=+(lsGet('grimoire-quiz-best')||0);$('qscore').innerHTML=`<span class="big">${Q.ok}<small style="font-size:28px;color:var(--mut)">/10</small></span>${Q.streak>=2?`<span class="streak">Série de ${Q.streak} bonnes réponses</span>`:''}<dl><dt>Questions passées</dt><dd>${Q.i+(Q.ans||Q.done?1:0)}/10</dd><dt>Meilleure série</dt><dd>${Q.bestStreak}</dd><dt>Meilleur score</dt><dd>${best}/10</dd><dt>Banque de questions</dt><dd>${QZ.length}</dd></dl><button class="btn" type="button" id="qRestart">Nouvelle partie</button>`;$('qRestart').onclick=qStart}
+function qScore(){const best=+(lsGet('grimoire-quiz-best-'+Q.raid)||0);$('qscore').innerHTML=`<span class="big">${Q.ok}<small style="font-size:28px;color:var(--mut)">/${Q.n}</small></span>${Q.streak>=2?`<span class="streak">Série de ${Q.streak} bonnes réponses</span>`:''}<dl><dt>Questions passées</dt><dd>${Q.i+(Q.ans||Q.done?1:0)}/${Q.n}</dd><dt>Meilleure série</dt><dd>${Q.bestStreak}</dd><dt>Meilleur score</dt><dd>${best}/${Q.n}</dd><dt>Banque de questions</dt><dd>${Q.pool.length}</dd></dl><button class="btn" type="button" id="qRestart">Nouvelle partie</button>`;$('qRestart').onclick=qStart}
 qStart();
 
 
@@ -482,24 +487,38 @@ document.addEventListener('click',e=>{const b=e.target.closest('.dc');if(!b)retu
 
 /* ===== pages ===== */
 const sortF=(a,b)=>order[a.boss]-order[b.boss]||(a.kind===b.kind?0:a.kind==='mech'?-1:1)||(Math.max(...hpNums(b),0)-Math.max(...hpNums(a),0));
-function raidPage(r){const ms=DATA.filter(d=>d.raid===r.id).sort(sortF);
- return `<section class="hero rhero" style="--c:${r.color}"><img src="${esc(r.cover)}" alt=""><div class="in"><p class="kick">Raid · ${esc(r.bosses.length)} boss</p><h1>${esc(r.name)}</h1><p class="sub">${esc(r.desc)}</p>
+const TABS=[['boss','Boss et paliers'],['fiches','Fiches'],['combat','Combat'],['quiz','Quiz']];
+function raidPage(r,tab){const ms=DATA.filter(d=>d.raid===r.id).sort(sortF);
+ const head=`<section class="hero rhero" style="--c:${r.color}"><img src="${esc(r.cover)}" alt=""><div class="in"><p class="kick">Raid · ${esc(r.bosses.length)} boss</p><h1>${esc(r.name)}</h1><p class="sub">${esc(r.desc)}</p>
  <div class="facts">${(r.facts||[]).map(f=>`<span>${esc(f)}</span>`).join('')}<span>${ms.length} fiches</span></div>
  <div class="acts"><a class="go big" style="--c:${r.color}" href="${esc(r.site)}" target="_blank" rel="noopener">Ouvrir le guide complet ↗</a>${r.cheat?`<a class="go" style="--c:var(--gold)" href="${esc(r.cheat)}" target="_blank" rel="noopener">Antisèche ↗</a>`:''}</div></div></section>
- <section class="band"><div class="in"><h2>Boss et paliers de PV</h2><p class="sub">Chaque point est une mécanique déclenchée à ce pourcentage de PV. Cliquez sur un point ou un nom pour ouvrir la fiche.</p>
+ <div class="rtabwrap" id="rtabs" style="--c:${r.color}"><nav class="rtabs in" aria-label="Rubriques du raid">${TABS.map(([k,l])=>`<a href="#raid-${esc(r.id)}${k==='boss'?'':'-'+k}" class="${k===tab?'cur':''}"${k===tab?' aria-current="page"':''}>${l}</a>`).join('')}</nav></div>`;
+ if(tab==='boss')return head+`<section class="band"><div class="in"><h2>Boss et paliers de PV</h2><p class="sub">Chaque point est une mécanique déclenchée à ce pourcentage de PV. Cliquez sur un point ou un nom pour ouvrir la fiche.</p>
  <div class="rgrp" style="--c:${r.color};margin-top:18px">${r.bosses.map(b=>rail(b.id,BOSS[b.id])).join('')}</div>
- <div class="fightacts">${(r.fights||[]).map(f=>`<button type="button" class="go" style="--c:${f.color}" data-fight="${esc(f.id)}">▶ Dérouler le combat : ${esc(f.name)}</button>`).join('')}</div></div></section>
- <section class="band" style="padding-top:0"><div class="in"><h2>Toutes les fiches</h2><div class="grid">${ms.map(d=>cardHTML(d,[])).join('')}</div></div></section>`}
-const PAGES={accueil:'Accueil',combat:'Déroulé d\'un combat',mecaniques:'Mécaniques',quiz:'Quiz'};
-function route(){let h=decodeURIComponent((location.hash||'').slice(1)),v=h,r=null;
- if(h.startsWith('raid-')){r=RAIDS.find(x=>x.id===h.slice(5));v=r?'raid':'accueil'}else if(!PAGES[h])v='accueil';
- document.querySelectorAll('.view').forEach(x=>x.hidden=x.dataset.view!==v);
- if(r)document.getElementById('raidView').innerHTML=raidPage(r);
+ <div class="fightacts">${(r.fights||[]).map(f=>`<button type="button" class="go" style="--c:${f.color}" data-fight="${esc(f.id)}">▶ Dérouler le combat : ${esc(f.name)}</button>`).join('')}</div></div></section>`;
+ if(tab==='fiches')return head+`<section class="band"><div class="in"><h2>Toutes les fiches</h2><div class="grid">${ms.map(d=>cardHTML(d,[])).join('')}</div></div></section>`;
+ return head}
+const PAGES={accueil:'Accueil',mecaniques:'Mécaniques'};
+let lastRaid=null;
+function route(){let h=decodeURIComponent((location.hash||'').slice(1)),v=h,r=null,tab='boss';
+ if(h==='combat'||h==='quiz'){location.replace('#raid-'+(FRAID[F.id]||RAIDS[0].id)+'-'+h);return}
+ if(h.startsWith('raid-')){const rest=h.slice(5);r=RAIDS.slice().sort((a,b)=>b.id.length-a.id.length).find(x=>rest===x.id||rest.startsWith(x.id+'-'));
+  if(r){const t=rest.slice(r.id.length+1);tab=TABS.some(([k])=>k===t)?t:'boss';v='raid'}else v='accueil'}
+ else if(!PAGES[h])v='accueil';
+ document.querySelectorAll('.view').forEach(x=>x.hidden=!(x.dataset.view===v||(r&&x.dataset.view===tab)));
+ if(r){document.getElementById('raidView').innerHTML=raidPage(r,tab);
+  if(tab==='combat'){if(FRAID[F.id]!==r.id)loadFight(r.fights[0].id);fightChips(r.id);document.querySelectorAll('#fightChips button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===F.id))}
+  if(tab==='quiz'&&Q.raid!==r.id){Q.raid=r.id;Q.pool=QZ.filter(q=>BOSS[q[0]]&&BOSS[q[0]][2]===r.id);qStart()}
+  if(tab==='quiz')document.getElementById('quizSub').textContent=`${Q.pool.length} questions sur ${r.name}, dont ${Q.n} tirées au hasard à chaque partie. Chaque réponse est expliquée, avec un lien vers la fiche.`}
  const key=r?'raid-'+r.id:v;document.querySelectorAll('#mainNav a[data-nav]').forEach(a=>a.classList.toggle('cur',a.dataset.nav===key));
  document.getElementById('raidBtn').classList.toggle('cur',!!r);document.getElementById('raidCur').textContent=r?'· '+r.short:'';document.querySelectorAll('#raidPanel a[data-raid]').forEach(a=>a.classList.toggle('cur',!!r&&a.dataset.raid===r.id));
- document.title=(r?r.name:v==='accueil'?'':PAGES[v])+(v==='accueil'?'':' · ')+'Grimoire Aion 2';window.scrollTo(0,0)}
+ const tl=r?TABS.find(([k])=>k===tab)[1]:'';
+ document.title=(r?(tab==='boss'?'':tl+' · ')+r.name+' · ':v==='accueil'?'':PAGES[v]+' · ')+'Grimoire Aion 2';
+ const same=r&&lastRaid===r.id;lastRaid=r?r.id:null;
+ if(same){const t=document.getElementById('rtabs');window.scrollTo(0,t.offsetTop-document.querySelector('.top').offsetHeight)}else window.scrollTo(0,0)}
+const setHdr=()=>document.documentElement.style.setProperty('--hdr',document.querySelector('.top').offsetHeight+'px');setHdr();addEventListener('resize',setHdr);
 addEventListener('hashchange',route);
-document.addEventListener('click',e=>{const f=e.target.closest('[data-fight]');if(f){loadFight(f.dataset.fight);location.hash='combat'}
+document.addEventListener('click',e=>{const f=e.target.closest('[data-fight]');if(f){loadFight(f.dataset.fight);location.hash='raid-'+FRAID[f.dataset.fight]+'-combat'}
  if(e.target.closest('#toRaids'))document.getElementById('raids').scrollIntoView({behavior:'smooth'})});
 route();
 syncSeg();render();
