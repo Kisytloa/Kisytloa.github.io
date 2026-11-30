@@ -7,7 +7,27 @@
 <title>Grimoire Aion 2</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="author" content="Kisytloa">
-<meta name="description" content="Récapitulatif des mécaniques de tous les raids d'Aion 2, avec accès aux guides complets.">
+<meta name="description" content="Toutes les mécaniques des raids d'Aion 2, boss par boss : Ludra, Corroded. Fiches, paliers de PV, déroulé de combat et quiz. Par Kisytloa.">
+<link rel="canonical" href="https://kisytloa.github.io/">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Grimoire Aion 2">
+<meta property="og:title" content="Grimoire Aion 2 · guides des raids">
+<meta property="og:description" content="Toutes les mécaniques des raids d'Aion 2, boss par boss : Ludra, Corroded. Fiches, paliers de PV, déroulé de combat et quiz. Par Kisytloa.">
+<meta property="og:url" content="https://kisytloa.github.io/">
+<meta property="og:image" content="https://kisytloa.github.io/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Grimoire Aion 2 par Kisytloa">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Grimoire Aion 2 · guides des raids">
+<meta name="twitter:description" content="Toutes les mécaniques des raids d'Aion 2, boss par boss : Ludra, Corroded.">
+<meta name="twitter:image" content="https://kisytloa.github.io/img/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@700;800&family=Golos+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap">
 <style>
@@ -243,6 +263,31 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
 @media(max-width:600px){.rtabs a{padding:12px 10px 10px;font-size:14px}.top-dc{display:none}.top .in{row-gap:6px}.brand small{display:none}.hero{min-height:560px;padding-block:90px 48px}.hero>img{object-position:32% 30%}.hero::after{background:linear-gradient(180deg,rgba(10,14,30,.25),rgba(10,14,30,.62) 45%,var(--bg) 96%)}.top nav{order:3;flex-basis:100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.top nav a{white-space:nowrap;flex:0 0 auto;padding:6px 9px}.top nav{gap:2px;-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent);mask-image:linear-gradient(90deg,#000 90%,transparent)}.brand{font-size:17px;white-space:nowrap}.top .in{gap:10px}.brand{flex:1}}
 @media(max-width:820px){.portals{grid-template-columns:minmax(0,1fr)}.portal{min-height:360px}.raids2{grid-template-columns:minmax(0,1fr)}.tools{position:static}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.portal>img,.card,.go,.portal{transition:none}.now.hit{animation:none}}
+.hbtn{display:inline-flex;align-items:center;gap:8px;font:600 13px var(--fb);color:var(--mut);background:var(--s1);border:1px solid var(--line);border-radius:999px;padding:6px 12px;cursor:pointer;white-space:nowrap}
+.hbtn:hover{color:var(--ink);border-color:color-mix(in srgb,var(--gold) 50%,var(--line))}
+.hbtn kbd{font:600 11px var(--fm);color:var(--mut);border:1px solid var(--line);border-radius:5px;padding:1px 5px;background:var(--s2)}
+.hbtn.lang{font-family:var(--fm);letter-spacing:.5px;padding:6px 11px}
+.hbtn.lang b{color:var(--gold)}
+#cmdk{width:min(640px,calc(100vw - 24px));max-height:min(72vh,640px);margin:12vh auto auto;padding:0;border:1px solid var(--line);border-radius:16px;background:var(--s1);color:var(--ink);box-shadow:0 30px 80px -20px rgba(0,0,0,.9);overflow:hidden}
+#cmdk[open]{display:flex;flex-direction:column}
+#cmdk::backdrop{background:rgba(8,6,12,.7);backdrop-filter:blur(3px)}
+.ck-in{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--line)}
+.ck-in svg{flex:0 0 auto;color:var(--gold)}
+.ck-in input{flex:1;background:none;border:0;outline:0;color:var(--ink);font:500 17px var(--fb)}
+.ck-in kbd{font:600 11px var(--fm);color:var(--mut);border:1px solid var(--line);border-radius:5px;padding:2px 6px}
+.ck-list{overflow-y:auto;padding:6px;flex:1}
+.ck-g{font:600 11px var(--fm);letter-spacing:1px;text-transform:uppercase;color:var(--mut);padding:10px 10px 4px}
+.ck-it{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:2px 10px;align-items:center;width:100%;text-align:left;font:inherit;color:var(--ink);background:none;border:0;border-radius:10px;padding:8px 10px;cursor:pointer}
+.ck-it i{width:9px;height:9px;border-radius:50%;background:var(--b,var(--gold));grid-row:span 2}
+.ck-it b{font-weight:600;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ck-it small{grid-column:2;color:var(--mut);font-size:12.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ck-it em{font-style:normal;font:600 11px var(--fm);color:var(--mut);grid-row:1/span 2;grid-column:3}
+.ck-it[aria-selected=true]{background:var(--s2);box-shadow:inset 3px 0 0 var(--b,var(--gold))}
+.ck-it mark{background:none;color:var(--gold);padding:0;margin:0;border-radius:0;box-shadow:none}
+.ck-none{color:var(--mut);padding:22px 12px;text-align:center}
+.ck-foot{display:flex;gap:14px;flex-wrap:wrap;padding:9px 14px;border-top:1px solid var(--line);font-size:12px;color:var(--mut)}
+.ck-foot kbd{font:600 11px var(--fm);border:1px solid var(--line);border-radius:4px;padding:0 5px;margin-right:4px}
+@media(max-width:600px){.hbtn kbd,.hbtn .t{display:none}.hbtn{padding:7px 9px}#cmdk{margin-top:8px;max-height:80vh}.ck-foot{display:none}}
 </style>
 </head>
 <body>
@@ -250,6 +295,7 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
 <header class="top"><div class="in">
   <a class="brand" href="#accueil">Grimoire Aion 2 <small>par Kisytloa</small></a>
   <nav aria-label="Pages" id="mainNav"><a href="#accueil" data-nav="accueil">Accueil</a><div class="dd"><button type="button" class="ddb" id="raidBtn" aria-expanded="false" aria-controls="raidPanel">Raids <span id="raidCur"></span><i aria-hidden="true">▾</i></button></div><a href="#mecaniques" data-nav="mecaniques">Mécaniques</a></nav>
+  <button type="button" class="hbtn" id="ckBtn" aria-label="Rechercher" title="Rechercher (Ctrl K)"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span class="t">Rechercher</span><kbd>Ctrl K</kbd></button><button type="button" class="hbtn lang" id="langBtn" title="Read in English" aria-label="Read in English"><b>FR</b>/EN</button>
   <button type="button" class="dc top-dc" data-copy="Kiss_loa" title="Copier mon pseudo Discord"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M19.3 5.3A16.6 16.6 0 0 0 15.2 4l-.5 1a15.4 15.4 0 0 0-5.4 0l-.5-1a16.5 16.5 0 0 0-4.1 1.3C2 9.2 1.3 13 1.6 16.7a16.7 16.7 0 0 0 5 2.5l1.1-1.7c-.6-.2-1.2-.5-1.7-.9l.4-.3a11.9 11.9 0 0 0 11.2 0l.4.3c-.5.4-1.1.7-1.7.9l1.1 1.7a16.6 16.6 0 0 0 5-2.5c.4-4.3-.7-8-3.1-11.4ZM8.7 14.4c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Z"/></svg><span>Kiss_loa</span><em>Copié</em></button>
 </div><div class="ddp" id="raidPanel" hidden></div></header>
 
@@ -317,8 +363,31 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
 <footer class="band"><div class="in"><p class="by" style="margin:0 0 6px">Site conçu et réalisé par Kisytloa · Discord : <button type="button" class="dc foot-dc" data-copy="Kiss_loa" title="Copier mon pseudo Discord"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M19.3 5.3A16.6 16.6 0 0 0 15.2 4l-.5 1a15.4 15.4 0 0 0-5.4 0l-.5-1a16.5 16.5 0 0 0-4.1 1.3C2 9.2 1.3 13 1.6 16.7a16.7 16.7 0 0 0 5 2.5l1.1-1.7c-.6-.2-1.2-.5-1.7-.9l.4-.3a11.9 11.9 0 0 0 11.2 0l.4.3c-.5.4-1.1.7-1.7.9l1.1 1.7a16.6 16.6 0 0 0 5-2.5c.4-4.3-.7-8-3.1-11.4ZM8.7 14.4c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Z"/></svg><span>Kiss_loa</span><em>Copié</em></button></p>Guide fan non officiel. Mécaniques, images et schémas : guides d'Iruminati sur guidemmo.com, reformulés. Aion 2 et ses personnages appartiennent à leurs ayants droit.</div></footer>
 
 <dialog id="dlg" aria-labelledby="dTitle"><div id="dBody"></div></dialog>
+<dialog id="cmdk" aria-label="Recherche rapide"><div class="ck-in"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><input id="ckQ" type="text" enterkeyhint="go" autocomplete="off" spellcheck="false" placeholder="Boss, mécanique, raid…" aria-label="Rechercher" aria-controls="ckList" role="combobox" aria-expanded="true"><kbd>Échap</kbd></div><div class="ck-list" id="ckList" role="listbox" aria-label="Résultats"></div><div class="ck-foot"><span><kbd>↑</kbd><kbd>↓</kbd>naviguer</span><span><kbd>Entrée</kbd>ouvrir</span><span><kbd>Échap</kbd>fermer</span></div></dialog>
 
 <script>
+/* ===== langue ===== */
+const LANG=(()=>{let v=null;try{const q=new URLSearchParams(location.search).get('lang');if(q==='fr'||q==='en'){localStorage.setItem('grimoire-lang',q);return q}v=localStorage.getItem('grimoire-lang')}catch(e){}
+ if(v==='fr'||v==='en')return v;return /^fr\b/i.test(navigator.language||'fr')?'fr':'en'})();
+const EN=LANG==='en',L=(fr,en)=>EN?en:fr;
+document.documentElement.lang=LANG;
+const ST={"par Kisytloa":"by Kisytloa","Accueil":"Home","Mécaniques":"Mechanics","Copier mon pseudo Discord":"Copy my Discord username","Copié":"Copied","Un site de":"A site by",
+"Tous les raids d'Aion 2, leurs boss et toutes leurs mécaniques au même endroit. Chaque fiche renvoie au guide complet du raid, avec ses clips et son arène 3D.":"Every Aion 2 raid, its bosses and all their mechanics in one place. Each card links to the raid's full guide (in French), with its clips and 3D arena.",
+"Choisir un raid":"Pick a raid","Toutes les mécaniques":"All mechanics","Illustration : Aion 2":"Illustration: Aion 2","Les raids":"The raids","Déroulé d'un combat":"Fight walkthrough",
+"Choisissez un boss et lancez : sa barre de PV descend et chaque mécanique s'affiche au moment où elle tombe, avec l'action à faire.":"Pick a boss and start: its HP bar drops and each mechanic shows up when it happens, with what to do.",
+"Prêt":"Ready","Appuyez sur Lecture":"Press Play","Le combat se déroule en accéléré. Il s'arrête un instant à chaque mécanique.":"The fight plays fast-forwarded and pauses briefly at each mechanic.",
+"▶ Lecture":"▶ Play","↺ Recommencer":"↺ Restart","⏭ Mécanique suivante":"⏭ Next mechanic","Vitesse":"Speed","Ouvrir la fiche":"Open the card","Chronologie":"Timeline",
+"Chercher : orbe, Draupnir, blocage, Shugo…":"Search: orb, Draupnir, block, Shugo…","Chercher une mécanique":"Search a mechanic","Tout":"All","Attaques":"Attacks","Avec schéma 3D":"With 3D diagram",
+"Aucune fiche ne correspond. Essayez un autre mot ou retirez un filtre.":"No card matches. Try another word or remove a filter.","Prêt pour le raid ?":"Ready for the raid?",
+"Chaque réponse est expliquée, avec un lien vers la fiche.":"Each answer is explained, with a link to the card.","Site conçu et réalisé par Kisytloa · Discord :":"Site designed and built by Kisytloa · Discord:",
+"Guide fan non officiel. Mécaniques, images et schémas : guides d'Iruminati sur guidemmo.com, reformulés. Aion 2 et ses personnages appartiennent à leurs ayants droit.":"Unofficial fan guide. Mechanics, images and diagrams: Iruminati's guides on guidemmo.com, reworded. Aion 2 and its characters belong to their respective owners.",
+"Rechercher":"Search","Rechercher (Ctrl K)":"Search (Ctrl K)","Recherche rapide":"Quick search","Boss, mécanique, raid…":"Boss, mechanic, raid…","Échap":"Esc","Résultats":"Results","naviguer":"navigate","Entrée":"Enter","ouvrir":"open","fermer":"close"};
+if(EN){const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while((n=w.nextNode())){const t=n.nodeValue.trim();if(t&&ST[t])n.nodeValue=n.nodeValue.replace(t,ST[t])}
+ document.querySelectorAll('[title],[aria-label],[placeholder]').forEach(el=>['title','aria-label','placeholder'].forEach(a=>{const v=el.getAttribute(a);if(v&&ST[v])el.setAttribute(a,ST[v])}));
+ const lb=document.getElementById('langBtn');lb.innerHTML='FR/<b>EN</b>';lb.title='Lire en français';lb.setAttribute('aria-label','Lire en français');
+ document.querySelector('meta[name=description]').content="Every Aion 2 raid mechanic, boss by boss: Ludra, Corroded. Cards, HP thresholds, fight walkthrough and quiz. By Kisytloa."}
+document.getElementById('langBtn').addEventListener('click',()=>{try{localStorage.setItem('grimoire-lang',EN?'fr':'en')}catch(e){}
+ const u=new URL(location.href);u.searchParams.set('lang',EN?'fr':'en');location.replace(u.href)});
 function run(CFG,DATA,QZ){
 const RAIDS=CFG.raids;
 const SITE={},RAID={},BOSS={},FIGHTS={},FN={},STATES={},FX={},FRAID={};
@@ -333,8 +402,8 @@ const hpNums=d=>{if(d.kind!=='mech'||!d.hp)return[];let n=(d.hp.match(/\d+/g)||[
 /* ===== construction depuis data/raids.json ===== */
 const nF=id=>DATA.filter(d=>d.raid===id).length;
 const panel=document.getElementById('raidPanel'),rbtn=document.getElementById('raidBtn');
-panel.innerHTML=RAIDS.map(r=>`<a href="#raid-${esc(r.id)}" data-raid="${esc(r.id)}" style="--c:${r.color}"><img src="${esc(r.cover)}" alt=""><b>${esc(r.name)}</b><em>${nF(r.id)} fiches</em><small>${esc(r.bosses.map(b=>b.name).join(' · '))}</small></a>`).join('')
- +(CFG.upcoming?`<div class="soon"><b>${esc(CFG.upcoming.name)}</b> · bientôt</div>`:'')+`<a class="all" href="#accueil" data-allraids>Voir tous les raids sur l'accueil</a>`;
+panel.innerHTML=RAIDS.map(r=>`<a href="#raid-${esc(r.id)}" data-raid="${esc(r.id)}" style="--c:${r.color}"><img src="${esc(r.cover)}" alt=""><b>${esc(r.name)}</b><em>${nF(r.id)} ${L('fiches','cards')}</em><small>${esc(r.bosses.map(b=>b.name).join(' · '))}</small></a>`).join('')
+ +(CFG.upcoming?`<div class="soon"><b>${esc(CFG.upcoming.name)}</b> · ${L('bientôt','coming soon')}</div>`:'')+`<a class="all" href="#accueil" data-allraids>${L("Voir tous les raids sur l'accueil",'See all raids on the home page')}</a>`;
 const ddClose=()=>{panel.classList.remove('open');panel.hidden=true;rbtn.setAttribute('aria-expanded','false')};
 const ddOpen=()=>{panel.classList.add('open');panel.hidden=false;rbtn.setAttribute('aria-expanded','true');const b=rbtn.getBoundingClientRect(),w=panel.offsetWidth;panel.style.left=Math.max(16,Math.min(b.left,innerWidth-w-16))+'px';const f=panel.querySelector('a');if(f)f.focus({preventScroll:true})};
 rbtn.addEventListener('click',e=>{e.stopPropagation();panel.classList.contains('open')?ddClose():ddOpen()});
@@ -344,11 +413,11 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&panel.classList.con
 addEventListener('resize',ddClose);
 document.getElementById('portals').innerHTML=RAIDS.map(r=>`<article class="portal" style="--c:${r.color}" data-fx="${esc(r.fx||'storm')}">
  <img src="${esc(r.cover)}" alt=""><h3><a href="#raid-${esc(r.id)}">${esc(r.name)}</a></h3><p class="what">${esc(r.desc)}</p>
- <div class="facts">${(r.facts||[]).map(f=>`<span>${esc(f)}</span>`).join('')}<span>${nF(r.id)} fiches</span></div>
+ <div class="facts">${(r.facts||[]).map(f=>`<span>${esc(f)}</span>`).join('')}<span>${nF(r.id)} ${L('fiches','cards')}</span></div>
  <div class="bosses" data-raid="${esc(r.id)}"></div>
- <div class="acts"><a class="go big" style="--c:${r.color}" href="#raid-${esc(r.id)}">Voir le raid →</a><a class="go" style="--c:${r.color}" href="${esc(r.site)}" target="_blank" rel="noopener">Guide complet ↗</a>${r.cheat?`<a class="go" style="--c:var(--gold)" href="${esc(r.cheat)}" target="_blank" rel="noopener">Antisèche ↗</a>`:''}</div></article>`).join('');
+ <div class="acts"><a class="go big" style="--c:${r.color}" href="#raid-${esc(r.id)}">${L('Voir le raid →','Open the raid →')}</a><a class="go" style="--c:${r.color}" href="${esc(r.site)}" target="_blank" rel="noopener">${L('Guide complet ↗','Full guide (French) ↗')}</a>${r.cheat?`<a class="go" style="--c:var(--gold)" href="${esc(r.cheat)}" target="_blank" rel="noopener">${L('Antisèche ↗','Cheat sheet (French) ↗')}</a>`:''}</div></article>`).join('');
 if(CFG.upcoming){const u=document.getElementById('upcoming');u.hidden=false;u.innerHTML=`<b>${esc(CFG.upcoming.name)}</b><span>${esc(CFG.upcoming.text)}</span>`}
-document.getElementById('raidSeg').innerHTML=`<button type="button" data-v="all" aria-pressed="true">Tous</button>`+RAIDS.map(r=>`<button type="button" data-v="${esc(r.id)}" aria-pressed="false">${esc(r.short)}</button>`).join('');
+document.getElementById('raidSeg').innerHTML=`<button type="button" data-v="all" aria-pressed="true">${L('Tous','All')}</button>`+RAIDS.map(r=>`<button type="button" data-v="${esc(r.id)}" aria-pressed="false">${esc(r.short)}</button>`).join('');
 const st={raid:'all',kind:'all',boss:null,q:'',only3d:false};
 
 /* portails : boutons boss */
@@ -359,9 +428,9 @@ document.addEventListener('click',e=>{const b=e.target.closest('.bosses button')
 function rail(k,b){const ms=DATA.filter(d=>d.boss===k);const pts=[];ms.forEach(d=>hpNums(d).forEach(v=>pts.push([v,d])));pts.sort((a,c)=>c[0]-a[0]);
  const loop=ms.some(d=>/→/.test(d.hp||''));const cyc=ms.filter(d=>d.kind==='atk'||/cycle/i.test(d.hp||''));
  return `<div class="rl" style="--b:${b[1]}"><div class="rlh"><b>${esc(b[0])}</b><small>${esc(b[3])}</small></div>
- <div class="bar">${loop?'<div class="loop" style="left:0;width:50%"></div>':''}${pts.map(([v,d],j)=>`<button type="button" class="mk${j%2?' lo':''}" style="left:${100-v}%" data-i="${d.i}" title="${esc(d.n)} · ${v} %" aria-label="${esc(d.n)} à ${v} %"><span>${v}</span></button>`).join('')}</div>
+ <div class="bar">${loop?'<div class="loop" style="left:0;width:50%"></div>':''}${pts.map(([v,d],j)=>`<button type="button" class="mk${j%2?' lo':''}" style="left:${100-v}%" data-i="${d.i}" title="${esc(d.n)} · ${v} %" aria-label="${esc(d.n)} ${L('à','at')} ${v} %"><span>${v}</span></button>`).join('')}</div>
  <ol class="rlist">${pts.map(([v,d])=>`<li><button type="button" data-i="${d.i}"><b>${v} %</b>${esc(d.n)}</button></li>`).join('')}</ol>
- ${cyc.length?`<p class="cycl">Cycle : ${cyc.map(d=>`<button type="button" data-i="${d.i}">${esc(d.n)}</button>`).join(', ')}</p>`:''}</div>`}
+ ${cyc.length?`<p class="cycl">${L('Cycle : ','Cycle: ')}${cyc.map(d=>`<button type="button" data-i="${d.i}">${esc(d.n)}</button>`).join(', ')}</p>`:''}</div>`}
 
 /* filtres */
 const chips=document.getElementById('bossChips');
@@ -375,24 +444,24 @@ document.getElementById('only3d').addEventListener('change',e=>{st.only3d=e.targ
 
 function cardHTML(d,words){const b=BOSS[d.boss],img=d.img||(d.diag[0]&&d.diag[0][0]);
   return `<button type="button" class="card" data-i="${d.i}" style="--b:${b[1]}"><div class="pic">${img?`<img src="img/${esc(img)}.webp" alt="" loading="lazy">`:`<div class="ph">${esc(b[0])}</div>`}${d.hp?`<span class="hpb">${esc(d.hp)}</span>`:''}</div>
-  <div class="body"><div class="meta"><span>${esc(b[0])}</span><em>${d.kind==='mech'?'Mécanique':esc(d.k)}</em></div><h4>${hl(d.n,words)}</h4><p>${hl(d.p[0].length>150?d.p[0].slice(0,147)+'…':d.p[0],words)}</p>
-  <div class="badges">${d.sim?'<span class="b3">Schéma 3D</span>':''}${d.vid?'<span class="bv">Précisions vidéo</span>':''}${d.warn?'<span>Attention</span>':''}</div></div></button>`}
+  <div class="body"><div class="meta"><span>${esc(b[0])}</span><em>${d.kind==='mech'?L('Mécanique','Mechanic'):esc(d.k)}</em></div><h4>${hl(d.n,words)}</h4><p>${hl(d.p[0].length>150?d.p[0].slice(0,147)+'…':d.p[0],words)}</p>
+  <div class="badges">${d.sim?`<span class="b3">${L('Schéma 3D','3D diagram')}</span>`:''}${d.vid?`<span class="bv">${L('Précisions vidéo','Video notes')}</span>`:''}${d.warn?`<span>${L('Attention','Warning')}</span>`:''}</div></div></button>`}
 function render(){const words=st.q.split(/\s+/).filter(Boolean);
  const list=DATA.filter(d=>(st.raid==='all'||d.raid===st.raid)&&(st.kind==='all'||d.kind===st.kind)&&(!st.boss||d.boss===st.boss)&&(!st.only3d||d.sim)&&words.every(w=>d.txt.includes(w)))
   .sort((a,b)=>order[a.boss]-order[b.boss]||(a.kind===b.kind?0:a.kind==='mech'?-1:1)||(Math.max(...hpNums(b),0)-Math.max(...hpNums(a),0)));
- document.getElementById('count').textContent=list.length+' fiche'+(list.length>1?'s':'');
+ document.getElementById('count').textContent=list.length+' '+L('fiche','card')+(list.length>1?'s':'');
  document.getElementById('empty').hidden=list.length>0;
  document.getElementById('grid').innerHTML=list.map(d=>cardHTML(d,words)).join('')}
 
 /* fiche détaillée */
 const dlg=document.getElementById('dlg'),dBody=document.getElementById('dBody');
 function open(i){const d=DATA[i],b=BOSS[d.boss],site=SITE[d.raid],img=d.img||(d.diag[0]&&d.diag[0][0]);
- dBody.innerHTML=`<div class="dh">${img?`<img src="img/${esc(img)}.webp" alt="">`:''}<button class="x" type="button" aria-label="Fermer">×</button></div>
- <div class="db" style="--b:${b[1]}"><div class="meta">${esc(RAID[d.raid])} · ${esc(b[0])} · ${d.kind==='mech'?'Mécanique':esc(d.k)}${d.hp?' · '+esc(d.hp):''}${d.hp2?' '+esc(d.hp2):''}</div><h3 id="dTitle">${esc(d.n)}</h3>
+ dBody.innerHTML=`<div class="dh">${img?`<img src="img/${esc(img)}.webp" alt="">`:''}<button class="x" type="button" aria-label="${L('Fermer','Close')}">×</button></div>
+ <div class="db" style="--b:${b[1]}"><div class="meta">${esc(RAID[d.raid])} · ${esc(b[0])} · ${d.kind==='mech'?L('Mécanique','Mechanic'):esc(d.k)}${d.hp?' · '+esc(d.hp):''}${d.hp2?' '+esc(d.hp2):''}</div><h3 id="dTitle">${esc(d.n)}</h3>
  ${d.p.map(x=>`<p>${esc(x)}</p>`).join('')}${d.ol&&d.ol.length?`<ol>${d.ol.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`:''}
- ${d.tip?`<div class="box" style="--c:#3fd77a"><b>Astuce</b>${esc(d.tip)}</div>`:''}${d.warn?`<div class="box" style="--c:#ff5a4a"><b>Attention</b>${esc(d.warn)}</div>`:''}${d.vid?`<div class="box" style="--c:#d4a85a"><b>Vidéo</b>${rich(d.vid)}</div>`:''}
+ ${d.tip?`<div class="box" style="--c:#3fd77a"><b>${L('Astuce','Tip')}</b>${esc(d.tip)}</div>`:''}${d.warn?`<div class="box" style="--c:#ff5a4a"><b>${L('Attention','Warning')}</b>${esc(d.warn)}</div>`:''}${d.vid?`<div class="box" style="--c:#d4a85a"><b>${L('Vidéo','Video')}</b>${rich(d.vid)}</div>`:''}
  ${d.diag.length?`<div class="diags">${d.diag.map(([f,c])=>`<figure><img src="img/${esc(f)}.webp" alt="${esc(c)}" loading="lazy"><figcaption>${esc(c)}</figcaption></figure>`).join('')}</div>`:''}
- <div class="acts"><a class="go big" style="--c:${b[1]}" href="${site+d.anchor}" target="_blank" rel="noopener">Voir dans le guide ${esc(RAID[d.raid])} ↗</a>${d.sim?`<a class="go" style="--c:var(--gold)" href="${site}#sim-${esc(d.sim)}" target="_blank" rel="noopener">Schéma 3D animé ↗</a>`:''}</div></div>`;
+ <div class="acts"><a class="go big" style="--c:${b[1]}" href="${site+d.anchor}" target="_blank" rel="noopener">${L('Voir dans le guide '+esc(RAID[d.raid])+' ↗','Open in the '+esc(RAID[d.raid])+' guide (French) ↗')}</a>${d.sim?`<a class="go" style="--c:var(--gold)" href="${site}#sim-${esc(d.sim)}" target="_blank" rel="noopener">${L('Schéma 3D animé ↗','Animated 3D diagram ↗')}</a>`:''}</div></div>`;
  dlg.showModal();dBody.querySelector('.x').focus()}
 document.addEventListener('click',e=>{const t=e.target.closest('[data-i]');if(t&&!t.closest('dialog'))open(+t.dataset.i);if(e.target.classList.contains('x'))dlg.close()});
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
@@ -437,23 +506,23 @@ function loadFight(id){F.id=id;F.hp=100;F.play=false;F.idx=0;F.hold=0;F.cur=null
  document.querySelectorAll('#fightChips button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===id));
  $('stage').style.setProperty('--b',FN[id][1]);$('fName').textContent=FN[id][0];
  $('hpbar').querySelectorAll('s').forEach(s=>s.remove());$('hpbar').insertAdjacentHTML('beforeend',F.ev.map((e,j)=>`<s data-j="${j}" style="left:${e.v}%"></s>`).join(''));
- $('flog').innerHTML='<h3>Chronologie</h3><p class="muted">Les mécaniques apparaissent ici au fil du combat.</p>';
- show('Prêt','Appuyez sur Lecture',`${F.ev.filter(e=>!e.st).length} mécaniques et ${F.ev.filter(e=>e.st).length} changements d'état à venir.`,'');$('fCard').hidden=true;$('fPlay').textContent='▶ Lecture';paint()}
+ $('flog').innerHTML=`<h3>${L('Chronologie','Timeline')}</h3><p class="muted">${L('Les mécaniques apparaissent ici au fil du combat.','Mechanics appear here as the fight goes on.')}</p>`;
+ show(L('Prêt','Ready'),L('Appuyez sur Lecture','Press Play'),L(`${F.ev.filter(e=>!e.st).length} mécaniques et ${F.ev.filter(e=>e.st).length} changements d'état à venir.`,`${F.ev.filter(e=>!e.st).length} mechanics and ${F.ev.filter(e=>e.st).length} state changes ahead.`),'');$('fCard').hidden=true;$('fPlay').textContent=L('▶ Lecture','▶ Play');paint()}
 function show(l,t,p,cls){const n=$('now');n.className='now'+(cls?' '+cls:'');void n.offsetWidth;$('nLbl').textContent=l;$('nTitle').textContent=t;$('nText').textContent=p;if(cls==='hit'&&!RM)n.classList.add('hit')}
 function paint(){$('fFill').style.width=F.hp+'%';$('fPct').textContent=Math.max(0,Math.ceil(F.hp))+' %';$('hpbar').querySelectorAll('s').forEach(s=>s.classList.toggle('done',+s.dataset.j<F.idx));$('fGhost').style.width=F.hp+'%'}
 function trigger(){const e=F.ev[F.idx++];F.hp=Math.min(F.hp,e.v);F.hold=e.st?1800:2800;
- if(e.st){show(`${Math.round(e.v)} % · changement d'état`,e.t,e.x,'state');$('fCard').hidden=true;F.cur=null;$('flog').insertAdjacentHTML('beforeend',`<button type="button" class="st" disabled><b>${Math.round(e.v)} %</b><span>${esc(e.t)}</span></button>`)}
+ if(e.st){show(`${Math.round(e.v)} % · ${L("changement d'état",'state change')}`,e.t,e.x,'state');$('fCard').hidden=true;F.cur=null;$('flog').insertAdjacentHTML('beforeend',`<button type="button" class="st" disabled><b>${Math.round(e.v)} %</b><span>${esc(e.t)}</span></button>`)}
  else{const d=e.d;show(`${e.v} % · ${BOSS[d.boss][0]}`,d.n,(sent(d.p[0])+' '+sent(d.tip||d.warn||'')).trim(),'hit');F.cur=d;$('fCard').hidden=false;$('flog').insertAdjacentHTML('beforeend',`<button type="button" data-i="${d.i}"><b>${e.v} %</b><span>${esc(d.n)}</span></button>`)}
  const m=$('flog').querySelector('.muted');if(m)m.remove();$('flog').scrollTop=1e5;paint()}
-function atkShow(){const fx=FX[F.id],bs=fx.split&&fx.bosses.length>1?[F.hp>fx.split?fx.bosses[0]:fx.bosses[1]]:FIGHTS[F.id];const at=DATA.filter(d=>bs.includes(d.boss)&&d.kind==='atk');if(!at.length)return;const d=at[F.atkI++%at.length];show('Attaque du cycle · '+BOSS[d.boss][0],d.n,sent(d.tip||d.p[0]),'');F.cur=d;$('fCard').hidden=false}
+function atkShow(){const fx=FX[F.id],bs=fx.split&&fx.bosses.length>1?[F.hp>fx.split?fx.bosses[0]:fx.bosses[1]]:FIGHTS[F.id];const at=DATA.filter(d=>bs.includes(d.boss)&&d.kind==='atk');if(!at.length)return;const d=at[F.atkI++%at.length];show(L('Attaque du cycle · ','Cycle attack · ')+BOSS[d.boss][0],d.n,sent(d.tip||d.p[0]),'');F.cur=d;$('fCard').hidden=false}
 let fl=0;function fLoop(ts){const dt=Math.min(.1,(ts-(fl||ts))/1000);fl=ts;
  if(F.play){if(F.hold>0)F.hold-=dt*1000*Math.sqrt(F.speed);else{F.hp-=dt*F.speed*100/48;
    if(F.idx<F.ev.length&&F.hp<=F.ev[F.idx].v)trigger();else if(F.lastTick-F.hp>=4.5){F.lastTick=F.hp;atkShow()}
-   if(F.hp<=0){F.hp=0;F.play=false;$('fPlay').textContent='▶ Rejouer';show('0 %','Boss vaincu',`Récapitulatif : ${F.ev.filter(e=>!e.st).length} mécaniques passées. Ouvrez-les depuis la chronologie.`,'');$('fCard').hidden=true}
+   if(F.hp<=0){F.hp=0;F.play=false;$('fPlay').textContent=L('▶ Rejouer','▶ Replay');show('0 %',L('Boss vaincu','Boss defeated'),L(`Récapitulatif : ${F.ev.filter(e=>!e.st).length} mécaniques passées. Ouvrez-les depuis la chronologie.`,`Summary: ${F.ev.filter(e=>!e.st).length} mechanics cleared. Open them from the timeline.`),'');$('fCard').hidden=true}
    paint()}}
  requestAnimationFrame(fLoop)}
 requestAnimationFrame(fLoop);
-$('fPlay').addEventListener('click',()=>{if(F.hp<=0)loadFight(F.id);F.play=!F.play;$('fPlay').textContent=F.play?'❚❚ Pause':'▶ Lecture'});
+$('fPlay').addEventListener('click',()=>{if(F.hp<=0)loadFight(F.id);F.play=!F.play;$('fPlay').textContent=F.play?'❚❚ Pause':L('▶ Lecture','▶ Play')});
 $('fReset').addEventListener('click',()=>loadFight(F.id));
 $('fNext').addEventListener('click',()=>{if(F.idx<F.ev.length){F.hold=0;trigger();F.lastTick=F.hp}});
 $('fCard').addEventListener('click',()=>{if(F.cur)open(F.cur.i)});
@@ -465,20 +534,20 @@ const Q={pool:QZ,raid:'all',n:10,deck:[],i:0,ok:0,streak:0,bestStreak:0,done:fal
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 function qStart(){Q.deck=shuffle(Q.pool).slice(0,10).map(q=>({q,opts:shuffle(q[3].map((t,k)=>[t,k===0]))}));Q.n=Q.deck.length;Q.i=0;Q.ok=0;Q.streak=0;Q.bestStreak=0;Q.done=false;Q.ans=false;qRender()}
 function qRender(){const c=$('qcard');
- if(Q.done){const best=+(lsGet('grimoire-quiz-best-'+Q.raid)||0);const msg=Q.ok>=Q.n-1?'Prêt pour le pull.':Q.ok>=Math.ceil(Q.n*.6)?'Presque : relisez les fiches ratées.':'Un tour par les guides avant le raid.';
-  c.innerHTML=`<div class="qtop"><span>Résultat</span><span>meilleur : ${best}/${Q.n}</span></div><h3>${Q.ok}/${Q.n} · ${esc(msg)}</h3><div class="acts"><button class="btn pri" type="button" id="qAgain">Rejouer avec de nouvelles questions</button></div>`;$('qAgain').onclick=qStart;qScore();return}
+ if(Q.done){const best=+(lsGet('grimoire-quiz-best-'+Q.raid)||0);const msg=Q.ok>=Q.n-1?L('Prêt pour le pull.','Ready to pull.'):Q.ok>=Math.ceil(Q.n*.6)?L('Presque : relisez les fiches ratées.','Almost: reread the cards you missed.'):L('Un tour par les guides avant le raid.','Read the guides before the raid.');
+  c.innerHTML=`<div class="qtop"><span>${L('Résultat','Result')}</span><span>${L('meilleur : ','best: ')}${best}/${Q.n}</span></div><h3>${Q.ok}/${Q.n} · ${esc(msg)}</h3><div class="acts"><button class="btn pri" type="button" id="qAgain">${L('Rejouer avec de nouvelles questions','Play again with new questions')}</button></div>`;$('qAgain').onclick=qStart;qScore();return}
  const it=Q.deck[Q.i],[b,ref,q]=it.q,bc=BOSS[b];
- c.innerHTML=`<div class="qtop"><span>Question ${Q.i+1}/${Q.n}</span><span>${Q.ok} bonne${Q.ok>1?'s':''} réponse${Q.ok>1?'s':''}</span></div><div class="qprog"><i style="width:${Q.i*100/Q.n}%"></i></div>
+ c.innerHTML=`<div class="qtop"><span>Question ${Q.i+1}/${Q.n}</span><span>${EN?Q.ok+' correct':`${Q.ok} bonne${Q.ok>1?'s':''} réponse${Q.ok>1?'s':''}`}</span></div><div class="qprog"><i style="width:${Q.i*100/Q.n}%"></i></div>
  <span class="qtag" style="--b:${bc[1]}">${esc(RAID[bc[2]])} · ${esc(bc[0])}</span><h3>${esc(q)}</h3>
  <div class="opts">${it.opts.map(([t],k)=>`<button type="button" data-k="${k}">${esc(t)}</button>`).join('')}</div><div id="qAfter"></div>`;
  c.querySelector('.opts').onclick=e=>{const btn=e.target.closest('button');if(!btn||Q.ans)return;Q.ans=true;const k=+btn.dataset.k,good=it.opts[k][1];
   c.querySelectorAll('.opts button').forEach((x,j)=>{x.disabled=true;if(it.opts[j][1])x.classList.add('ok');else if(j===k)x.classList.add('ko')});
   if(good){Q.ok++;Q.streak++;Q.bestStreak=Math.max(Q.bestStreak,Q.streak)}else Q.streak=0;
   const d=ref?DATA.find(x=>x.boss===b&&x.n===ref):null;
-  $('qAfter').innerHTML=`<div class="why"><b>${good?'Bien vu.':'Pas tout à fait.'}</b> ${esc(it.q[4])}</div><div class="acts" style="margin-top:10px"><button class="btn pri" type="button" id="qNext">${Q.i<Q.n-1?'Question suivante':'Voir le résultat'}</button>${d?`<button class="btn" type="button" data-i="${d.i}">Voir la fiche</button>`:''}</div>`;
+  $('qAfter').innerHTML=`<div class="why"><b>${good?L('Bien vu.','Correct.'):L('Pas tout à fait.','Not quite.')}</b> ${esc(it.q[4])}</div><div class="acts" style="margin-top:10px"><button class="btn pri" type="button" id="qNext">${Q.i<Q.n-1?L('Question suivante','Next question'):L('Voir le résultat','See the result')}</button>${d?`<button class="btn" type="button" data-i="${d.i}">${L('Voir la fiche','View the card')}</button>`:''}</div>`;
   $('qNext').onclick=()=>{Q.ans=false;if(Q.i<Q.n-1){Q.i++;qRender()}else{Q.done=true;if(Q.ok>+(lsGet('grimoire-quiz-best-'+Q.raid)||0))lsSet('grimoire-quiz-best-'+Q.raid,Q.ok);qRender()}};qScore()};
  qScore()}
-function qScore(){const best=+(lsGet('grimoire-quiz-best-'+Q.raid)||0);$('qscore').innerHTML=`<span class="big">${Q.ok}<small style="font-size:28px;color:var(--mut)">/${Q.n}</small></span>${Q.streak>=2?`<span class="streak">Série de ${Q.streak} bonnes réponses</span>`:''}<dl><dt>Questions passées</dt><dd>${Q.i+(Q.ans||Q.done?1:0)}/${Q.n}</dd><dt>Meilleure série</dt><dd>${Q.bestStreak}</dd><dt>Meilleur score</dt><dd>${best}/${Q.n}</dd><dt>Banque de questions</dt><dd>${Q.pool.length}</dd></dl><button class="btn" type="button" id="qRestart">Nouvelle partie</button>`;$('qRestart').onclick=qStart}
+function qScore(){const best=+(lsGet('grimoire-quiz-best-'+Q.raid)||0);$('qscore').innerHTML=`<span class="big">${Q.ok}<small style="font-size:28px;color:var(--mut)">/${Q.n}</small></span>${Q.streak>=2?`<span class="streak">${L(`Série de ${Q.streak} bonnes réponses`,`${Q.streak} correct in a row`)}</span>`:''}<dl><dt>${L('Questions passées','Questions done')}</dt><dd>${Q.i+(Q.ans||Q.done?1:0)}/${Q.n}</dd><dt>${L('Meilleure série','Best streak')}</dt><dd>${Q.bestStreak}</dd><dt>${L('Meilleur score','Best score')}</dt><dd>${best}/${Q.n}</dd><dt>${L('Banque de questions','Question bank')}</dt><dd>${Q.pool.length}</dd></dl><button class="btn" type="button" id="qRestart">${L('Nouvelle partie','New game')}</button>`;$('qRestart').onclick=qStart}
 qStart();
 
 
@@ -487,18 +556,18 @@ document.addEventListener('click',e=>{const b=e.target.closest('.dc');if(!b)retu
 
 /* ===== pages ===== */
 const sortF=(a,b)=>order[a.boss]-order[b.boss]||(a.kind===b.kind?0:a.kind==='mech'?-1:1)||(Math.max(...hpNums(b),0)-Math.max(...hpNums(a),0));
-const TABS=[['boss','Boss et paliers'],['fiches','Fiches'],['combat','Combat'],['quiz','Quiz']];
+const TABS=[['boss',L('Boss et paliers','Bosses & thresholds')],['fiches',L('Fiches','Cards')],['combat',L('Combat','Fight')],['quiz','Quiz']];
 function raidPage(r,tab){const ms=DATA.filter(d=>d.raid===r.id).sort(sortF);
- const head=`<section class="hero rhero" style="--c:${r.color}"><img src="${esc(r.cover)}" alt=""><div class="in"><p class="kick">Raid · ${esc(r.bosses.length)} boss</p><h1>${esc(r.name)}</h1><p class="sub">${esc(r.desc)}</p>
- <div class="facts">${(r.facts||[]).map(f=>`<span>${esc(f)}</span>`).join('')}<span>${ms.length} fiches</span></div>
- <div class="acts"><a class="go big" style="--c:${r.color}" href="${esc(r.site)}" target="_blank" rel="noopener">Ouvrir le guide complet ↗</a>${r.cheat?`<a class="go" style="--c:var(--gold)" href="${esc(r.cheat)}" target="_blank" rel="noopener">Antisèche ↗</a>`:''}</div></div></section>
- <div class="rtabwrap" id="rtabs" style="--c:${r.color}"><nav class="rtabs in" aria-label="Rubriques du raid">${TABS.map(([k,l])=>`<a href="#raid-${esc(r.id)}${k==='boss'?'':'-'+k}" class="${k===tab?'cur':''}"${k===tab?' aria-current="page"':''}>${l}</a>`).join('')}</nav></div>`;
- if(tab==='boss')return head+`<section class="band"><div class="in"><h2>Boss et paliers de PV</h2><p class="sub">Chaque point est une mécanique déclenchée à ce pourcentage de PV. Cliquez sur un point ou un nom pour ouvrir la fiche.</p>
+ const head=`<section class="hero rhero" style="--c:${r.color}"><img src="${esc(r.cover)}" alt=""><div class="in"><p class="kick">Raid · ${esc(r.bosses.length)} ${L('boss',r.bosses.length>1?'bosses':'boss')}</p><h1>${esc(r.name)}</h1><p class="sub">${esc(r.desc)}</p>
+ <div class="facts">${(r.facts||[]).map(f=>`<span>${esc(f)}</span>`).join('')}<span>${ms.length} ${L('fiches','cards')}</span></div>
+ <div class="acts"><a class="go big" style="--c:${r.color}" href="${esc(r.site)}" target="_blank" rel="noopener">${L('Ouvrir le guide complet ↗','Open the full guide (French) ↗')}</a>${r.cheat?`<a class="go" style="--c:var(--gold)" href="${esc(r.cheat)}" target="_blank" rel="noopener">${L('Antisèche ↗','Cheat sheet (French) ↗')}</a>`:''}</div></div></section>
+ <div class="rtabwrap" id="rtabs" style="--c:${r.color}"><nav class="rtabs in" aria-label="${L('Rubriques du raid','Raid sections')}">${TABS.map(([k,l])=>`<a href="#raid-${esc(r.id)}${k==='boss'?'':'-'+k}" class="${k===tab?'cur':''}"${k===tab?' aria-current="page"':''}>${l}</a>`).join('')}</nav></div>`;
+ if(tab==='boss')return head+`<section class="band"><div class="in"><h2>${L('Boss et paliers de PV','Bosses and HP thresholds')}</h2><p class="sub">${L('Chaque point est une mécanique déclenchée à ce pourcentage de PV. Cliquez sur un point ou un nom pour ouvrir la fiche.','Each dot is a mechanic triggered at that HP percentage. Click a dot or a name to open its card.')}</p>
  <div class="rgrp" style="--c:${r.color};margin-top:18px">${r.bosses.map(b=>rail(b.id,BOSS[b.id])).join('')}</div>
- <div class="fightacts">${(r.fights||[]).map(f=>`<button type="button" class="go" style="--c:${f.color}" data-fight="${esc(f.id)}">▶ Dérouler le combat : ${esc(f.name)}</button>`).join('')}</div></div></section>`;
- if(tab==='fiches')return head+`<section class="band"><div class="in"><h2>Toutes les fiches</h2><div class="grid">${ms.map(d=>cardHTML(d,[])).join('')}</div></div></section>`;
+ <div class="fightacts">${(r.fights||[]).map(f=>`<button type="button" class="go" style="--c:${f.color}" data-fight="${esc(f.id)}">▶ ${L('Dérouler le combat : ','Play the fight: ')}${esc(f.name)}</button>`).join('')}</div></div></section>`;
+ if(tab==='fiches')return head+`<section class="band"><div class="in"><h2>${L('Toutes les fiches','All cards')}</h2><div class="grid">${ms.map(d=>cardHTML(d,[])).join('')}</div></div></section>`;
  return head}
-const PAGES={accueil:'Accueil',mecaniques:'Mécaniques'};
+const PAGES={accueil:L('Accueil','Home'),mecaniques:L('Mécaniques','Mechanics')};
 let lastRaid=null;
 function route(){let h=decodeURIComponent((location.hash||'').slice(1)),v=h,r=null,tab='boss';
  if(h==='combat'||h==='quiz'){location.replace('#raid-'+(FRAID[F.id]||RAIDS[0].id)+'-'+h);return}
@@ -509,7 +578,7 @@ function route(){let h=decodeURIComponent((location.hash||'').slice(1)),v=h,r=nu
  if(r){document.getElementById('raidView').innerHTML=raidPage(r,tab);
   if(tab==='combat'){if(FRAID[F.id]!==r.id)loadFight(r.fights[0].id);fightChips(r.id);document.querySelectorAll('#fightChips button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===F.id))}
   if(tab==='quiz'&&Q.raid!==r.id){Q.raid=r.id;Q.pool=QZ.filter(q=>BOSS[q[0]]&&BOSS[q[0]][2]===r.id);qStart()}
-  if(tab==='quiz')document.getElementById('quizSub').textContent=`${Q.pool.length} questions sur ${r.name}, dont ${Q.n} tirées au hasard à chaque partie. Chaque réponse est expliquée, avec un lien vers la fiche.`}
+  if(tab==='quiz')document.getElementById('quizSub').textContent=L(`${Q.pool.length} questions sur ${r.name}, dont ${Q.n} tirées au hasard à chaque partie. Chaque réponse est expliquée, avec un lien vers la fiche.`,`${Q.pool.length} questions on ${r.name}, ${Q.n} drawn at random each game. Each answer is explained, with a link to the card.`)}
  const key=r?'raid-'+r.id:v;document.querySelectorAll('#mainNav a[data-nav]').forEach(a=>a.classList.toggle('cur',a.dataset.nav===key));
  document.getElementById('raidBtn').classList.toggle('cur',!!r);document.getElementById('raidCur').textContent=r?'· '+r.short:'';document.querySelectorAll('#raidPanel a[data-raid]').forEach(a=>a.classList.toggle('cur',!!r&&a.dataset.raid===r.id));
  const tl=r?TABS.find(([k])=>k===tab)[1]:'';
@@ -522,11 +591,47 @@ document.addEventListener('click',e=>{const f=e.target.closest('[data-fight]');i
  if(e.target.closest('#toRaids'))document.getElementById('raids').scrollIntoView({behavior:'smooth'})});
 route();
 syncSeg();render();
+
+/* ===== recherche rapide (Ctrl K) ===== */
+const ck=$('cmdk'),ckQ=$('ckQ'),ckL=$('ckList');let ckItems=[],ckSel=0;
+const norm=t=>String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const IDX=[];
+Object.entries(PAGES).forEach(([k,n])=>IDX.push({g:L('Pages','Pages'),t:n,s:'Grimoire Aion 2',h:'#'+k,c:'var(--gold)'}));
+RAIDS.forEach(r=>{IDX.push({g:'Raids',t:r.name,s:r.bosses.map(b=>b.name).join(' · '),h:'#raid-'+r.id,c:r.color,x:r.short+' '+TABS[0][1]});
+ r.bosses.forEach(b=>IDX.push({g:'Boss',t:b.name,s:r.short+' · '+b.sub+' · '+L('toutes ses fiches','all its cards'),b:b.id,c:b.color,e:nF(r.id)?DATA.filter(d=>d.boss===b.id).length+' '+L('fiches','cards'):''}));
+ TABS.slice(1).forEach(([k,l])=>IDX.push({g:'Raids',t:l+' · '+r.short,s:r.name,h:'#raid-'+r.id+'-'+k,c:r.color}))});
+DATA.forEach(d=>{const b=BOSS[d.boss];IDX.push({g:L('Fiches','Cards'),t:d.n,s:(b[0].startsWith(RAID[d.raid])?'':RAID[d.raid]+' · ')+b[0]+' · '+(d.kind==='mech'?L('Mécanique','Mechanic'):d.k)+(d.hp?' · '+d.hp:''),i:d.i,c:b[1],e:d.hp||'',body:d.p.join(' ')+' '+(d.tip||'')+' '+(d.ol||[]).join(' ')})});
+IDX.forEach(o=>{o.nt=norm(o.t);o.ns=norm(o.s+' '+(o.x||''));o.nb=norm(o.body||'')});
+const ckHL=(t,ws)=>{let h=esc(t);const n=norm(t);const marks=[];ws.forEach(w=>{const j=n.indexOf(w);if(j>=0)marks.push([j,j+w.length])});
+ if(!marks.length)return h;marks.sort((a,b)=>a[0]-b[0]);let out='',p=0;marks.forEach(([a,b])=>{if(a<p)return;out+=esc(t.slice(p,a))+'<mark>'+esc(t.slice(a,b))+'</mark>';p=b});return out+esc(t.slice(p))};
+function ckRender(){const ws=norm(ckQ.value).split(/\s+/).filter(Boolean);
+ let res;if(!ws.length)res=IDX.filter(o=>o.i==null);
+ else res=IDX.map(o=>{let sc=0;for(const w of ws){if(o.nt.startsWith(w))sc+=6;else if(o.nt.includes(w))sc+=4;else if(o.ns.includes(w))sc+=2;else if(o.nb.includes(w))sc+=1;else return null}return [sc+(o.i==null?1:0),o]}).filter(Boolean).sort((a,b)=>b[0]-a[0]).slice(0,40).map(x=>x[1]);
+ {const gs=[...new Set(res.map(o=>o.g))];res=gs.flatMap(g=>res.filter(o=>o.g===g))}
+ ckItems=res;ckSel=0;let g='';
+ ckL.innerHTML=res.length?res.map((o,k)=>(o.g!==g?`<div class="ck-g" role="presentation">${esc(g=o.g)}</div>`:'')+`<button type="button" class="ck-it" role="option" id="ck${k}" data-k="${k}" style="--b:${o.c}" aria-selected="${k===0}"><i></i><b>${ckHL(o.t,ws)}</b><small>${esc(o.s)}</small>${o.e?`<em>${esc(o.e)}</em>`:''}</button>`).join('')
+  :`<div class="ck-none">${L('Aucun résultat. Essayez « orbe », « Draupnir » ou un nom de boss.','No results. Try “orb”, “Draupnir” or a boss name.')}</div>`;
+ ckQ.setAttribute('aria-activedescendant',res.length?'ck0':'')}
+function ckMove(k){if(!ckItems.length)return;ckSel=(k+ckItems.length)%ckItems.length;ckL.querySelectorAll('.ck-it').forEach(b=>b.setAttribute('aria-selected',+b.dataset.k===ckSel));const el=$('ck'+ckSel);el.scrollIntoView({block:'nearest'});ckQ.setAttribute('aria-activedescendant','ck'+ckSel)}
+function ckGo(k){const o=ckItems[k];if(!o)return;ck.close();if(o.i!=null)open(o.i);else if(o.b){st.boss=o.b;st.raid=BOSS[o.b][2];st.kind='all';st.q='';$('q').value='';syncSeg();render();if(location.hash==='#mecaniques')route();else location.hash='mecaniques'}else location.hash=o.h.slice(1)}
+function ckOpen(){if(ck.open)return;ddClose();if(dlg.open)dlg.close();ckQ.value='';ckRender();ck.showModal();ckQ.focus()}
+if(/Mac|iP(hone|ad|od)/.test(navigator.platform||''))document.querySelector('#ckBtn kbd').textContent='⌘K';
+$('ckBtn').addEventListener('click',ckOpen);
+ckQ.addEventListener('input',ckRender);
+ckQ.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){e.preventDefault();ckMove(ckSel+1)}else if(e.key==='ArrowUp'){e.preventDefault();ckMove(ckSel-1)}else if(e.key==='Enter'){e.preventDefault();ckGo(ckSel)}else if(e.key==='Escape'){e.preventDefault();ck.close()}});
+ckL.addEventListener('click',e=>{const b=e.target.closest('.ck-it');if(b)ckGo(+b.dataset.k)});
+ckL.addEventListener('mousemove',e=>{const b=e.target.closest('.ck-it');if(b&&+b.dataset.k!==ckSel)ckMove(+b.dataset.k)});
+ck.addEventListener('click',e=>{if(e.target===ck)ck.close()});
+document.addEventListener('keydown',e=>{const typing=/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)||document.activeElement.isContentEditable;
+ if((e.ctrlKey||e.metaKey)&&!e.altKey&&e.key.toLowerCase()==='k'){e.preventDefault();ck.open?ck.close():ckOpen()}
+ else if(e.key==='/'&&!typing&&!ck.open){e.preventDefault();ckOpen()}});
 }
-(async()=>{try{const cfg=await (await fetch('data/raids.json')).json();
- const packs=await Promise.all(cfg.raids.map(r=>fetch('data/'+r.file).then(x=>x.json())));
+const getJ=async f=>{if(EN){try{const x=await fetch('data/en/'+f);if(x.ok)return await x.json()}catch(e){}}return (await fetch('data/'+f)).json()};
+(async()=>{try{let cfg=await (await fetch('data/raids.json')).json();
+ if(EN){try{const e=await (await fetch('data/en/raids.json')).json();cfg=Object.assign({},cfg,{upcoming:cfg.upcoming&&e.upcoming||cfg.upcoming,raids:cfg.raids.map(r=>e.raids.find(x=>x.id===r.id)||r)})}catch(x){}}
+ const packs=await Promise.all(cfg.raids.map(r=>getJ(r.file)));
  const DATA=[],QZ=[];packs.forEach((p,k)=>{p.fiches.forEach(f=>DATA.push(Object.assign({raid:cfg.raids[k].id},f)));(p.quiz||[]).forEach(q=>QZ.push([q.boss,q.ref,q.q,q.opts,q.why]))});
- run(cfg,DATA,QZ)}catch(e){document.getElementById('portals').innerHTML='<p class="loading">Les données n\'ont pas pu être chargées. Rechargez la page.</p>'}})();
+ run(cfg,DATA,QZ)}catch(e){document.getElementById('portals').innerHTML='<p class="loading">'+L("Les données n'ont pas pu être chargées. Rechargez la page.","The data could not be loaded. Reload the page.")+'</p>'}})();
 </script>
 </body>
 </html>
