@@ -2,6 +2,11 @@
  "items": [
   {
    "date": "2026-12-08",
+   "text": "Mon rôle (Tank, Soin, CàC, Distance), progression des fiches lues et clips au ralenti dans chaque fiche",
+   "link": "raid-ludra-fiches"
+  },
+  {
+   "date": "2026-12-08",
    "text": "Révision express dans l'onglet Quiz et définitions au survol dans les fiches",
    "link": "raid-ludra-quiz"
   },

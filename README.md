@@ -48,6 +48,12 @@ les fiches d'un nouveau raid qui parlent de « Draupnir » apparaissent donc seu
 - **Définitions au survol** : dans les fiches, les mots listés en `kw` dans `data/glossaire.json` (termes) et en 3e colonne de `vocab` sont soulignés en pointillé ; survol ou toucher = définition et lien vers le glossaire. Un mot n'est marqué qu'une fois par fiche.
 - **Quoi de neuf** : `data/nouveautes.json` (et `data/en/nouveautes.json`), le plus récent en premier. `link` : un hash du site (`raid-ludra`, `glossaire`…) ou une adresse complète.
 
+## Rôle, fiches lues, clips au ralenti
+
+- **Mon rôle** (Tank, Soin, CàC, Distance) : champ `roles` de chaque fiche (`["tank","soin","cac","dist"]`, vide si la fiche concerne tout le monde). Dans l'onglet Fiches d'un raid, les fiches du rôle choisi passent en premier ; dans la fiche, les phrases qui parlent de ce rôle sont surlignées. Filtre « Seulement mon rôle » sur la page Mécaniques. Choix gardé dans le navigateur (`grimoire-role`).
+- **Fiches lues** : une fiche ouverte est marquée « Lue » (`grimoire-lus`). Barre de progression dans l'onglet Fiches (avec « Remettre à zéro »), compteur sur l'accueil, filtre « Pas encore lues » sur la page Mécaniques.
+- **Clips** : champ `clips` de chaque fiche, chemins relatifs au guide du raid (`media/….mp4`, lus depuis `site` dans `data/raids.json`). Bouton « Voir le clip » sur l'image de la fiche, vitesse ×0,25 / ×0,5 / ×1 (gardée en mémoire), plusieurs clips possibles. Un fichier qui commence par `vid-` est crédité « vidéo Iruminati », les autres « clip guidemmo.com ».
+
 ## Compteur de visites
 
 GoatCounter (gratuit, sans cookies), actif uniquement sur kisytloa.github.io. Tableau de bord : https://kisytloa.goatcounter.com

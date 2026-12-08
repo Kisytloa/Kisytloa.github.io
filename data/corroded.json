@@ -16,7 +16,14 @@
    "vid": "Elle se bloque aussi : si vous êtes coincé ou stacké avec d'autres, bloquez-la. Les distances s'écartent plus loin dans leur zone, les CàC se répartissent autour du boss.",
    "sim": "klaw-pluie",
    "diag": [],
-   "anchor": "#klawfly"
+   "anchor": "#klawfly",
+   "clips": [
+    "media/boss-1-attaque-pluie.mp4"
+   ],
+   "roles": [
+    "cac",
+    "dist"
+   ]
   },
   {
    "id": "klaw-toiles",
@@ -34,7 +41,11 @@
    "vid": "",
    "sim": "klaw-toiles",
    "diag": [],
-   "anchor": "#klawfly"
+   "anchor": "#klawfly",
+   "clips": [
+    "media/boss-1-attaque-toile.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "klaw-aoe",
@@ -52,7 +63,14 @@
    "vid": "L'esquive parfaite est facile : dashez au moment où la zone disparaît. Sinon, sortez simplement de la zone. Au CàC, bloquez.",
    "sim": "",
    "diag": [],
-   "anchor": "#klawfly"
+   "anchor": "#klawfly",
+   "clips": [
+    "media/boss-1-attaque-aoe.mp4"
+   ],
+   "roles": [
+    "cac",
+    "dist"
+   ]
   },
   {
    "id": "klaw-laser",
@@ -70,7 +88,11 @@
    "vid": "",
    "sim": "klaw-laser",
    "diag": [],
-   "anchor": "#klawfly"
+   "anchor": "#klawfly",
+   "clips": [
+    "media/boss-1-attaque-laser.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "klaw-poursuite",
@@ -88,7 +110,11 @@
    "vid": "",
    "sim": "klaw-poursuite",
    "diag": [],
-   "anchor": "#klawfly"
+   "anchor": "#klawfly",
+   "clips": [
+    "media/boss-1-attaque-enterre.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "blatt-charge-cone",
@@ -106,7 +132,13 @@
    "vid": "",
    "sim": "blatt-charge",
    "diag": [],
-   "anchor": "#blatt"
+   "anchor": "#blatt",
+   "clips": [
+    "media/boss-2-attaque-dash-cone.mp4"
+   ],
+   "roles": [
+    "cac"
+   ]
   },
   {
    "id": "blatt-zikel",
@@ -124,7 +156,14 @@
    "vid": "Iruminati parle d'une détection entre 15 et 40 m (le guide écrit 15 à 30 m). Les CàC peuvent bloquer ces lignes, les distances non : la plupart des wipes viennent de Rôdeurs restés loin qui ont fait apparaître 4 ou 5 lignes sur le raid.",
    "sim": "blatt-zikel",
    "diag": [],
-   "anchor": "#blatt"
+   "anchor": "#blatt",
+   "clips": [
+    "media/boss-2-attaque-zikel.mp4"
+   ],
+   "roles": [
+    "cac",
+    "dist"
+   ]
   },
   {
    "id": "blatt-yeux-rouges",
@@ -142,7 +181,14 @@
    "vid": "",
    "sim": "blatt-yeux",
    "diag": [],
-   "anchor": "#blatt"
+   "anchor": "#blatt",
+   "clips": [
+    "media/boss-2-attaque-yeux.mp4"
+   ],
+   "roles": [
+    "cac",
+    "dist"
+   ]
   },
   {
    "id": "blatt-cross-grab",
@@ -160,7 +206,13 @@
    "vid": "",
    "sim": "",
    "diag": [],
-   "anchor": "#blatt"
+   "anchor": "#blatt",
+   "clips": [
+    "media/boss-2-attaque-double-grab.mp4"
+   ],
+   "roles": [
+    "dist"
+   ]
   },
   {
    "id": "blatt-cercles-draupnir",
@@ -178,7 +230,11 @@
    "vid": "Attaque absente du texte du guide, montrée dans la vidéo vers 26:20.",
    "sim": "",
    "diag": [],
-   "anchor": "#blatt"
+   "anchor": "#blatt",
+   "clips": [
+    "media/vid-blatt-cercles.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "blatt-in-out",
@@ -196,7 +252,11 @@
    "vid": "Iruminati préfère rentrer directement au CàC du boss : de là, la dernière AoE est plus facile à esquiver, avec un petit dash dehors quand elle explose.",
    "sim": "blatt-inout",
    "diag": [],
-   "anchor": "#blatt"
+   "anchor": "#blatt",
+   "clips": [
+    "media/boss-2-attaque-in-out.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "barg-aoe-x3",
@@ -214,7 +274,11 @@
    "vid": "",
    "sim": "barg-aoe",
    "diag": [],
-   "anchor": "#bargott"
+   "anchor": "#bargott",
+   "clips": [
+    "media/boss-3-attaque-1-aoe.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "barg-zone-de-feu-split-damage",
@@ -237,7 +301,14 @@
      "Zone de feu posée au mur"
     ]
    ],
-   "anchor": "#bargott"
+   "anchor": "#bargott",
+   "clips": [
+    "media/boss-3-attaque-2-zone-de-feu-sink.mp4",
+    "media/vid-barg-lucioles.mp4"
+   ],
+   "roles": [
+    "soin"
+   ]
   },
   {
    "id": "barg-roulades",
@@ -255,7 +326,11 @@
    "vid": "",
    "sim": "barg-roulades",
    "diag": [],
-   "anchor": "#bargott"
+   "anchor": "#bargott",
+   "clips": [
+    "media/boss-3-attaque-3-roulade.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "barg-laser",
@@ -273,7 +348,11 @@
    "vid": "Il one-shot presque. Il se bloque ; l'esquive parfaite marcherait aussi (Iruminati n'en est pas sûr).",
    "sim": "barg-laser",
    "diag": [],
-   "anchor": "#bargott"
+   "anchor": "#bargott",
+   "clips": [
+    "media/boss-3-attaque-4-laser.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "barg-blind-orbes",
@@ -291,7 +370,11 @@
    "vid": "",
    "sim": "barg-blind",
    "diag": [],
-   "anchor": "#bargott"
+   "anchor": "#bargott",
+   "clips": [
+    "media/boss-3-attaque-5-blind-orbes.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "barg-epees-bombes",
@@ -309,7 +392,11 @@
    "vid": "Quand la zone apparaît, arrêtez-vous, laissez les autres bouger, puis allez droit sur votre bombe. Deux épées qui se touchent disparaissent toutes les deux : la bombe n'est alors plus retirée.",
    "sim": "",
    "diag": [],
-   "anchor": "#bargott"
+   "anchor": "#bargott",
+   "clips": [
+    "media/boss-3-attaque-6-epee-bombes.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "barg-trous-noirs",
@@ -327,7 +414,11 @@
    "vid": "",
    "sim": "",
    "diag": [],
-   "anchor": "#bargott"
+   "anchor": "#bargott",
+   "clips": [
+    "media/boss-3-attaque-7-trous-noirs.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "klaw-les-pierres",
@@ -349,7 +440,11 @@
    "vid": "",
    "sim": "klaw-pierres",
    "diag": [],
-   "anchor": "#m-klaw-0"
+   "anchor": "#m-klaw-0",
+   "clips": [
+    "media/boss-1-mecanique-callioux.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "klaw-les-orbes",
@@ -375,7 +470,11 @@
      "Placement en losange 1 à 8"
     ]
    ],
-   "anchor": "#m-klaw-1"
+   "anchor": "#m-klaw-1",
+   "clips": [
+    "media/boss-1-mecanique-orbes.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "blatt-tentacules",
@@ -411,7 +510,12 @@
      "Le boss annonce le projectile"
     ]
    ],
-   "anchor": "#m-blatt-0"
+   "anchor": "#m-blatt-0",
+   "clips": [
+    "media/boss-2-mecanique-tentacules.mp4",
+    "media/vid-blatt-tentacules-stades.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "blatt-zone-bleue",
@@ -445,7 +549,11 @@
      "La barre de cast de l'AoE"
     ]
    ],
-   "anchor": "#m-blatt-1"
+   "anchor": "#m-blatt-1",
+   "clips": [
+    "media/boss-2-mecanique-zones-bleus.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "barg-les-bombes",
@@ -480,7 +588,13 @@
      "Placement 1-8-4"
     ]
    ],
-   "anchor": "#m-barg-0"
+   "anchor": "#m-barg-0",
+   "clips": [
+    "media/boss-3-mecanic-1-bombes.mp4"
+   ],
+   "roles": [
+    "cac"
+   ]
   },
   {
    "id": "barg-la-plateforme",
@@ -501,7 +615,15 @@
    "vid": "",
    "sim": "barg-plateforme",
    "diag": [],
-   "anchor": "#m-barg-1"
+   "anchor": "#m-barg-1",
+   "clips": [
+    "media/boss-3-mecanique-2-50.mp4"
+   ],
+   "roles": [
+    "soin",
+    "cac",
+    "dist"
+   ]
   }
  ],
  "quiz": [

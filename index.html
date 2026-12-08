@@ -174,7 +174,27 @@ h2{font:800 clamp(28px,3.4vw,38px)/1.1 var(--fd);margin:0}
 .card p{margin:0;color:#cfc6b8;font-size:14px;line-height:1.5}
 .badges{display:flex;gap:6px;flex-wrap:wrap}
 .badges span{font:600 12px var(--fb);padding:2px 7px;border-radius:5px;background:var(--s2);color:var(--mut)}
-.badges .b3{color:var(--gold)}.badges .bv{color:var(--cy)}
+.badges .b3{color:var(--gold)}.badges .bv{color:var(--cy)}.badges .br{color:#17120a;background:var(--gold)}
+.card .pic .luv{position:absolute;left:8px;bottom:8px;display:none;font:600 12px var(--fb);padding:2px 8px;border-radius:5px;background:rgba(15,13,20,.85);color:var(--mut);border:1px solid var(--line)}
+.card.islu .pic .luv{display:block}
+.rolerow{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.rolerow .rl-l{font:600 14px var(--fb);color:var(--ink)}
+.rolerow .tg input:disabled+span{opacity:.45}
+.rhint{font-size:13px;color:var(--mut);margin:0}
+.myr{background:rgba(212,168,90,.16);box-shadow:inset 2px 0 0 var(--gold);border-radius:3px;padding:1px 4px;color:var(--ink)}
+.rnote{font:600 13px var(--fb);color:var(--gold)}
+.rfbar{display:grid;gap:12px;margin:14px 0 20px;padding:14px;background:var(--s1);border:1px solid var(--line);border-radius:14px}
+.prog{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap;font:500 14px var(--fb);color:var(--mut)}
+.prog b{color:var(--ink)}
+.prog .pb{flex:1 1 160px;height:6px;background:var(--s2);border-radius:3px;overflow:hidden;min-width:120px}
+.prog .pb i{display:block;height:100%;background:var(--c,var(--gold));transition:width .3s}
+.prog button{font:inherit;font-size:13px;color:var(--mut);background:none;border:0;text-decoration:underline;cursor:pointer;padding:4px}
+.rfh{font:700 18px var(--fd);margin:26px 0 12px}
+.rfh:first-child{margin-top:0}
+.playc{position:absolute;left:14px;bottom:14px;display:inline-flex;align-items:center;gap:8px;font:700 14px var(--fb);color:#17120a;background:var(--gold);border:0;border-radius:999px;padding:9px 16px;cursor:pointer;box-shadow:0 4px 18px rgba(0,0,0,.45)}
+.dh video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+.clipbar{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;font:500 13px var(--fb);color:var(--mut)}
+.clipbar .seg button{min-height:32px;padding:5px 10px}
 .empty{padding:30px;text-align:center;color:var(--mut);border:1px dashed var(--line);border-radius:14px;margin-top:16px}
 dialog{width:min(860px,calc(100vw - 32px));max-height:calc(100svh - 40px);padding:0;border:1px solid var(--line);border-radius:18px;background:var(--s1);color:var(--ink)}
 dialog::backdrop{background:rgba(5,4,8,.75)}
@@ -453,6 +473,7 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
       <div class="seg" id="kindSeg" role="group" aria-label="Type"><button type="button" data-v="all" aria-pressed="true">Tout</button><button type="button" data-v="mech" aria-pressed="false">Mécaniques</button><button type="button" data-v="atk" aria-pressed="false">Attaques</button></div>
     </div>
     <div class="trow"><div class="chips" id="bossChips"></div><label class="tg"><input type="checkbox" id="only3d"> Avec schéma 3D</label><label class="tg"><input type="checkbox" id="onlyFav"> ★ <span id="favLbl">Mes fiches</span></label><span class="count" id="count"></span></div>
+    <div class="rolerow" id="roleRow"></div>
   </div>
   <div class="grid" id="grid"></div>
   <div class="empty" id="empty" hidden>Aucune fiche ne correspond. Essayez un autre mot ou retirez un filtre.</div>
@@ -541,12 +562,12 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&panel.classList.con
 addEventListener('resize',ddClose);
 document.getElementById('portals').innerHTML=RAIDS.map(r=>`<article class="portal" style="--c:${r.color}" data-fx="${esc(r.fx||'storm')}">
  <img src="${esc(r.cover)}" alt=""><h3><a href="#raid-${esc(r.id)}">${esc(r.name)}</a></h3><p class="what">${esc(r.desc)}</p>
- <div class="facts">${(r.facts||[]).map(f=>`<span>${esc(f)}</span>`).join('')}<span>${nF(r.id)} ${L('fiches','cards')}</span></div>
+ <div class="facts">${(r.facts||[]).map(f=>`<span>${esc(f)}</span>`).join('')}<span>${nF(r.id)} ${L('fiches','cards')}</span><span data-progfact="${esc(r.id)}" hidden></span></div>
  <div class="bosses" data-raid="${esc(r.id)}"></div>
  <div class="acts"><a class="go big" style="--c:${r.color}" href="#raid-${esc(r.id)}">${L('Voir le raid →','Open the raid →')}</a><a class="go" style="--c:${r.color}" href="${esc(r.site)}" target="_blank" rel="noopener">${L('Guide complet ↗','Full guide (French) ↗')}</a>${r.cheat?`<a class="go" style="--c:var(--gold)" href="${esc(r.cheat)}" target="_blank" rel="noopener">${L('Antisèche ↗','Cheat sheet (French) ↗')}</a>`:''}</div></article>`).join('');
 if(CFG.upcoming){const u=document.getElementById('upcoming');u.hidden=false;u.innerHTML=`<b>${esc(CFG.upcoming.name)}</b><span>${esc(CFG.upcoming.text)}</span>`}
 document.getElementById('raidSeg').innerHTML=`<button type="button" data-v="all" aria-pressed="true">${L('Tous','All')}</button>`+RAIDS.map(r=>`<button type="button" data-v="${esc(r.id)}" aria-pressed="false">${esc(r.short)}</button>`).join('');
-const st={raid:'all',kind:'all',boss:null,q:'',only3d:false,onlyFav:false};
+const st={raid:'all',kind:'all',boss:null,q:'',only3d:false,onlyFav:false,onlyRole:false,unread:false};
 
 /* portails : boutons boss */
 document.querySelectorAll('.bosses').forEach(el=>{el.innerHTML=Object.entries(BOSS).filter(([,b])=>b[2]===el.dataset.raid).map(([k,b])=>`<button type="button" data-boss="${k}" style="--b:${b[1]}"><i></i>${esc(b[0])}</button>`).join('')});
@@ -573,24 +594,25 @@ document.getElementById('onlyFav').addEventListener('change',e=>{st.onlyFav=e.ta
 
 const sortF0=(a,b)=>order[a.boss]-order[b.boss]||(a.kind===b.kind?0:a.kind==='mech'?-1:1)||(Math.max(...hpNums(b),0)-Math.max(...hpNums(a),0));
 function cardHTML(d,words){const b=BOSS[d.boss],img=d.img||(d.diag[0]&&d.diag[0][0]);
-  return `<button type="button" class="card${FAV.has(d.id)?' isfav':''}" data-i="${d.i}" style="--b:${b[1]}"><div class="pic"><span class="fv" aria-hidden="true">★</span>${img?`<img src="img/${esc(img)}.webp" alt="" loading="lazy">`:`<div class="ph">${esc(b[0])}</div>`}${d.hp?`<span class="hpb">${esc(d.hp)}</span>`:''}</div>
+  return `<button type="button" class="card${FAV.has(d.id)?' isfav':''}${LUS.has(d.id)?' islu':''}" data-i="${d.i}" style="--b:${b[1]}"><div class="pic"><span class="fv" aria-hidden="true">★</span><span class="luv">✓ ${L('Lue','Read')}</span>${img?`<img src="img/${esc(img)}.webp" alt="" loading="lazy">`:`<div class="ph">${esc(b[0])}</div>`}${d.hp?`<span class="hpb">${esc(d.hp)}</span>`:''}</div>
   <div class="body"><div class="meta"><span>${esc(b[0])}</span><em>${d.kind==='mech'?L('Mécanique','Mechanic'):esc(d.k)}</em></div><h4>${hl(d.n,words)}</h4><p>${hl(d.p[0].length>150?d.p[0].slice(0,147)+'…':d.p[0],words)}</p>
-  <div class="badges">${d.sim?`<span class="b3">${L('Schéma 3D','3D diagram')}</span>`:''}${d.vid?`<span class="bv">${L('Précisions vidéo','Video notes')}</span>`:''}${d.warn?`<span>${L('Attention','Warning')}</span>`:''}</div></div></button>`}
+  <div class="badges">${hasRole(d)?`<span class="br">${L('Ton rôle','Your role')}</span>`:''}${d.sim?`<span class="b3">${L('Schéma 3D','3D diagram')}</span>`:''}${d.vid?`<span class="bv">${L('Précisions vidéo','Video notes')}</span>`:''}${d.warn?`<span>${L('Attention','Warning')}</span>`:''}</div></div></button>`}
 function render(){const words=st.q.split(/\s+/).filter(Boolean);
- const list=DATA.filter(d=>(st.raid==='all'||d.raid===st.raid)&&(st.kind==='all'||d.kind===st.kind)&&(!st.boss||d.boss===st.boss)&&(!st.only3d||d.sim)&&(!st.onlyFav||FAV.has(d.id))&&words.every(w=>d.txt.includes(w)))
+ const list=DATA.filter(d=>(st.raid==='all'||d.raid===st.raid)&&(st.kind==='all'||d.kind===st.kind)&&(!st.boss||d.boss===st.boss)&&(!st.only3d||d.sim)&&(!st.onlyFav||FAV.has(d.id))&&(!st.onlyRole||hasRole(d))&&(!st.unread||!LUS.has(d.id))&&words.every(w=>d.txt.includes(w)))
   .sort((a,b)=>order[a.boss]-order[b.boss]||(a.kind===b.kind?0:a.kind==='mech'?-1:1)||(Math.max(...hpNums(b),0)-Math.max(...hpNums(a),0)));
  document.getElementById('count').textContent=list.length+' '+L('fiche','card')+(list.length>1?'s':'');
  document.getElementById('empty').hidden=list.length>0;
- document.getElementById('empty').textContent=st.onlyFav&&!FAV.size?L("Aucune fiche dans « Mes fiches » pour l'instant. Ouvrez une fiche et cliquez sur l'étoile.",'No cards in “My cards” yet. Open a card and click the star.'):L('Aucune fiche ne correspond. Essayez un autre mot ou retirez un filtre.','No card matches. Try another word or remove a filter.');
+ document.getElementById('empty').textContent=st.unread&&!list.length&&!words.length?L('Tout est lu ici. Bien joué.','Everything here is read. Well done.'):st.onlyFav&&!FAV.size?L("Aucune fiche dans « Mes fiches » pour l'instant. Ouvrez une fiche et cliquez sur l'étoile.",'No cards in “My cards” yet. Open a card and click the star.'):L('Aucune fiche ne correspond. Essayez un autre mot ou retirez un filtre.','No card matches. Try another word or remove a filter.');
  document.getElementById('grid').innerHTML=list.map(d=>cardHTML(d,words)).join('')}
 
 /* fiche détaillée */
 const dlg=document.getElementById('dlg'),dBody=document.getElementById('dBody');
-function open(i){const d=DATA[i],b=BOSS[d.boss],site=SITE[d.raid],img=d.img||(d.diag[0]&&d.diag[0][0]),U=new Set(),G=t=>gloss(esc(t),U);$('gtPop').hidden=true;
- dBody.innerHTML=`<div class="dh">${img?`<img src="img/${esc(img)}.webp" alt="">`:''}<button class="x" type="button" aria-label="${L('Fermer','Close')}">×</button></div>
- <div class="db" style="--b:${b[1]}"><div class="meta">${esc(RAID[d.raid])} · ${esc(b[0])} · ${d.kind==='mech'?L('Mécanique','Mechanic'):esc(d.k)}${d.hp?' · '+esc(d.hp):''}${d.hp2?' '+esc(d.hp2):''}</div><div class="dtt"><h3 id="dTitle">${esc(d.n)}</h3><button type="button" class="star" data-fav="${esc(d.id)}" aria-pressed="${FAV.has(d.id)}"><b aria-hidden="true">★</b><span>${FAV.has(d.id)?L('Dans mes fiches','In my cards'):L('Ajouter à mes fiches','Add to my cards')}</span></button></div>
- ${d.p.map(x=>`<p>${G(x)}</p>`).join('')}${d.ol&&d.ol.length?`<ol>${d.ol.map(x=>`<li>${G(x)}</li>`).join('')}</ol>`:''}
- ${d.tip?`<div class="box" style="--c:#3fd77a"><b>${L('Astuce','Tip')}</b>${G(d.tip)}</div>`:''}${d.warn?`<div class="box" style="--c:#ff5a4a"><b>${L('Attention','Warning')}</b>${G(d.warn)}</div>`:''}${d.vid?`<div class="box" style="--c:#d4a85a"><b>${L('Vidéo','Video')}</b>${gloss(rich(d.vid),U)}</div>`:''}
+let CURF=-1;
+function open(i){CURF=i;const d=DATA[i],b=BOSS[d.boss],site=SITE[d.raid],img=d.img||(d.diag[0]&&d.diag[0][0]),U=new Set(),G=t=>gloss(esc(t),U),GR=t=>roleMark(G(t),d);LUS.add(d.id);lusSync();$('gtPop').hidden=true;
+ dBody.innerHTML=`<div class="dh">${img?`<img src="img/${esc(img)}.webp" alt="">`:''}${d.clips&&d.clips.length?`<button type="button" class="playc" data-clip="0">▶ ${L('Voir le clip','Watch the clip')}${d.clips.length>1?' ('+d.clips.length+')':''}</button>`:''}<button class="x" type="button" aria-label="${L('Fermer','Close')}">×</button></div>
+ <div class="db" style="--b:${b[1]}"><div class="clipbar" id="clipBar" hidden></div><div class="meta">${esc(RAID[d.raid])} · ${esc(b[0])} · ${d.kind==='mech'?L('Mécanique','Mechanic'):esc(d.k)}${d.hp?' · '+esc(d.hp):''}${d.hp2?' '+esc(d.hp2):''}</div><div class="dtt"><h3 id="dTitle">${esc(d.n)}</h3><button type="button" class="star" data-fav="${esc(d.id)}" aria-pressed="${FAV.has(d.id)}"><b aria-hidden="true">★</b><span>${FAV.has(d.id)?L('Dans mes fiches','In my cards'):L('Ajouter à mes fiches','Add to my cards')}</span></button></div>
+ ${hasRole(d)?`<div class="rnote">${L('Surligné : ce qui concerne ton rôle','Highlighted: what concerns your role')} (${esc(RNAME(ROLE))})</div>`:''}${d.p.map(x=>`<p>${GR(x)}</p>`).join('')}${d.ol&&d.ol.length?`<ol>${d.ol.map(x=>`<li>${GR(x)}</li>`).join('')}</ol>`:''}
+ ${d.tip?`<div class="box" style="--c:#3fd77a"><b>${L('Astuce','Tip')}</b>${GR(d.tip)}</div>`:''}${d.warn?`<div class="box" style="--c:#ff5a4a"><b>${L('Attention','Warning')}</b>${GR(d.warn)}</div>`:''}${d.vid?`<div class="box" style="--c:#d4a85a"><b>${L('Vidéo','Video')}</b>${gloss(rich(d.vid),U)}</div>`:''}
  ${d.diag.length?`<div class="diags">${d.diag.map(([f,c])=>`<figure><img src="img/${esc(f)}.webp" alt="${esc(c)}" loading="lazy"><figcaption>${esc(c)}</figcaption></figure>`).join('')}</div>`:''}
  <div class="acts"><a class="go big" style="--c:${b[1]}" href="${site+d.anchor}" target="_blank" rel="noopener">${L('Voir dans le guide '+esc(RAID[d.raid])+' ↗','Open in the '+esc(RAID[d.raid])+' guide (French) ↗')}</a>${d.sim?`<a class="go" style="--c:var(--gold)" href="${site}#sim-${esc(d.sim)}" target="_blank" rel="noopener">${L('Schéma 3D animé ↗','Animated 3D diagram ↗')}</a>`:''}<button type="button" class="go cp" style="--c:var(--mut)" data-link="fiche-${esc(d.id)}">${L('Copier le lien de la fiche','Copy link to this card')}</button></div>
  ${FGL[i]?`<div class="dgl">${L('Glossaire :','Glossary:')} ${FGL[i].map(t=>`<a href="#glossaire-${esc(t.id)}">${esc(t.name)}</a>`).join('')}</div>`:''}
@@ -608,7 +630,7 @@ const gtShow=b=>{const g=GTD[b.dataset.gt],p=$('gtPop');if(!g)return;p.innerHTML
 dBody.addEventListener('click',e=>{const b=e.target.closest('.gt');const p=$('gtPop');if(b){e.stopPropagation();if(!p.hidden&&p.dataset.for===b.dataset.gt&&!HOV)p.hidden=true;else gtShow(b)}else if(!e.target.closest('#gtPop'))p.hidden=true});
 if(HOV){dBody.addEventListener('mouseover',e=>{const b=e.target.closest('.gt');if(b)gtShow(b)});dBody.addEventListener('mouseout',e=>{const b=e.target.closest('.gt');if(b&&!(e.relatedTarget&&e.relatedTarget.closest('#gtPop')))setTimeout(()=>{if(!$('gtPop').matches(':hover'))$('gtPop').hidden=true},120)})}
 dlg.addEventListener('scroll',()=>{$('gtPop').hidden=true},true);
-dlg.addEventListener('close',()=>{$('gtPop').hidden=true;if(/^#fiche-/.test(location.hash)){const d=DATA[FID[decodeURIComponent(location.hash.slice(7))]];history.replaceState(null,'',location.pathname+location.search+(d?'#raid-'+d.raid+'-fiches':'#accueil'))}});
+dlg.addEventListener('close',()=>{$('gtPop').hidden=true;const cv=dBody.querySelector('video');if(cv)cv.pause();if(/^#fiche-/.test(location.hash)){const d=DATA[FID[decodeURIComponent(location.hash.slice(7))]];history.replaceState(null,'',location.pathname+location.search+(d?'#raid-'+d.raid+'-fiches':'#accueil'))}});
 document.addEventListener('click',e=>{const t=e.target.closest('[data-i]');if(t&&!t.closest('dialog'))open(+t.dataset.i);if(e.target.classList.contains('x'))dlg.close()});
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 
@@ -619,6 +641,52 @@ const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const lsGet=k=>{try{return localStorage.getItem(k)}catch(e){return null}},lsSet=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
 /* ===== mes fiches (favoris) ===== */
 const FAV=new Set((()=>{try{return JSON.parse(lsGet('grimoire-favs')||'[]')}catch(e){return[]}})().filter(id=>FID[id]!=null));
+/* ===== mon rôle ===== */
+const ROLES=[['tank','Tank'],['soin',L('Soin','Healer')],['cac',L('CàC','Melee')],['dist',L('Distance','Ranged')]];
+let ROLE=lsGet('grimoire-role')||'';if(!ROLES.some(r=>r[0]===ROLE))ROLE='';
+const RNAME=k=>(ROLES.find(r=>r[0]===k)||[])[1]||'';
+const hasRole=d=>!!ROLE&&(d.roles||[]).includes(ROLE);
+const RRX=EN?{tank:/\btanks?\b/i,soin:/\b(clerics?|chanters?|healers?|heal\w*)\b/i,cac:/\b(melee|block\w*|dps)\b/i,dist:/\b(ranged?|rangers?|dps)\b/i}
+ :{tank:/\btanks?\b/i,soin:/(clercs?|aèdes?|soigneurs?|\bsoins?\b|soigner)/i,cac:/(càc|corps à corps|mêlée|bloqu\w*|\bdps\b)/i,dist:/(\bdistances?\b|rôdeurs?|\bdps\b)/i};
+const roleMark=(html,d)=>hasRole(d)?html.replace(/[^.!?]+[.!?]*/g,x=>RRX[ROLE].test(x.replace(/<[^>]+>/g,''))?x.replace(/^(\s*)([\s\S]*?)(\s*)$/,'$1<span class="myr">$2</span>$3'):x):html;
+const roleSeg=()=>`<div class="seg" role="group" aria-label="${L('Mon rôle','My role')}" data-roleseg><button type="button" data-role="" aria-pressed="${!ROLE}">${L('Tous','All')}</button>${ROLES.map(([k,n])=>`<button type="button" data-role="${k}" aria-pressed="${ROLE===k}">${esc(n)}</button>`).join('')}</div>`;
+document.getElementById('roleRow').innerHTML=`<span class="rl-l">${L('Mon rôle','My role')}</span>${roleSeg()}<label class="tg"><input type="checkbox" id="onlyRole"${ROLE?'':' disabled'}><span>${L('Seulement mon rôle','Only my role')}</span></label><label class="tg"><input type="checkbox" id="onlyUnread"><span>${L('Pas encore lues','Not read yet')}</span></label>`;
+document.getElementById('onlyRole').addEventListener('change',e=>{st.onlyRole=e.target.checked;render()});
+document.getElementById('onlyUnread').addEventListener('change',e=>{st.unread=e.target.checked;render()});
+let CURR=null;
+function rfBody(r){const ms=DATA.filter(d=>d.raid===r.id).sort(sortF0),mine=ms.filter(hasRole);
+ if(!ROLE)return `<div class="grid">${ms.map(d=>cardHTML(d,[])).join('')}</div>`;
+ if(!mine.length)return `<p class="rhint">${L(`Rien de spécial pour le rôle ${RNAME(ROLE)} dans ce raid : toutes les fiches concernent tout le monde.`,`Nothing specific for ${RNAME(ROLE)} in this raid: every card concerns everyone.`)}</p><div class="grid" style="margin-top:14px">${ms.map(d=>cardHTML(d,[])).join('')}</div>`;
+ return `<h3 class="rfh">${L('Pour ton rôle','For your role')} · ${esc(RNAME(ROLE))} (${mine.length})</h3><div class="grid">${mine.map(d=>cardHTML(d,[])).join('')}</div><h3 class="rfh">${L('Les autres fiches','The other cards')}</h3><div class="grid">${ms.filter(d=>!hasRole(d)).map(d=>cardHTML(d,[])).join('')}</div>`}
+const rfRender=()=>{const el=document.getElementById('rfBody');if(el&&CURR)el.innerHTML=rfBody(CURR)};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-role]');if(!b)return;ROLE=b.dataset.role;lsSet('grimoire-role',ROLE);
+ document.querySelectorAll('[data-roleseg] button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.role===ROLE));
+ document.getElementById('onlyRole').disabled=!ROLE;if(!ROLE){document.getElementById('onlyRole').checked=false;st.onlyRole=false}
+ render();rfRender();favSync()});
+/* ===== fiches lues ===== */
+const LUS=new Set((()=>{try{return JSON.parse(lsGet('grimoire-lus')||'[]')}catch(e){return[]}})().filter(id=>FID[id]!=null));
+const nLus=id=>DATA.filter(d=>d.raid===id&&LUS.has(d.id)).length;
+const progHTML=r=>{const n=nF(r.id),k=nLus(r.id);return `<div class="prog" data-prog="${esc(r.id)}" style="--c:${r.color}"><span>${L('Fiches lues :','Cards read:')} <b>${k}</b> / ${n}</span><div class="pb" role="progressbar" aria-valuemin="0" aria-valuemax="${n}" aria-valuenow="${k}" aria-label="${L('Fiches lues','Cards read')}"><i style="width:${n?Math.round(k/n*100):0}%"></i></div><button type="button" data-lusreset="${esc(r.id)}"${k?'':' hidden'}>${L('Remettre à zéro','Reset')}</button></div>`};
+function lusSync(){lsSet('grimoire-lus',JSON.stringify([...LUS]));
+ document.querySelectorAll('.card[data-i]').forEach(c=>c.classList.toggle('islu',LUS.has(DATA[+c.dataset.i].id)));
+ document.querySelectorAll('[data-prog]').forEach(el=>{const r=RAIDS.find(x=>x.id===el.dataset.prog);if(r)el.outerHTML=progHTML(r)});
+ document.querySelectorAll('[data-progfact]').forEach(el=>{const k=nLus(el.dataset.progfact);el.hidden=!k;el.textContent=k+' '+L(k>1?'lues':'lue','read')})}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-lusreset]');if(!b)return;
+ if(!confirm(L('Remettre à zéro les fiches lues de ce raid ?','Reset the cards read for this raid?')))return;
+ DATA.forEach(d=>{if(d.raid===b.dataset.lusreset)LUS.delete(d.id)});lusSync();if(st.unread)render()});
+/* ===== clips au ralenti ===== */
+let CSPD=+(lsGet('grimoire-clip-speed')||1);if(![0.25,0.5,1].includes(CSPD))CSPD=1;
+function clipPlay(d,k){const dh=dBody.querySelector('.dh'),bar=document.getElementById('clipBar');let v=dh.querySelector('video');
+ if(!v){v=document.createElement('video');v.muted=true;v.loop=true;v.playsInline=true;v.controls=true;v.autoplay=true;v.setAttribute('playsinline','');
+  const im=dh.querySelector('img');if(im)im.replaceWith(v);else dh.prepend(v);const pb=dh.querySelector('.playc');if(pb)pb.remove();
+  v.addEventListener('loadedmetadata',()=>{v.playbackRate=CSPD});v.addEventListener('error',()=>{bar.querySelector('.cerr').hidden=false})}
+ const f=d.clips[k];v.defaultPlaybackRate=CSPD;v.src=SITE[d.raid]+f;v.playbackRate=CSPD;const pp=v.play&&v.play();if(pp&&pp.catch)pp.catch(()=>{});
+ bar.hidden=false;bar.innerHTML=`<span>${L('Vitesse','Speed')}</span><div class="seg" role="group" aria-label="${L('Vitesse du clip','Clip speed')}">${[0.25,0.5,1].map(x=>`<button type="button" data-cspd="${x}" aria-pressed="${x===CSPD}">×${String(x).replace('.',EN?'.':',')}</button>`).join('')}</div>`
+  +(d.clips.length>1?`<div class="seg" role="group" aria-label="Clips">${d.clips.map((c,j)=>`<button type="button" data-clip="${j}" aria-pressed="${j===k}">Clip ${j+1}</button>`).join('')}</div>`:'')
+  +`<span>${/\/vid-/.test(f)?L('vidéo Iruminati','video by Iruminati'):'clip guidemmo.com'}</span><span class="cerr" hidden>${L('Clip indisponible pour le moment : ouvrez-le dans le guide.','Clip unavailable right now: open it in the guide.')}</span>`}
+dBody.addEventListener('click',e=>{const c=e.target.closest('[data-clip]');const d=DATA[CURF];if(c&&d){clipPlay(d,+c.dataset.clip);return}
+ const sp=e.target.closest('[data-cspd]');if(sp){CSPD=+sp.dataset.cspd;lsSet('grimoire-clip-speed',CSPD);const v=dBody.querySelector('video');if(v){v.defaultPlaybackRate=CSPD;v.playbackRate=CSPD}
+  dBody.querySelectorAll('[data-cspd]').forEach(x=>x.setAttribute('aria-pressed',+x.dataset.cspd===CSPD))}});
 const favList=()=>DATA.filter(d=>FAV.has(d.id)).sort(sortF0);
 function favSync(){lsSet('grimoire-favs',JSON.stringify([...FAV]));
  document.querySelectorAll('.card[data-i]').forEach(c=>c.classList.toggle('isfav',FAV.has(DATA[+c.dataset.i].id)));
@@ -753,7 +821,9 @@ function raidPage(r,tab){const ms=DATA.filter(d=>d.raid===r.id).sort(sortF);
  if(tab==='boss')return head+`<section class="band"><div class="in"><h2>${L('Boss et paliers de PV','Bosses and HP thresholds')}</h2><p class="sub">${L('Chaque point est une mécanique déclenchée à ce pourcentage de PV. Cliquez sur un point ou un nom pour ouvrir la fiche.','Each dot is a mechanic triggered at that HP percentage. Click a dot or a name to open its card.')}</p>
  <div class="rgrp" style="--c:${r.color};margin-top:18px">${r.bosses.map(b=>rail(b.id,BOSS[b.id])).join('')}</div>
  <div class="fightacts">${(r.fights||[]).map(f=>`<button type="button" class="go" style="--c:${f.color}" data-fight="${esc(f.id)}">▶ ${L('Dérouler le combat : ','Play the fight: ')}${esc(f.name)}</button>`).join('')}</div></div></section>`;
- if(tab==='fiches')return head+`<section class="band"><div class="in"><h2>${L('Toutes les fiches','All cards')}</h2><div class="grid">${ms.map(d=>cardHTML(d,[])).join('')}</div></div></section>`;
+ if(tab==='fiches'){CURR=r;return head+`<section class="band"><div class="in"><h2>${L('Toutes les fiches','All cards')}</h2>
+ <div class="rfbar">${progHTML(r)}<div class="rolerow"><span class="rl-l">${L('Mon rôle','My role')}</span>${roleSeg()}</div><p class="rhint">${L('Choisis ton rôle : les fiches avec une consigne pour toi passent en premier, et la consigne est surlignée dans la fiche. Les autres concernent tout le monde.','Pick your role: cards with an instruction for you come first, and that instruction is highlighted in the card. The others concern everyone.')}</p></div>
+ <div id="rfBody">${rfBody(r)}</div></div></section>`}
  return head}
 let wake=null;const wakeOn=async()=>{try{if('wakeLock' in navigator&&!wake){wake=await navigator.wakeLock.request('screen');wake.addEventListener('release',()=>{wake=null})}}catch(e){}};
 const wakeOff=()=>{try{if(wake)wake.release()}catch(e){}wake=null};
@@ -803,7 +873,7 @@ addEventListener('hashchange',route);
 document.addEventListener('click',e=>{const f=e.target.closest('[data-fight]');if(f){loadFight(f.dataset.fight);location.hash='raid-'+FRAID[f.dataset.fight]+'-combat'}
  if(e.target.closest('#toRaids'))document.getElementById('raids').scrollIntoView({behavior:'smooth'})});
 route();
-syncSeg();render();favSync();
+syncSeg();render();favSync();lusSync();
 {const NW=(GL&&GL.news)||[];if(NW.length){const fmt=t=>{try{return new Date(t+'T12:00:00').toLocaleDateString(EN?'en-GB':'fr-FR',{day:'numeric',month:'long',year:'numeric'})}catch(e){return t}};
  const li=x=>{const ext=/^https?:/.test(x.link),h=x.link?(ext?x.link:'#'+x.link):'';return `<li><time datetime="${esc(x.date)}">${esc(fmt(x.date))}</time>${h?`<a href="${esc(h)}"${ext?' target="_blank" rel="noopener"':''}>${esc(x.text)}${ext?' ↗':''}</a>`:`<span>${esc(x.text)}</span>`}</li>`};
  $('news').innerHTML=NW.slice(0,4).map(li).join('');$('newsBand').hidden=false;

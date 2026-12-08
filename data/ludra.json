@@ -16,7 +16,11 @@
    "vid": "",
    "sim": "rahu-cross",
    "diag": [],
-   "anchor": "#rahu"
+   "anchor": "#rahu",
+   "clips": [
+    "media/rahu-attaque-cross.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "rahu-4-cercles",
@@ -34,7 +38,11 @@
    "vid": "",
    "sim": "rahu-cercles",
    "diag": [],
-   "anchor": "#rahu"
+   "anchor": "#rahu",
+   "clips": [
+    "media/rahu-attaque-4-cercles.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "rahu-stack-rouge",
@@ -52,7 +60,13 @@
    "vid": "",
    "sim": "rahu-stack",
    "diag": [],
-   "anchor": "#rahu"
+   "anchor": "#rahu",
+   "clips": [
+    "media/rahu-attaque-stack.mp4"
+   ],
+   "roles": [
+    "tank"
+   ]
   },
   {
    "id": "ketu-faux",
@@ -70,7 +84,9 @@
    "vid": "",
    "sim": "",
    "diag": [],
-   "anchor": "#ketu"
+   "anchor": "#ketu",
+   "clips": [],
+   "roles": []
   },
   {
    "id": "ketu-draupnir",
@@ -88,7 +104,14 @@
    "vid": "",
    "sim": "ketu-draupnir",
    "diag": [],
-   "anchor": "#ketu"
+   "anchor": "#ketu",
+   "clips": [
+    "media/ketu-attaque-draupnir.mp4",
+    "media/ketu-attaque-draupnir-blocage-2.mp4"
+   ],
+   "roles": [
+    "cac"
+   ]
   },
   {
    "id": "ketu-faux-rouges",
@@ -106,7 +129,11 @@
    "vid": "",
    "sim": "ketu-faux-rouges",
    "diag": [],
-   "anchor": "#ketu"
+   "anchor": "#ketu",
+   "clips": [
+    "media/ketu-attaque-faux-rouges.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "ketu-orbes",
@@ -124,7 +151,11 @@
    "vid": "",
    "sim": "",
    "diag": [],
-   "anchor": "#ketu"
+   "anchor": "#ketu",
+   "clips": [
+    "media/ketu-attaque-shugo.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "ketu-les-faux",
@@ -142,7 +173,13 @@
    "vid": "",
    "sim": "",
    "diag": [],
-   "anchor": "#ketu"
+   "anchor": "#ketu",
+   "clips": [
+    "media/ketu-attaque-faux-guidees.mp4"
+   ],
+   "roles": [
+    "soin"
+   ]
   },
   {
    "id": "ketu-lasers",
@@ -160,7 +197,11 @@
    "vid": "",
    "sim": "ketu-lasers",
    "diag": [],
-   "anchor": "#ketu"
+   "anchor": "#ketu",
+   "clips": [
+    "media/ketu-attaque-laser.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "ketu-les-yeux",
@@ -178,7 +219,11 @@
    "vid": "",
    "sim": "ketu-yeux",
    "diag": [],
-   "anchor": "#ketu"
+   "anchor": "#ketu",
+   "clips": [
+    "media/ketu-attaque-yeux.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "p1-cone",
@@ -196,7 +241,11 @@
    "vid": "",
    "sim": "",
    "diag": [],
-   "anchor": "#ludra1"
+   "anchor": "#ludra1",
+   "clips": [
+    "media/ludra-phase-1-attaque-cone.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "p1-laser",
@@ -214,7 +263,11 @@
    "vid": "",
    "sim": "",
    "diag": [],
-   "anchor": "#ludra1"
+   "anchor": "#ludra1",
+   "clips": [
+    "media/ludra-phase-1-attaque-laser.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "p1-draupnir",
@@ -232,7 +285,11 @@
    "vid": "",
    "sim": "ludra-draupnir",
    "diag": [],
-   "anchor": "#ludra1"
+   "anchor": "#ludra1",
+   "clips": [
+    "media/ludra-phase-1-attaque-draupnir.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "p1-meteorites",
@@ -250,7 +307,11 @@
    "vid": "",
    "sim": "",
    "diag": [],
-   "anchor": "#ludra1"
+   "anchor": "#ludra1",
+   "clips": [
+    "media/ludra-phase-1-attaque-meteorites.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "p2-draupnir",
@@ -268,7 +329,11 @@
    "vid": "",
    "sim": "",
    "diag": [],
-   "anchor": "#ludra2"
+   "anchor": "#ludra2",
+   "clips": [
+    "media/ludra-phase-2-attaque-draupnir.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "p2-zikel",
@@ -295,7 +360,11 @@
      "Zikel animé"
     ]
    ],
-   "anchor": "#ludra2"
+   "anchor": "#ludra2",
+   "clips": [
+    "media/ludra-phase-2-attaque-zikel.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "p2-laser",
@@ -313,7 +382,11 @@
    "vid": "",
    "sim": "",
    "diag": [],
-   "anchor": "#ludra2"
+   "anchor": "#ludra2",
+   "clips": [
+    "media/ludra-phase-2-attaque-laser.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "p2-eclairs-x2",
@@ -331,7 +404,13 @@
    "vid": "",
    "sim": "",
    "diag": [],
-   "anchor": "#ludra2"
+   "anchor": "#ludra2",
+   "clips": [
+    "media/ludra-phase-2-attaque-eclairs-x2.mp4"
+   ],
+   "roles": [
+    "cac"
+   ]
   },
   {
    "id": "p2-safezones",
@@ -349,7 +428,11 @@
    "vid": "",
    "sim": "",
    "diag": [],
-   "anchor": "#ludra2"
+   "anchor": "#ludra2",
+   "clips": [
+    "media/ludra-phase-2-attaque-safezone.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "rahu-laser-rouge",
@@ -370,7 +453,11 @@
    "vid": "",
    "sim": "rahu-laser",
    "diag": [],
-   "anchor": "#m-rahu-0"
+   "anchor": "#m-rahu-0",
+   "clips": [
+    "media/rahu-mecanique-laser-rouge.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "rahu-mecanique-principale",
@@ -396,7 +483,14 @@
    "vid": "",
    "sim": "rahu-principale",
    "diag": [],
-   "anchor": "#m-rahu-1"
+   "anchor": "#m-rahu-1",
+   "clips": [
+    "media/rahu-mecanique-principale.mp4"
+   ],
+   "roles": [
+    "soin",
+    "cac"
+   ]
   },
   {
    "id": "rahu-split-map",
@@ -416,7 +510,11 @@
    "vid": "",
    "sim": "rahu-split",
    "diag": [],
-   "anchor": "#m-rahu-2"
+   "anchor": "#m-rahu-2",
+   "clips": [
+    "media/rahu-mecanique-split-map.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "rahu-derniere-mecanique",
@@ -437,7 +535,13 @@
    "vid": "",
    "sim": "rahu-derniere",
    "diag": [],
-   "anchor": "#m-rahu-3"
+   "anchor": "#m-rahu-3",
+   "clips": [
+    "media/rahu-derniere-mecanique.mp4"
+   ],
+   "roles": [
+    "cac"
+   ]
   },
   {
    "id": "ketu-mecanique-principale",
@@ -463,7 +567,13 @@
    "vid": "",
    "sim": "ketu-principale",
    "diag": [],
-   "anchor": "#m-ketu-0"
+   "anchor": "#m-ketu-0",
+   "clips": [
+    "media/ketu-mecanique-principale.mp4"
+   ],
+   "roles": [
+    "soin"
+   ]
   },
   {
    "id": "ketu-mecanique-principale-2",
@@ -484,7 +594,11 @@
    "vid": "",
    "sim": "",
    "diag": [],
-   "anchor": "#m-ketu-1"
+   "anchor": "#m-ketu-1",
+   "clips": [
+    "media/ketu-mecanique-principale-2.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "ketu-last-mech",
@@ -506,7 +620,11 @@
    "vid": "",
    "sim": "ketu-last",
    "diag": [],
-   "anchor": "#m-ketu-2"
+   "anchor": "#m-ketu-2",
+   "clips": [
+    "media/ketu-mecanique-principale-3.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "p1-oeil-rouge",
@@ -536,7 +654,16 @@
    "vid": "",
    "sim": "ludra-oeil",
    "diag": [],
-   "anchor": "#m-p1-0"
+   "anchor": "#m-p1-0",
+   "clips": [
+    "media/ludra-phase-1-mecanique-oeil-rouge.mp4"
+   ],
+   "roles": [
+    "tank",
+    "soin",
+    "cac",
+    "dist"
+   ]
   },
   {
    "id": "p1-shugo",
@@ -565,7 +692,14 @@
      "Shugo phase 1 : placement « parfait » à 10"
     ]
    ],
-   "anchor": "#m-p1-1"
+   "anchor": "#m-p1-1",
+   "clips": [
+    "media/ludra-phase-1-mecanique-shugo.mp4"
+   ],
+   "roles": [
+    "cac",
+    "dist"
+   ]
   },
   {
    "id": "p2-les-orbes",
@@ -591,7 +725,11 @@
      "Orbes en phase 2 : 3 devant, 2 derrière"
     ]
    ],
-   "anchor": "#m-p2-0"
+   "anchor": "#m-p2-0",
+   "clips": [
+    "media/ludra-phase-2-mecanique-orbes.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "p2-les-couleurs",
@@ -617,7 +755,11 @@
      "Bleus à gauche, rouges à droite"
     ]
    ],
-   "anchor": "#m-p2-1"
+   "anchor": "#m-p2-1",
+   "clips": [
+    "media/ludra-phase-2-mecanique-couleurs.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "p2-shugo-phase-2",
@@ -647,7 +789,11 @@
      "Variante des bloqueurs"
     ]
    ],
-   "anchor": "#m-p2-2"
+   "anchor": "#m-p2-2",
+   "clips": [
+    "media/ludra-phase-2-mecanique-shugo.mp4"
+   ],
+   "roles": []
   },
   {
    "id": "p2-zones-de-couleurs",
@@ -668,7 +814,11 @@
    "vid": "",
    "sim": "ludra-zones",
    "diag": [],
-   "anchor": "#m-p2-3"
+   "anchor": "#m-p2-3",
+   "clips": [
+    "media/ludra-phase-2-mecanique-zones-de-couleurs.mp4"
+   ],
+   "roles": []
   }
  ],
  "quiz": [
