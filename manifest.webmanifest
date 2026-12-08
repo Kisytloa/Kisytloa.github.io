@@ -1,0 +1,16 @@
+{
+ "name": "Grimoire Aion 2",
+ "short_name": "Grimoire",
+ "description": "Toutes les mécaniques des raids d'Aion 2, boss par boss. Par Kisytloa.",
+ "lang": "fr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0f0d14",
+ "theme_color": "#0f0d14",
+ "icons": [
+  {"src": "img/icon-192.png", "sizes": "192x192", "type": "image/png"},
+  {"src": "img/icon-512.png", "sizes": "512x512", "type": "image/png"},
+  {"src": "img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+ ]
+}
