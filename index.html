@@ -318,6 +318,52 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
 .dgl a:hover{background:color-mix(in srgb,var(--gold) 14%,transparent)}
 .go.cp{cursor:pointer;font-family:inherit}
 .go.cp.ok{border-color:#3fd77a;color:#3fd77a}
+.card .pic .fv{position:absolute;right:8px;top:8px;width:28px;height:28px;border-radius:50%;display:none;place-items:center;background:rgba(15,13,20,.85);border:1px solid var(--gold);color:var(--gold);font-size:15px;line-height:1}
+.card.isfav .pic .fv{display:grid}
+.dtt{display:flex;align-items:flex-start;gap:12px}
+.dtt h3{flex:1}
+.star{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;font:600 13px var(--fb);color:var(--mut);background:var(--s2);border:1px solid var(--line);border-radius:999px;padding:6px 12px;cursor:pointer;white-space:nowrap}
+.star b{font-size:16px;line-height:1;color:var(--mut)}
+.star:hover{color:var(--ink);border-color:var(--gold)}
+.star[aria-pressed=true]{color:var(--gold);border-color:color-mix(in srgb,var(--gold) 60%,var(--line));background:color-mix(in srgb,var(--gold) 12%,var(--s2))}
+.star[aria-pressed=true] b{color:var(--gold)}
+.report{justify-self:start;font:500 13px var(--fb);color:var(--mut);background:none;border:0;padding:4px 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)}
+.report:hover{color:var(--ink)}
+.report.ok{color:#3fd77a;text-decoration:none}
+.favband .grid{margin-top:16px}
+.favband .sub a{color:var(--gold)}
+.rlh .ecr{margin-left:auto;font:600 12px var(--fb);color:var(--mut);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.rlh .ecr:hover{color:var(--ink);border-color:var(--b)}
+.scr{padding-top:20px}
+.scr-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-bottom:6px}
+.scr-top h2{font:800 clamp(32px,5vw,52px)/1 var(--fd);color:var(--b);margin:0}
+.scr-top .r{font:600 13px var(--fm);color:var(--mut)}
+.scr-top .sp{flex:1}
+.scr-bosses{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 22px}
+.scr-bosses a{font:600 13px var(--fb);color:var(--mut);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px}
+.scr-bosses a.cur{color:var(--ink);border-color:var(--bb);box-shadow:inset 0 -2px 0 var(--bb)}
+.scr-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:22px;align-items:start}
+.scr h3{font:600 12px var(--fm);letter-spacing:1px;text-transform:uppercase;color:var(--mut);margin:0 0 10px}
+.scr-m{display:grid;gap:10px}
+.scr-row{display:grid;grid-template-columns:minmax(80px,auto) minmax(0,1fr);gap:4px 16px;width:100%;text-align:left;font:inherit;color:var(--ink);background:var(--s1);border:1px solid var(--line);border-left:4px solid var(--b);border-radius:12px;padding:14px 16px;cursor:pointer}
+.scr-row:hover{border-color:var(--b)}
+.scr-row .hp{font:600 20px/1.1 var(--fm);color:var(--b);white-space:nowrap}
+.scr-row .c{display:grid;gap:6px}
+.scr-top a.btn{text-decoration:none}
+.top nav .dd{flex:0 0 auto}
+.scr-row .hp small{display:block;font:500 11px var(--fm);color:var(--mut);margin-top:4px}
+.scr-row b{font:700 22px/1.2 var(--fb)}
+.scr-row p{margin:0;font-size:17px;line-height:1.45;color:#dcd4c6}
+.scr-row ol{margin:2px 0 0;padding-left:22px;font-size:16px;line-height:1.45;color:#dcd4c6}
+.scr-row .tp{color:#7fe3a3}
+.scr-a{display:grid;gap:8px}
+.scr-a button{display:grid;gap:2px;text-align:left;font:inherit;color:var(--ink);background:var(--s1);border:1px solid var(--line);border-radius:10px;padding:10px 14px;cursor:pointer}
+.scr-a button:hover{border-color:var(--b)}
+.scr-a b{font:700 17px var(--fb)}
+.scr-a span{font-size:15px;color:#cfc6b8;line-height:1.4}
+.scr-a em{font-style:normal;font:600 11px var(--fm);color:var(--mut)}
+.scr-note{font-size:13px;color:var(--mut);margin-top:14px}
+@media(max-width:860px){.scr-grid{grid-template-columns:1fr}.scr-row{grid-template-columns:1fr}.scr-row .hp small{display:inline;margin-left:8px}}
 </style>
 </head>
 <body>
@@ -347,9 +393,11 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
   <div class="portals" id="portals"></div>
   <div class="upcoming" id="upcoming" hidden></div>
 </div></section>
+<section class="band favband" id="favBand" hidden><div class="in"><h2>Mes fiches</h2><p class="sub">Les fiches marquées d'une étoile, gardées sur cet appareil. Pratique pour relire avant le raid.</p><div class="grid" id="favGrid"></div></div></section>
 
 </div>
 <div class="view" data-view="raid" id="raidView" hidden></div>
+<section class="band view scr" data-view="ecran" id="ecranView" hidden></section>
 <section class="band view" data-view="combat" id="combat" hidden><div class="in">
   <h2>Déroulé d'un combat</h2>
   <p class="sub">Choisissez un boss et lancez : sa barre de PV descend et chaque mécanique s'affiche au moment où elle tombe, avec l'action à faire.</p>
@@ -374,7 +422,7 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
       <div class="seg" id="raidSeg" role="group" aria-label="Raid"></div>
       <div class="seg" id="kindSeg" role="group" aria-label="Type"><button type="button" data-v="all" aria-pressed="true">Tout</button><button type="button" data-v="mech" aria-pressed="false">Mécaniques</button><button type="button" data-v="atk" aria-pressed="false">Attaques</button></div>
     </div>
-    <div class="trow"><div class="chips" id="bossChips"></div><label class="tg"><input type="checkbox" id="only3d"> Avec schéma 3D</label><span class="count" id="count"></span></div>
+    <div class="trow"><div class="chips" id="bossChips"></div><label class="tg"><input type="checkbox" id="only3d"> Avec schéma 3D</label><label class="tg"><input type="checkbox" id="onlyFav"> ★ <span id="favLbl">Mes fiches</span></label><span class="count" id="count"></span></div>
   </div>
   <div class="grid" id="grid"></div>
   <div class="empty" id="empty" hidden>Aucune fiche ne correspond. Essayez un autre mot ou retirez un filtre.</div>
@@ -413,7 +461,7 @@ const ST={"par Kisytloa":"by Kisytloa","Accueil":"Home","Mécaniques":"Mechanics
 "Aucune fiche ne correspond. Essayez un autre mot ou retirez un filtre.":"No card matches. Try another word or remove a filter.","Prêt pour le raid ?":"Ready for the raid?",
 "Chaque réponse est expliquée, avec un lien vers la fiche.":"Each answer is explained, with a link to the card.","Site conçu et réalisé par Kisytloa · Discord :":"Site designed and built by Kisytloa · Discord:",
 "Guide fan non officiel. Mécaniques, images et schémas : guides d'Iruminati sur guidemmo.com, reformulés. Aion 2 et ses personnages appartiennent à leurs ayants droit.":"Unofficial fan guide. Mechanics, images and diagrams: Iruminati's guides on guidemmo.com, reworded. Aion 2 and its characters belong to their respective owners.",
-"Glossaire":"Glossary","Rechercher":"Search","Rechercher (Ctrl K)":"Search (Ctrl K)","Recherche rapide":"Quick search","Boss, mécanique, raid…":"Boss, mechanic, raid…","Échap":"Esc","Résultats":"Results","naviguer":"navigate","Entrée":"Enter","ouvrir":"open","fermer":"close"};
+"Glossaire":"Glossary","Mes fiches":"My cards","Les fiches marquées d'une étoile, gardées sur cet appareil. Pratique pour relire avant le raid.":"Cards you starred, saved on this device. Handy to reread before the raid.","Rechercher":"Search","Rechercher (Ctrl K)":"Search (Ctrl K)","Recherche rapide":"Quick search","Boss, mécanique, raid…":"Boss, mechanic, raid…","Échap":"Esc","Résultats":"Results","naviguer":"navigate","Entrée":"Enter","ouvrir":"open","fermer":"close"};
 if(EN){const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while((n=w.nextNode())){const t=n.nodeValue.trim();if(t&&ST[t])n.nodeValue=n.nodeValue.replace(t,ST[t])}
  document.querySelectorAll('[title],[aria-label],[placeholder]').forEach(el=>['title','aria-label','placeholder'].forEach(a=>{const v=el.getAttribute(a);if(v&&ST[v])el.setAttribute(a,ST[v])}));
  const lb=document.getElementById('langBtn');lb.innerHTML='FR/<b>EN</b>';lb.title='Lire en français';lb.setAttribute('aria-label','Lire en français');
@@ -458,7 +506,7 @@ document.getElementById('portals').innerHTML=RAIDS.map(r=>`<article class="porta
  <div class="acts"><a class="go big" style="--c:${r.color}" href="#raid-${esc(r.id)}">${L('Voir le raid →','Open the raid →')}</a><a class="go" style="--c:${r.color}" href="${esc(r.site)}" target="_blank" rel="noopener">${L('Guide complet ↗','Full guide (French) ↗')}</a>${r.cheat?`<a class="go" style="--c:var(--gold)" href="${esc(r.cheat)}" target="_blank" rel="noopener">${L('Antisèche ↗','Cheat sheet (French) ↗')}</a>`:''}</div></article>`).join('');
 if(CFG.upcoming){const u=document.getElementById('upcoming');u.hidden=false;u.innerHTML=`<b>${esc(CFG.upcoming.name)}</b><span>${esc(CFG.upcoming.text)}</span>`}
 document.getElementById('raidSeg').innerHTML=`<button type="button" data-v="all" aria-pressed="true">${L('Tous','All')}</button>`+RAIDS.map(r=>`<button type="button" data-v="${esc(r.id)}" aria-pressed="false">${esc(r.short)}</button>`).join('');
-const st={raid:'all',kind:'all',boss:null,q:'',only3d:false};
+const st={raid:'all',kind:'all',boss:null,q:'',only3d:false,onlyFav:false};
 
 /* portails : boutons boss */
 document.querySelectorAll('.bosses').forEach(el=>{el.innerHTML=Object.entries(BOSS).filter(([,b])=>b[2]===el.dataset.raid).map(([k,b])=>`<button type="button" data-boss="${k}" style="--b:${b[1]}"><i></i>${esc(b[0])}</button>`).join('')});
@@ -467,7 +515,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('.bosses button')
 /* frise des paliers */
 function rail(k,b){const ms=DATA.filter(d=>d.boss===k);const pts=[];ms.forEach(d=>hpNums(d).forEach(v=>pts.push([v,d])));pts.sort((a,c)=>c[0]-a[0]);
  const loop=ms.some(d=>/→/.test(d.hp||''));const cyc=ms.filter(d=>d.kind==='atk'||/cycle/i.test(d.hp||''));
- return `<div class="rl" style="--b:${b[1]}"><div class="rlh"><b>${esc(b[0])}</b><small>${esc(b[3])}</small></div>
+ return `<div class="rl" style="--b:${b[1]}"><div class="rlh"><b>${esc(b[0])}</b><small>${esc(b[3])}</small><a class="ecr" href="#ecran-${esc(k)}">${L('Mode 2e écran','Second screen')}</a></div>
  <div class="bar">${loop?'<div class="loop" style="left:0;width:50%"></div>':''}${pts.map(([v,d],j)=>`<button type="button" class="mk${j%2?' lo':''}" style="left:${100-v}%" data-i="${d.i}" title="${esc(d.n)} · ${v} %" aria-label="${esc(d.n)} ${L('à','at')} ${v} %"><span>${v}</span></button>`).join('')}</div>
  <ol class="rlist">${pts.map(([v,d])=>`<li><button type="button" data-i="${d.i}"><b>${v} %</b>${esc(d.n)}</button></li>`).join('')}</ol>
  ${cyc.length?`<p class="cycl">${L('Cycle : ','Cycle: ')}${cyc.map(d=>`<button type="button" data-i="${d.i}">${esc(d.n)}</button>`).join(', ')}</p>`:''}</div>`}
@@ -481,33 +529,39 @@ document.getElementById('kindSeg').addEventListener('click',e=>{const b=e.target
 chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.boss=st.boss===b.dataset.boss?null:b.dataset.boss;syncSeg();render()});
 document.getElementById('q').addEventListener('input',e=>{st.q=e.target.value.trim().toLowerCase();render()});
 document.getElementById('only3d').addEventListener('change',e=>{st.only3d=e.target.checked;render()});
+document.getElementById('onlyFav').addEventListener('change',e=>{st.onlyFav=e.target.checked;render()});
 
+const sortF0=(a,b)=>order[a.boss]-order[b.boss]||(a.kind===b.kind?0:a.kind==='mech'?-1:1)||(Math.max(...hpNums(b),0)-Math.max(...hpNums(a),0));
 function cardHTML(d,words){const b=BOSS[d.boss],img=d.img||(d.diag[0]&&d.diag[0][0]);
-  return `<button type="button" class="card" data-i="${d.i}" style="--b:${b[1]}"><div class="pic">${img?`<img src="img/${esc(img)}.webp" alt="" loading="lazy">`:`<div class="ph">${esc(b[0])}</div>`}${d.hp?`<span class="hpb">${esc(d.hp)}</span>`:''}</div>
+  return `<button type="button" class="card${FAV.has(d.id)?' isfav':''}" data-i="${d.i}" style="--b:${b[1]}"><div class="pic"><span class="fv" aria-hidden="true">★</span>${img?`<img src="img/${esc(img)}.webp" alt="" loading="lazy">`:`<div class="ph">${esc(b[0])}</div>`}${d.hp?`<span class="hpb">${esc(d.hp)}</span>`:''}</div>
   <div class="body"><div class="meta"><span>${esc(b[0])}</span><em>${d.kind==='mech'?L('Mécanique','Mechanic'):esc(d.k)}</em></div><h4>${hl(d.n,words)}</h4><p>${hl(d.p[0].length>150?d.p[0].slice(0,147)+'…':d.p[0],words)}</p>
   <div class="badges">${d.sim?`<span class="b3">${L('Schéma 3D','3D diagram')}</span>`:''}${d.vid?`<span class="bv">${L('Précisions vidéo','Video notes')}</span>`:''}${d.warn?`<span>${L('Attention','Warning')}</span>`:''}</div></div></button>`}
 function render(){const words=st.q.split(/\s+/).filter(Boolean);
- const list=DATA.filter(d=>(st.raid==='all'||d.raid===st.raid)&&(st.kind==='all'||d.kind===st.kind)&&(!st.boss||d.boss===st.boss)&&(!st.only3d||d.sim)&&words.every(w=>d.txt.includes(w)))
+ const list=DATA.filter(d=>(st.raid==='all'||d.raid===st.raid)&&(st.kind==='all'||d.kind===st.kind)&&(!st.boss||d.boss===st.boss)&&(!st.only3d||d.sim)&&(!st.onlyFav||FAV.has(d.id))&&words.every(w=>d.txt.includes(w)))
   .sort((a,b)=>order[a.boss]-order[b.boss]||(a.kind===b.kind?0:a.kind==='mech'?-1:1)||(Math.max(...hpNums(b),0)-Math.max(...hpNums(a),0)));
  document.getElementById('count').textContent=list.length+' '+L('fiche','card')+(list.length>1?'s':'');
  document.getElementById('empty').hidden=list.length>0;
+ document.getElementById('empty').textContent=st.onlyFav&&!FAV.size?L("Aucune fiche dans « Mes fiches » pour l'instant. Ouvrez une fiche et cliquez sur l'étoile.",'No cards in “My cards” yet. Open a card and click the star.'):L('Aucune fiche ne correspond. Essayez un autre mot ou retirez un filtre.','No card matches. Try another word or remove a filter.');
  document.getElementById('grid').innerHTML=list.map(d=>cardHTML(d,words)).join('')}
 
 /* fiche détaillée */
 const dlg=document.getElementById('dlg'),dBody=document.getElementById('dBody');
 function open(i){const d=DATA[i],b=BOSS[d.boss],site=SITE[d.raid],img=d.img||(d.diag[0]&&d.diag[0][0]);
  dBody.innerHTML=`<div class="dh">${img?`<img src="img/${esc(img)}.webp" alt="">`:''}<button class="x" type="button" aria-label="${L('Fermer','Close')}">×</button></div>
- <div class="db" style="--b:${b[1]}"><div class="meta">${esc(RAID[d.raid])} · ${esc(b[0])} · ${d.kind==='mech'?L('Mécanique','Mechanic'):esc(d.k)}${d.hp?' · '+esc(d.hp):''}${d.hp2?' '+esc(d.hp2):''}</div><h3 id="dTitle">${esc(d.n)}</h3>
+ <div class="db" style="--b:${b[1]}"><div class="meta">${esc(RAID[d.raid])} · ${esc(b[0])} · ${d.kind==='mech'?L('Mécanique','Mechanic'):esc(d.k)}${d.hp?' · '+esc(d.hp):''}${d.hp2?' '+esc(d.hp2):''}</div><div class="dtt"><h3 id="dTitle">${esc(d.n)}</h3><button type="button" class="star" data-fav="${esc(d.id)}" aria-pressed="${FAV.has(d.id)}"><b aria-hidden="true">★</b><span>${FAV.has(d.id)?L('Dans mes fiches','In my cards'):L('Ajouter à mes fiches','Add to my cards')}</span></button></div>
  ${d.p.map(x=>`<p>${esc(x)}</p>`).join('')}${d.ol&&d.ol.length?`<ol>${d.ol.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`:''}
  ${d.tip?`<div class="box" style="--c:#3fd77a"><b>${L('Astuce','Tip')}</b>${esc(d.tip)}</div>`:''}${d.warn?`<div class="box" style="--c:#ff5a4a"><b>${L('Attention','Warning')}</b>${esc(d.warn)}</div>`:''}${d.vid?`<div class="box" style="--c:#d4a85a"><b>${L('Vidéo','Video')}</b>${rich(d.vid)}</div>`:''}
  ${d.diag.length?`<div class="diags">${d.diag.map(([f,c])=>`<figure><img src="img/${esc(f)}.webp" alt="${esc(c)}" loading="lazy"><figcaption>${esc(c)}</figcaption></figure>`).join('')}</div>`:''}
  <div class="acts"><a class="go big" style="--c:${b[1]}" href="${site+d.anchor}" target="_blank" rel="noopener">${L('Voir dans le guide '+esc(RAID[d.raid])+' ↗','Open in the '+esc(RAID[d.raid])+' guide (French) ↗')}</a>${d.sim?`<a class="go" style="--c:var(--gold)" href="${site}#sim-${esc(d.sim)}" target="_blank" rel="noopener">${L('Schéma 3D animé ↗','Animated 3D diagram ↗')}</a>`:''}<button type="button" class="go cp" style="--c:var(--mut)" data-link="fiche-${esc(d.id)}">${L('Copier le lien de la fiche','Copy link to this card')}</button></div>
- ${FGL[i]?`<div class="dgl">${L('Glossaire :','Glossary:')} ${FGL[i].map(t=>`<a href="#glossaire-${esc(t.id)}">${esc(t.name)}</a>`).join('')}</div>`:''}</div>`;
+ ${FGL[i]?`<div class="dgl">${L('Glossaire :','Glossary:')} ${FGL[i].map(t=>`<a href="#glossaire-${esc(t.id)}">${esc(t.name)}</a>`).join('')}</div>`:''}
+ <button type="button" class="report" data-report="${i}">${L('Une erreur sur cette fiche ? Copier un message pour Kiss_loa','Something wrong on this card? Copy a message for Kiss_loa')}</button></div>`;
  if(!dlg.open)dlg.showModal();dBody.scrollTop=0;dBody.querySelector('.x').focus()}
 const pageURL=h=>location.origin+location.pathname+(EN?'?lang=en':'')+'#'+h;
 document.addEventListener('click',e=>{const b=e.target.closest('[data-link]');if(!b)return;const u=pageURL(b.dataset.link),t=b.textContent;
  const ok=()=>{b.classList.add('ok');b.textContent=L('Lien copié ✓','Link copied ✓');setTimeout(()=>{b.classList.remove('ok');b.textContent=t},1600)};
  try{navigator.clipboard.writeText(u).then(ok,()=>prompt(L('Copiez ce lien :','Copy this link:'),u))}catch(err){prompt(L('Copiez ce lien :','Copy this link:'),u)}});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-report]');if(!b)return;const d=DATA[+b.dataset.report];
+ copyText(L(`Erreur sur la fiche « ${d.n} » (${RAID[d.raid]} · ${BOSS[d.boss][0]}) : ${pageURL('fiche-'+d.id)}\nCe qui ne va pas : `,`Mistake on the card “${d.n}” (${RAID[d.raid]} · ${BOSS[d.boss][0]}): ${pageURL('fiche-'+d.id)}\nWhat's wrong: `),b,L('Message copié : colle-le en MP à Kiss_loa sur Discord','Message copied: paste it in a DM to Kiss_loa on Discord'))});
 dlg.addEventListener('close',()=>{if(/^#fiche-/.test(location.hash)){const d=DATA[FID[decodeURIComponent(location.hash.slice(7))]];history.replaceState(null,'',location.pathname+location.search+(d?'#raid-'+d.raid+'-fiches':'#accueil'))}});
 document.addEventListener('click',e=>{const t=e.target.closest('[data-i]');if(t&&!t.closest('dialog'))open(+t.dataset.i);if(e.target.classList.contains('x'))dlg.close()});
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
@@ -517,6 +571,19 @@ const rx=w=>new RegExp('('+esc(w).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','gi'
 const hl=(t,ws)=>ws.reduce((h,w)=>w.length<2?h:h.replace(rx(w),'<mark>$1</mark>'),esc(t));
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const lsGet=k=>{try{return localStorage.getItem(k)}catch(e){return null}},lsSet=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+/* ===== mes fiches (favoris) ===== */
+const FAV=new Set((()=>{try{return JSON.parse(lsGet('grimoire-favs')||'[]')}catch(e){return[]}})().filter(id=>FID[id]!=null));
+const favList=()=>DATA.filter(d=>FAV.has(d.id)).sort(sortF0);
+function favSync(){lsSet('grimoire-favs',JSON.stringify([...FAV]));
+ document.querySelectorAll('.card[data-i]').forEach(c=>c.classList.toggle('isfav',FAV.has(DATA[+c.dataset.i].id)));
+ document.querySelectorAll('[data-fav]').forEach(b=>{const on=FAV.has(b.dataset.fav);b.setAttribute('aria-pressed',on);b.querySelector('span').textContent=on?L('Dans mes fiches','In my cards'):L('Ajouter à mes fiches','Add to my cards')});
+ $('favLbl').textContent=L('Mes fiches','My cards')+(FAV.size?' ('+FAV.size+')':'');
+ const fl=favList();$('favBand').hidden=!fl.length;$('favGrid').innerHTML=fl.map(d=>cardHTML(d,[])).join('');
+ if(st.onlyFav)render()}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-fav]');if(!b)return;const id=b.dataset.fav;FAV.has(id)?FAV.delete(id):FAV.add(id);favSync()});
+/* ===== copier un texte ===== */
+function copyText(txt,btn,okLabel){const t=btn.textContent,done=()=>{btn.classList.add('ok');btn.textContent=okLabel;setTimeout(()=>{btn.classList.remove('ok');btn.textContent=t},2600)};
+ try{navigator.clipboard.writeText(txt).then(done,()=>{prompt(L('Copiez ce texte :','Copy this text:'),txt)})}catch(err){prompt(L('Copiez ce texte :','Copy this text:'),txt)}}
 
 /* ===== portails animés ===== */
 document.querySelectorAll('.portal').forEach((p,k)=>{
@@ -581,7 +648,9 @@ const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(M
 function qStart(){Q.deck=shuffle(Q.pool).slice(0,10).map(q=>({q,opts:shuffle(q[3].map((t,k)=>[t,k===0]))}));Q.n=Q.deck.length;Q.i=0;Q.ok=0;Q.streak=0;Q.bestStreak=0;Q.done=false;Q.ans=false;qRender()}
 function qRender(){const c=$('qcard');
  if(Q.done){const best=+(lsGet('grimoire-quiz-best-'+Q.raid)||0);const msg=Q.ok>=Q.n-1?L('Prêt pour le pull.','Ready to pull.'):Q.ok>=Math.ceil(Q.n*.6)?L('Presque : relisez les fiches ratées.','Almost: reread the cards you missed.'):L('Un tour par les guides avant le raid.','Read the guides before the raid.');
-  c.innerHTML=`<div class="qtop"><span>${L('Résultat','Result')}</span><span>${L('meilleur : ','best: ')}${best}/${Q.n}</span></div><h3>${Q.ok}/${Q.n} · ${esc(msg)}</h3><div class="acts"><button class="btn pri" type="button" id="qAgain">${L('Rejouer avec de nouvelles questions','Play again with new questions')}</button></div>`;$('qAgain').onclick=qStart;qScore();return}
+  c.innerHTML=`<div class="qtop"><span>${L('Résultat','Result')}</span><span>${L('meilleur : ','best: ')}${best}/${Q.n}</span></div><h3>${Q.ok}/${Q.n} · ${esc(msg)}</h3><div class="acts"><button class="btn pri" type="button" id="qAgain">${L('Rejouer avec de nouvelles questions','Play again with new questions')}</button><button class="btn" type="button" id="qShare">${L('Partager mon score','Share my score')}</button></div>`;$('qAgain').onclick=qStart;
+  $('qShare').onclick=()=>{const txt=L(`J'ai fait ${Q.ok}/${Q.n} au quiz ${RAID[Q.raid]||''} du Grimoire Aion 2. À toi de jouer : ${pageURL('raid-'+Q.raid+'-quiz')}`,`I scored ${Q.ok}/${Q.n} on the ${RAID[Q.raid]||''} quiz of Grimoire Aion 2. Your turn: ${pageURL('raid-'+Q.raid+'-quiz')}`);
+   if(navigator.share&&matchMedia('(pointer:coarse)').matches)navigator.share({text:txt}).catch(()=>{});else copyText(txt,$('qShare'),L('Copié : colle-le sur Discord','Copied: paste it on Discord'))};qScore();return}
  const it=Q.deck[Q.i],[b,ref,q]=it.q,bc=BOSS[b];
  c.innerHTML=`<div class="qtop"><span>Question ${Q.i+1}/${Q.n}</span><span>${EN?Q.ok+' correct':`${Q.ok} bonne${Q.ok>1?'s':''} réponse${Q.ok>1?'s':''}`}</span></div><div class="qprog"><i style="width:${Q.i*100/Q.n}%"></i></div>
  <span class="qtag" style="--b:${bc[1]}">${esc(RAID[bc[2]])} · ${esc(bc[0])}</span><h3>${esc(q)}</h3>
@@ -613,6 +682,18 @@ function raidPage(r,tab){const ms=DATA.filter(d=>d.raid===r.id).sort(sortF);
  <div class="fightacts">${(r.fights||[]).map(f=>`<button type="button" class="go" style="--c:${f.color}" data-fight="${esc(f.id)}">▶ ${L('Dérouler le combat : ','Play the fight: ')}${esc(f.name)}</button>`).join('')}</div></div></section>`;
  if(tab==='fiches')return head+`<section class="band"><div class="in"><h2>${L('Toutes les fiches','All cards')}</h2><div class="grid">${ms.map(d=>cardHTML(d,[])).join('')}</div></div></section>`;
  return head}
+let wake=null;const wakeOn=async()=>{try{if('wakeLock' in navigator&&!wake){wake=await navigator.wakeLock.request('screen');wake.addEventListener('release',()=>{wake=null})}}catch(e){}};
+const wakeOff=()=>{try{if(wake)wake.release()}catch(e){}wake=null};
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&!$('ecranView').hidden)wakeOn()});
+function ecranPage(k){const b=BOSS[k],r=RAIDS.find(x=>x.id===b[2]),ms=DATA.filter(d=>d.boss===k);
+ const mech=ms.filter(d=>d.kind==='mech').sort((a,c)=>(Math.max(...hpNums(c),-1))-(Math.max(...hpNums(a),-1))),atk=ms.filter(d=>d.kind==='atk');
+ return `<div class="in" style="--b:${b[1]}"><div class="scr-top"><h2>${esc(b[0])}</h2><span class="r">${esc(r.short)} · ${esc(b[3])}</span><span class="sp"></span>
+ <button type="button" class="btn" id="scrFull">${L('Plein écran','Full screen')}</button><a class="btn" href="#raid-${esc(r.id)}">${L('Retour au raid','Back to the raid')}</a></div>
+ <nav class="scr-bosses" aria-label="Boss">${r.bosses.map(x=>`<a href="#ecran-${esc(x.id)}" style="--bb:${x.color}" class="${x.id===k?'cur':''}">${esc(x.name)}</a>`).join('')}</nav>
+ <div class="scr-grid"><div><h3>${L('Mécaniques, dans l\'ordre des PV','Mechanics, in HP order')}</h3><div class="scr-m">${mech.map(d=>`<button type="button" class="scr-row" data-i="${d.i}"><span class="hp">${esc(d.hp||'—')}${d.hp2?`<small>${esc(d.hp2)}</small>`:''}</span><span class="c"><b>${esc(d.n)}</b><p>${esc(sent(d.p[0]))}</p>${d.ol&&d.ol.length?`<ol>${d.ol.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`:''}${d.tip?`<p class="tp">${esc(sent(d.tip))}</p>`:''}</span></button>`).join('')||`<p class="sub">${L('Pas de mécanique à palier pour ce boss.','No HP-based mechanic for this boss.')}</p>`}</div></div>
+ <div><h3>${L('Attaques du cycle','Cycle attacks')}</h3><div class="scr-a">${atk.map(d=>`<button type="button" data-i="${d.i}"><em>${esc(d.k||'')}</em><b>${esc(d.n)}</b><span>${esc(sent(d.tip||d.p[0]))}</span></button>`).join('')}</div>
+ <p class="scr-note">${L("Touchez une ligne pour ouvrir la fiche complète. L'écran reste allumé tant que cette page est ouverte (si le navigateur le permet).","Tap a row to open the full card. The screen stays on while this page is open (if the browser allows it).")}</p></div></div></div>`}
+document.addEventListener('click',e=>{if(e.target.closest('#scrFull')){try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}catch(x){}}});
 const PAGES={accueil:L('Accueil','Home'),mecaniques:L('Mécaniques','Mechanics'),glossaire:L('Glossaire','Glossary')};
 $('glBody').innerHTML=`<h2>${L('Glossaire','Glossary')}</h2><p class="sub">${esc((GL&&GL.intro)||'')}</p>
  <nav class="gl-idx" aria-label="${L('Termes','Terms')}">${GT.map(t=>`<a href="#glossaire-${esc(t.id)}">${esc(t.name)}</a>`).join('')}${GL&&GL.vocab?`<a href="#glossaire-vocabulaire">${L('Vocabulaire','Vocabulary')}</a>`:''}</nav>
@@ -624,20 +705,21 @@ let lastRaid=null;
 function route(){let h=decodeURIComponent((location.hash||'').slice(1)),v=h,r=null,tab='boss',gTo=null,fi=null;
  if(h.startsWith('fiche-')&&FID[h.slice(6)]!=null){fi=FID[h.slice(6)];h='raid-'+DATA[fi].raid+'-fiches'}
  else if(dlg.open)dlg.close();
- if(h.startsWith('glossaire-')){gTo=h.slice(10);h='glossaire'}v=h;
+ if(h.startsWith('glossaire-')){gTo=h.slice(10);h='glossaire'}let eb=null;if(h.startsWith('ecran-')&&BOSS[h.slice(6)]){eb=h.slice(6);h='ecran'}v=h;
  if(h==='combat'||h==='quiz'){location.replace('#raid-'+(FRAID[F.id]||RAIDS[0].id)+'-'+h);return}
  if(h.startsWith('raid-')){const rest=h.slice(5);r=RAIDS.slice().sort((a,b)=>b.id.length-a.id.length).find(x=>rest===x.id||rest.startsWith(x.id+'-'));
   if(r){const t=rest.slice(r.id.length+1);tab=TABS.some(([k])=>k===t)?t:'boss';v='raid'}else v='accueil'}
- else if(!PAGES[h])v='accueil';
+ else if(!PAGES[h]&&!eb)v='accueil';
+ if(eb){$('ecranView').innerHTML=ecranPage(eb);wakeOn()}else{wakeOff();if(document.fullscreenElement)try{document.exitFullscreen()}catch(x){}}
  document.querySelectorAll('.view').forEach(x=>x.hidden=!(x.dataset.view===v||(r&&x.dataset.view===tab)));
  if(r){document.getElementById('raidView').innerHTML=raidPage(r,tab);
   if(tab==='combat'){if(FRAID[F.id]!==r.id)loadFight(r.fights[0].id);fightChips(r.id);document.querySelectorAll('#fightChips button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===F.id))}
   if(tab==='quiz'&&Q.raid!==r.id){Q.raid=r.id;Q.pool=QZ.filter(q=>BOSS[q[0]]&&BOSS[q[0]][2]===r.id);qStart()}
   if(tab==='quiz')document.getElementById('quizSub').textContent=L(`${Q.pool.length} questions sur ${r.name}, dont ${Q.n} tirées au hasard à chaque partie. Chaque réponse est expliquée, avec un lien vers la fiche.`,`${Q.pool.length} questions on ${r.name}, ${Q.n} drawn at random each game. Each answer is explained, with a link to the card.`)}
- const key=r?'raid-'+r.id:v;document.querySelectorAll('#mainNav a[data-nav]').forEach(a=>a.classList.toggle('cur',a.dataset.nav===key));
- document.getElementById('raidBtn').classList.toggle('cur',!!r);document.getElementById('raidCur').textContent=r?'· '+r.short:'';document.querySelectorAll('#raidPanel a[data-raid]').forEach(a=>a.classList.toggle('cur',!!r&&a.dataset.raid===r.id));
+ const key=r?'raid-'+r.id:eb?'raid-'+BOSS[eb][2]:v;document.querySelectorAll('#mainNav a[data-nav]').forEach(a=>a.classList.toggle('cur',a.dataset.nav===key));
+ const rr=r||(eb&&RAIDS.find(x=>x.id===BOSS[eb][2]));document.getElementById('raidBtn').classList.toggle('cur',!!rr);document.getElementById('raidCur').textContent=rr?'· '+rr.short:'';document.querySelectorAll('#raidPanel a[data-raid]').forEach(a=>a.classList.toggle('cur',!!r&&a.dataset.raid===r.id));
  const tl=r?TABS.find(([k])=>k===tab)[1]:'';
- document.title=(r?(tab==='boss'?'':tl+' · ')+r.name+' · ':v==='accueil'?'':PAGES[v]+' · ')+'Grimoire Aion 2';
+ document.title=(eb?BOSS[eb][0]+' · '+L('2e écran','Second screen')+' · ':r?(tab==='boss'?'':tl+' · ')+r.name+' · ':v==='accueil'?'':PAGES[v]+' · ')+'Grimoire Aion 2';
  const same=r&&lastRaid===r.id;lastRaid=r?r.id:null;
  if(same){const t=document.getElementById('rtabs');window.scrollTo(0,t.offsetTop-document.querySelector('.top').offsetHeight)}else window.scrollTo(0,0)
  if(gTo){const el=document.getElementById('g-'+gTo);if(el){el.scrollIntoView({block:'start',behavior:'instant'});if(el.classList.contains('gl-term')){document.querySelectorAll('.gl-term.hl').forEach(x=>x.classList.remove('hl'));el.classList.add('hl');setTimeout(()=>el.classList.remove('hl'),2200)}}}
@@ -648,7 +730,7 @@ addEventListener('hashchange',route);
 document.addEventListener('click',e=>{const f=e.target.closest('[data-fight]');if(f){loadFight(f.dataset.fight);location.hash='raid-'+FRAID[f.dataset.fight]+'-combat'}
  if(e.target.closest('#toRaids'))document.getElementById('raids').scrollIntoView({behavior:'smooth'})});
 route();
-syncSeg();render();
+syncSeg();render();favSync();
 
 /* ===== recherche rapide (Ctrl K) ===== */
 const ck=$('cmdk'),ckQ=$('ckQ'),ckL=$('ckList');let ckItems=[],ckSel=0;
@@ -664,7 +746,7 @@ IDX.forEach(o=>{o.nt=norm(o.t);o.ns=norm(o.s+' '+(o.x||''));o.nb=norm(o.body||''
 const ckHL=(t,ws)=>{let h=esc(t);const n=norm(t);const marks=[];ws.forEach(w=>{const j=n.indexOf(w);if(j>=0)marks.push([j,j+w.length])});
  if(!marks.length)return h;marks.sort((a,b)=>a[0]-b[0]);let out='',p=0;marks.forEach(([a,b])=>{if(a<p)return;out+=esc(t.slice(p,a))+'<mark>'+esc(t.slice(a,b))+'</mark>';p=b});return out+esc(t.slice(p))};
 function ckRender(){const ws=norm(ckQ.value).split(/\s+/).filter(Boolean);
- let res;if(!ws.length)res=IDX.filter(o=>o.i==null);
+ let res;if(!ws.length)res=IDX.filter(o=>o.i!=null&&FAV.has(DATA[o.i].id)).map(o=>Object.assign({},o,{g:L('Mes fiches','My cards')})).concat(IDX.filter(o=>o.i==null));
  else res=IDX.map(o=>{let sc=0;for(const w of ws){if(o.nt.startsWith(w))sc+=6;else if(o.nt.includes(w))sc+=4;else if(o.ns.includes(w))sc+=2;else if(o.nb.includes(w))sc+=1;else return null}return [sc+(o.i==null?1:0),o]}).filter(Boolean).sort((a,b)=>b[0]-a[0]).slice(0,40).map(x=>x[1]);
  {const gs=[...new Set(res.map(o=>o.g))];res=gs.flatMap(g=>res.filter(o=>o.g===g))}
  ckItems=res;ckSel=0;let g='';

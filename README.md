@@ -36,6 +36,12 @@ Les fiches liées viennent de `ids` (liste d'identifiants de fiches) et, en fran
 les fiches d'un nouveau raid qui parlent de « Draupnir » apparaissent donc seules sous ce terme. Pour la version anglaise, ajoutez leurs `id` à `ids` dans `data/en/glossaire.json`.
 `vocab` : les mots de base (CàC, AoE, wipe…).
 
+## Mes fiches, 2e écran, partage
+
+- **Mes fiches** : l'étoile d'une fiche l'ajoute à « Mes fiches » (gardé dans le navigateur du joueur, clé `grimoire-favs`). Elles apparaissent sur l'accueil, dans un filtre de la page Mécaniques et en tête de la recherche `Ctrl K`.
+- **Mode 2e écran** : `#ecran-<boss>` (bouton sur chaque boss de l'onglet Boss et paliers). Les mécaniques dans l'ordre des PV, en gros, avec plein écran et écran maintenu allumé.
+- **Partager son score** à la fin du quiz, et **Signaler une erreur** en bas de chaque fiche (copie un message prêt à envoyer en MP).
+
 ## Compteur de visites
 
 GoatCounter (gratuit, sans cookies), actif uniquement sur kisytloa.github.io. Tableau de bord : https://kisytloa.goatcounter.com
@@ -49,7 +55,7 @@ Chaque page est comptée à part (`/raid-ludra`, `/fiche-ketu-draupnir`, `/gloss
 
 ## Pages
 
-`#accueil`, `#mecaniques`, `#glossaire` (ou `#glossaire-<terme>`), `#fiche-<id>` pour ouvrir une fiche directement, et pour chaque raid `#raid-<id>`, `#raid-<id>-fiches`, `#raid-<id>-combat`, `#raid-<id>-quiz`.
+`#accueil`, `#mecaniques`, `#glossaire` (ou `#glossaire-<terme>`), `#fiche-<id>` pour ouvrir une fiche directement, `#ecran-<boss>` pour le mode 2e écran, et pour chaque raid `#raid-<id>`, `#raid-<id>-fiches`, `#raid-<id>-combat`, `#raid-<id>-quiz`.
 
 ## Crédits
 
