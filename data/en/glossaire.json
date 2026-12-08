@@ -21,6 +21,9 @@
     "blatt-cercles-draupnir",
     "barg-zone-de-feu-split-damage",
     "blatt-zone-bleue"
+   ],
+   "kw": [
+    "Draupnir"
    ]
   },
   {
@@ -41,6 +44,10 @@
     "ketu-mecanique-principale-2",
     "p1-oeil-rouge",
     "blatt-yeux-rouges"
+   ],
+   "kw": [
+    "red eye",
+    "red eyes"
    ]
   },
   {
@@ -87,6 +94,9 @@
     "barg-roulades",
     "barg-laser",
     "barg-les-bombes"
+   ],
+   "kw": [
+    "perfect dodge"
    ]
   },
   {
@@ -100,6 +110,9 @@
    "ids": [
     "p2-zikel",
     "blatt-zikel"
+   ],
+   "kw": [
+    "Zikel"
    ]
   },
   {
@@ -114,6 +127,9 @@
    "ids": [
     "p1-shugo",
     "p2-shugo-phase-2"
+   ],
+   "kw": [
+    "Shugo"
    ]
   },
   {
@@ -133,6 +149,9 @@
     "klaw-toiles",
     "barg-zone-de-feu-split-damage",
     "blatt-zone-bleue"
+   ],
+   "kw": [
+    "Split Damage"
    ]
   },
   {
@@ -169,6 +188,11 @@
     "barg-zone-de-feu-split-damage",
     "barg-trous-noirs",
     "barg-la-plateforme"
+   ],
+   "kw": [
+    "grab",
+    "grabbed",
+    "grabs"
    ]
   },
   {
@@ -182,6 +206,10 @@
    "ids": [
     "p2-shugo-phase-2",
     "barg-epees-bombes"
+   ],
+   "kw": [
+    "enrage",
+    "enrages"
    ]
   }
  ],
@@ -196,7 +224,10 @@
   ],
   [
    "AoE",
-   "Area attack that hits everyone in a zone."
+   "Area attack that hits everyone in a zone.",
+   [
+    "AoE"
+   ]
   ],
   [
    "Cast bar",
@@ -204,7 +235,11 @@
   ],
   [
    "Safe zone",
-   "A spot the attack doesn't hit."
+   "A spot the attack doesn't hit.",
+   [
+    "safe zone",
+    "safe zones"
+   ]
   ],
   [
    "Stack",
@@ -212,15 +247,26 @@
   ],
   [
    "Kite",
-   "Run to keep the boss or a threat behind you."
+   "Run to keep the boss or a threat behind you.",
+   [
+    "kite",
+    "kites"
+   ]
   ],
   [
    "One-shot",
-   "An attack that kills in one hit."
+   "An attack that kills in one hit.",
+   [
+    "one-shot"
+   ]
   ],
   [
    "Wipe",
-   "The whole raid dies: the fight starts over."
+   "The whole raid dies: the fight starts over.",
+   [
+    "wipe",
+    "wipes"
+   ]
   ],
   [
    "Pull",
@@ -228,11 +274,17 @@
   ],
   [
    "Stagger",
-   "The boss is stunned and can't attack for a while."
+   "The boss is stunned and can't attack for a while.",
+   [
+    "stagger"
+   ]
   ],
   [
    "Debuff",
-   "A negative effect placed on a player."
+   "A negative effect placed on a player.",
+   [
+    "debuff"
+   ]
   ],
   [
    "Marker",
@@ -240,7 +292,10 @@
   ],
   [
    "Burst",
-   "A window to deal as much damage as possible at once."
+   "A window to deal as much damage as possible at once.",
+   [
+    "burst"
+   ]
   ]
  ]
 }

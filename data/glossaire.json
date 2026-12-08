@@ -22,7 +22,10 @@
     "barg-zone-de-feu-split-damage",
     "blatt-zone-bleue"
    ],
-   "match": "draupnir"
+   "match": "draupnir",
+   "kw": [
+    "Draupnir"
+   ]
   },
   {
    "id": "oeil-rouge",
@@ -43,7 +46,11 @@
     "p1-oeil-rouge",
     "blatt-yeux-rouges"
    ],
-   "match": "œil rouge|yeux rouges|les yeux"
+   "match": "œil rouge|yeux rouges|les yeux",
+   "kw": [
+    "œil rouge",
+    "yeux rouges"
+   ]
   },
   {
    "id": "attaques-rouges",
@@ -91,7 +98,10 @@
     "barg-laser",
     "barg-les-bombes"
    ],
-   "match": "bloqu|blocage|esquive parfaite|en parfait"
+   "match": "bloqu|blocage|esquive parfaite|en parfait",
+   "kw": [
+    "esquive parfaite"
+   ]
   },
   {
    "id": "zikel",
@@ -105,7 +115,10 @@
     "p2-zikel",
     "blatt-zikel"
    ],
-   "match": "zikel"
+   "match": "zikel",
+   "kw": [
+    "Zikel"
+   ]
   },
   {
    "id": "shugo",
@@ -120,7 +133,10 @@
     "p1-shugo",
     "p2-shugo-phase-2"
    ],
-   "match": "shugo"
+   "match": "shugo",
+   "kw": [
+    "Shugo"
+   ]
   },
   {
    "id": "stack",
@@ -140,7 +156,10 @@
     "barg-zone-de-feu-split-damage",
     "blatt-zone-bleue"
    ],
-   "match": "stack|split damage|partager les dégâts"
+   "match": "stack|split damage|partager les dégâts",
+   "kw": [
+    "Split Damage"
+   ]
   },
   {
    "id": "cross",
@@ -159,7 +178,10 @@
     "blatt-tentacules",
     "blatt-zone-bleue"
    ],
-   "match": "cross|croix"
+   "match": "cross|croix",
+   "kw": [
+    "croix"
+   ]
   },
   {
    "id": "grab",
@@ -179,7 +201,10 @@
     "barg-trous-noirs",
     "barg-la-plateforme"
    ],
-   "match": "grab|agrippe|attrap|attir"
+   "match": "grab|agrippe|attrap|attir",
+   "kw": [
+    "grab"
+   ]
   },
   {
    "id": "enrage",
@@ -193,13 +218,20 @@
     "p2-shugo-phase-2",
     "barg-epees-bombes"
    ],
-   "match": "enrag"
+   "match": "enrag",
+   "kw": [
+    "enragé",
+    "enrage"
+   ]
   }
  ],
  "vocab": [
   [
    "CàC",
-   "Corps à corps : les classes qui tapent au contact du boss."
+   "Corps à corps : les classes qui tapent au contact du boss.",
+   [
+    "CàC"
+   ]
   ],
   [
    "Distances",
@@ -207,7 +239,10 @@
   ],
   [
    "AoE",
-   "Attaque de zone, qui touche tout le monde dans une surface."
+   "Attaque de zone, qui touche tout le monde dans une surface.",
+   [
+    "AoE"
+   ]
   ],
   [
    "Barre de sort",
@@ -215,7 +250,11 @@
   ],
   [
    "Safe zone",
-   "Zone où l'attaque ne touche pas."
+   "Zone où l'attaque ne touche pas.",
+   [
+    "safe zone",
+    "safe zones"
+   ]
   ],
   [
    "Stack",
@@ -223,15 +262,27 @@
   ],
   [
    "Kite",
-   "Courir pour garder le boss ou une menace derrière soi."
+   "Courir pour garder le boss ou une menace derrière soi.",
+   [
+    "kite",
+    "kiter"
+   ]
   ],
   [
    "One-shot",
-   "Une attaque qui tue en un coup."
+   "Une attaque qui tue en un coup.",
+   [
+    "one-shot",
+    "one-shotent"
+   ]
   ],
   [
    "Wipe",
-   "Tout le raid meurt : on recommence le combat."
+   "Tout le raid meurt : on recommence le combat.",
+   [
+    "wipe",
+    "wipes"
+   ]
   ],
   [
    "Pull",
@@ -239,11 +290,17 @@
   ],
   [
    "Stagger",
-   "Le boss est étourdi et ne peut plus attaquer pendant un moment."
+   "Le boss est étourdi et ne peut plus attaquer pendant un moment.",
+   [
+    "stagger"
+   ]
   ],
   [
    "Débuff",
-   "Un effet négatif posé sur un joueur."
+   "Un effet négatif posé sur un joueur.",
+   [
+    "débuff"
+   ]
   ],
   [
    "Marqueur",
@@ -251,7 +308,10 @@
   ],
   [
    "Burst",
-   "Une fenêtre pour sortir un maximum de dégâts d'un coup."
+   "Une fenêtre pour sortir un maximum de dégâts d'un coup.",
+   [
+    "burst"
+   ]
   ]
  ]
 }

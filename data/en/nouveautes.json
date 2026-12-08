@@ -1,0 +1,49 @@
+{
+ "items": [
+  {
+   "date": "2026-12-08",
+   "text": "Quick review in the Quiz tab and definitions on hover in the cards",
+   "link": "raid-ludra-quiz"
+  },
+  {
+   "date": "2026-12-08",
+   "text": "The site installs as an app on your phone and works offline",
+   "link": ""
+  },
+  {
+   "date": "2026-12-08",
+   "text": "My cards (the star), second-screen mode and quiz score sharing",
+   "link": "ecran-p2"
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Glossary of recurring mechanics and a direct link to every card",
+   "link": "glossaire"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "English version and quick search (Ctrl K)",
+   "link": ""
+  },
+  {
+   "date": "2026-11-30",
+   "text": "Grimoire Aion 2 opens: every raid in one place",
+   "link": "accueil"
+  },
+  {
+   "date": "2026-11-29",
+   "text": "Ludra cheat sheet: every mechanic on one image",
+   "link": "https://kisytloa.github.io/LudraAion2/cheatsheet/"
+  },
+  {
+   "date": "2026-11-25",
+   "text": "Full Corroded raid guide, with notes from Iruminati's video",
+   "link": "raid-cor"
+  },
+  {
+   "date": "2026-11-17",
+   "text": "Full Sanctuary of Ludra guide, with a 3D arena",
+   "link": "raid-ludra"
+  }
+ ]
+}

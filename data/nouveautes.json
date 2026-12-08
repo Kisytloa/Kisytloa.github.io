@@ -1,0 +1,49 @@
+{
+ "items": [
+  {
+   "date": "2026-12-08",
+   "text": "Révision express dans l'onglet Quiz et définitions au survol dans les fiches",
+   "link": "raid-ludra-quiz"
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Le site s'installe comme une appli sur téléphone et reste lisible hors ligne",
+   "link": ""
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Mes fiches (l'étoile), mode 2e écran et partage du score du quiz",
+   "link": "ecran-p2"
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Glossaire des mécaniques récurrentes et lien direct vers chaque fiche",
+   "link": "glossaire"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "Version anglaise et recherche rapide (Ctrl K)",
+   "link": ""
+  },
+  {
+   "date": "2026-11-30",
+   "text": "Ouverture du Grimoire Aion 2 : tous les raids au même endroit",
+   "link": "accueil"
+  },
+  {
+   "date": "2026-11-29",
+   "text": "Antisèche Ludra : toutes les mécaniques sur une image",
+   "link": "https://kisytloa.github.io/LudraAion2/cheatsheet/"
+  },
+  {
+   "date": "2026-11-25",
+   "text": "Guide complet du raid Corroded, avec les précisions de la vidéo d'Iruminati",
+   "link": "raid-cor"
+  },
+  {
+   "date": "2026-11-17",
+   "text": "Guide complet du Sanctuaire de Ludra, avec arène 3D",
+   "link": "raid-ludra"
+  }
+ ]
+}

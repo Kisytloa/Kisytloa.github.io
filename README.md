@@ -42,19 +42,11 @@ les fiches d'un nouveau raid qui parlent de « Draupnir » apparaissent donc seu
 - **Mode 2e écran** : `#ecran-<boss>` (bouton sur chaque boss de l'onglet Boss et paliers). Les mécaniques dans l'ordre des PV, en gros, avec plein écran et écran maintenu allumé.
 - **Partager son score** à la fin du quiz, et **Signaler une erreur** en bas de chaque fiche (copie un message prêt à envoyer en MP).
 
-## Placements (planificateur du raid lead)
+## Révision express, définitions, nouveautés
 
-Onglet « Placements » de chaque raid (`#raid-<id>-plan`). Les colonnes viennent du bloc `plan` du raid dans `data/raids.json` (et `data/en/raids.json`) :
-
-```json
-"plan": {"size": 10, "cols": [
-  {"id": "klaw", "label": "Orbes Klawfly (losange)", "opts": ["1","2","3"], "lim": [1,1,1], "seq": true, "ref": "klaw-les-orbes"}
-]}
-```
-
-`opts` : les choix ; `lim` : combien de joueurs au maximum par choix (avertissement au-delà) ; `seq` : ajoute le bouton « Numéroter dans l'ordre » ; `ref` : la fiche liée.
-Sans bloc `plan`, l'onglet propose seulement pseudo, classe et note. Le plan est gardé dans le navigateur (`grimoire-plan-<raid>`) ; le lien partagé contient tout le plan (`#raid-<id>-plan~…`).
-Ne changez pas l'ordre des `opts` d'un raid déjà utilisé : les plans enregistrés pointent vers leur position.
+- **Révision express** : second mode de l'onglet Quiz. 10 fiches du raid au hasard, on retourne la carte et on se note (Espace, → et ←). Les fiches « à revoir » peuvent être ajoutées à Mes fiches.
+- **Définitions au survol** : dans les fiches, les mots listés en `kw` dans `data/glossaire.json` (termes) et en 3e colonne de `vocab` sont soulignés en pointillé ; survol ou toucher = définition et lien vers le glossaire. Un mot n'est marqué qu'une fois par fiche.
+- **Quoi de neuf** : `data/nouveautes.json` (et `data/en/nouveautes.json`), le plus récent en premier. `link` : un hash du site (`raid-ludra`, `glossaire`…) ou une adresse complète.
 
 ## Appli installable
 
@@ -73,7 +65,7 @@ Chaque page est comptée à part (`/raid-ludra`, `/fiche-ketu-draupnir`, `/gloss
 
 ## Pages
 
-`#accueil`, `#mecaniques`, `#glossaire` (ou `#glossaire-<terme>`), `#fiche-<id>` pour ouvrir une fiche directement, `#ecran-<boss>` pour le mode 2e écran, `#raid-<id>-plan` pour les placements, et pour chaque raid `#raid-<id>`, `#raid-<id>-fiches`, `#raid-<id>-combat`, `#raid-<id>-quiz`.
+`#accueil`, `#mecaniques`, `#glossaire` (ou `#glossaire-<terme>`), `#fiche-<id>` pour ouvrir une fiche directement, `#ecran-<boss>` pour le mode 2e écran, et pour chaque raid `#raid-<id>`, `#raid-<id>-fiches`, `#raid-<id>-combat`, `#raid-<id>-quiz`.
 
 ## Crédits
 
