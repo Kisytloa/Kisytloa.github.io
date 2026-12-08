@@ -9,6 +9,7 @@ mécaniques de chaque boss, paliers de PV, déroulé d'un combat, quiz et liens 
 index.html          la page (aucun raid n'y est écrit en dur)
 data/raids.json     la liste des raids, leurs boss et leurs combats
 data/<raid>.json    les fiches (attaques, mécaniques) et les questions du quiz d'un raid
+data/glossaire.json les termes du glossaire et le vocabulaire
 data/en/            la version anglaise des mêmes fichiers (même structure)
 img/                les images, dont og.jpg (aperçu des liens) et les icônes
 favicon.ico         l'icône de l'onglet
@@ -18,7 +19,7 @@ favicon.ico         l'icône de l'onglet
 
 1. **Images** : déposez les vignettes et schémas dans `img/`, avec un préfixe propre au raid (par exemple `x-…webp`), plus une image de couverture.
 2. **Fiches** : créez `data/<raid>.json` sur le modèle de `data/corroded.json` :
-   - `fiches` : une entrée par attaque (`"kind": "atk"`) ou mécanique (`"kind": "mech"`, avec `"hp": "~50 %"` pour placer le palier) ;
+   - `fiches` : une entrée par attaque, chacune avec un `id` unique (`<boss>-<nom>`, sert au lien direct `#fiche-<id>`) (`"kind": "atk"`) ou mécanique (`"kind": "mech"`, avec `"hp": "~50 %"` pour placer le palier) ;
    - `quiz` : quelques questions, la bonne réponse toujours en premier dans `opts` (l'ordre est mélangé à l'affichage).
 3. **Raid** : ajoutez une entrée dans `data/raids.json` → `raids` (nom, couleur, lien vers le guide complet, couverture, boss, combats).
    Pour un combat en plusieurs phases, indiquez `"split": 50` et la liste des boss de chaque phase.
@@ -28,6 +29,18 @@ favicon.ico         l'icône de l'onglet
 
 Le raid obtient automatiquement sa propre page avec quatre onglets (Boss et paliers, Fiches, Combat, Quiz), son entrée dans le menu déroulant « Raids », son portail sur l'accueil et sa place dans la page Mécaniques.
 
+## Glossaire
+
+`data/glossaire.json` → `terms` : un terme par mécanique récurrente (`name`, `def`, conseils dans `how`).
+Les fiches liées viennent de `ids` (liste d'identifiants de fiches) et, en français, de `match` (expression cherchée dans le texte des fiches) :
+les fiches d'un nouveau raid qui parlent de « Draupnir » apparaissent donc seules sous ce terme. Pour la version anglaise, ajoutez leurs `id` à `ids` dans `data/en/glossaire.json`.
+`vocab` : les mots de base (CàC, AoE, wipe…).
+
+## Compteur de visites
+
+GoatCounter (gratuit, sans cookies), actif uniquement sur kisytloa.github.io. Tableau de bord : https://kisytloa.goatcounter.com
+Chaque page est comptée à part (`/raid-ludra`, `/fiche-ketu-draupnir`, `/glossaire`…), et la version anglaise sous `/en/…`.
+
 ## Langue, recherche, aperçus
 
 - **FR / EN** : bouton dans l'en-tête. Le choix est mémorisé ; un lien avec `?lang=en` ouvre directement la version anglaise. Sans choix, la langue suit celle du navigateur.
@@ -36,7 +49,7 @@ Le raid obtient automatiquement sa propre page avec quatre onglets (Boss et pali
 
 ## Pages
 
-`#accueil`, `#mecaniques`, et pour chaque raid `#raid-<id>`, `#raid-<id>-fiches`, `#raid-<id>-combat`, `#raid-<id>-quiz`.
+`#accueil`, `#mecaniques`, `#glossaire` (ou `#glossaire-<terme>`), `#fiche-<id>` pour ouvrir une fiche directement, et pour chaque raid `#raid-<id>`, `#raid-<id>-fiches`, `#raid-<id>-combat`, `#raid-<id>-quiz`.
 
 ## Crédits
 

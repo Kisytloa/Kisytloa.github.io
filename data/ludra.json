@@ -1,6 +1,7 @@
 {
  "fiches": [
   {
+   "id": "rahu-cross",
    "boss": "rahu",
    "kind": "atk",
    "n": "Cross",
@@ -18,6 +19,7 @@
    "anchor": "#rahu"
   },
   {
+   "id": "rahu-4-cercles",
    "boss": "rahu",
    "kind": "atk",
    "n": "4 Cercles",
@@ -35,6 +37,7 @@
    "anchor": "#rahu"
   },
   {
+   "id": "rahu-stack-rouge",
    "boss": "rahu",
    "kind": "atk",
    "n": "Stack rouge",
@@ -52,6 +55,7 @@
    "anchor": "#rahu"
   },
   {
+   "id": "ketu-faux",
    "boss": "ketu",
    "kind": "atk",
    "n": "Faux",
@@ -69,6 +73,7 @@
    "anchor": "#ketu"
   },
   {
+   "id": "ketu-draupnir",
    "boss": "ketu",
    "kind": "atk",
    "n": "Draupnir",
@@ -86,6 +91,7 @@
    "anchor": "#ketu"
   },
   {
+   "id": "ketu-faux-rouges",
    "boss": "ketu",
    "kind": "atk",
    "n": "Faux rouges",
@@ -103,6 +109,7 @@
    "anchor": "#ketu"
   },
   {
+   "id": "ketu-orbes",
    "boss": "ketu",
    "kind": "atk",
    "n": "Orbes",
@@ -120,6 +127,7 @@
    "anchor": "#ketu"
   },
   {
+   "id": "ketu-les-faux",
    "boss": "ketu",
    "kind": "atk",
    "n": "Les faux",
@@ -137,6 +145,7 @@
    "anchor": "#ketu"
   },
   {
+   "id": "ketu-lasers",
    "boss": "ketu",
    "kind": "atk",
    "n": "Lasers",
@@ -154,6 +163,7 @@
    "anchor": "#ketu"
   },
   {
+   "id": "ketu-les-yeux",
    "boss": "ketu",
    "kind": "atk",
    "n": "Les yeux",
@@ -171,6 +181,7 @@
    "anchor": "#ketu"
   },
   {
+   "id": "p1-cone",
    "boss": "p1",
    "kind": "atk",
    "n": "Cône",
@@ -188,6 +199,7 @@
    "anchor": "#ludra1"
   },
   {
+   "id": "p1-laser",
    "boss": "p1",
    "kind": "atk",
    "n": "Laser",
@@ -205,6 +217,7 @@
    "anchor": "#ludra1"
   },
   {
+   "id": "p1-draupnir",
    "boss": "p1",
    "kind": "atk",
    "n": "Draupnir",
@@ -222,6 +235,7 @@
    "anchor": "#ludra1"
   },
   {
+   "id": "p1-meteorites",
    "boss": "p1",
    "kind": "atk",
    "n": "Météorites",
@@ -239,6 +253,7 @@
    "anchor": "#ludra1"
   },
   {
+   "id": "p2-draupnir",
    "boss": "p2",
    "kind": "atk",
    "n": "Draupnir",
@@ -256,6 +271,7 @@
    "anchor": "#ludra2"
   },
   {
+   "id": "p2-zikel",
    "boss": "p2",
    "kind": "atk",
    "n": "Zikel",
@@ -282,6 +298,7 @@
    "anchor": "#ludra2"
   },
   {
+   "id": "p2-laser",
    "boss": "p2",
    "kind": "atk",
    "n": "Laser",
@@ -299,6 +316,7 @@
    "anchor": "#ludra2"
   },
   {
+   "id": "p2-eclairs-x2",
    "boss": "p2",
    "kind": "atk",
    "n": "Éclairs ×2",
@@ -316,6 +334,7 @@
    "anchor": "#ludra2"
   },
   {
+   "id": "p2-safezones",
    "boss": "p2",
    "kind": "atk",
    "n": "Safezones",
@@ -333,6 +352,7 @@
    "anchor": "#ludra2"
   },
   {
+   "id": "rahu-laser-rouge",
    "boss": "rahu",
    "kind": "mech",
    "n": "Laser rouge",
@@ -353,6 +373,7 @@
    "anchor": "#m-rahu-0"
   },
   {
+   "id": "rahu-mecanique-principale",
    "boss": "rahu",
    "kind": "mech",
    "n": "Mécanique principale",
@@ -378,6 +399,7 @@
    "anchor": "#m-rahu-1"
   },
   {
+   "id": "rahu-split-map",
    "boss": "rahu",
    "kind": "mech",
    "n": "Split Map",
@@ -397,6 +419,7 @@
    "anchor": "#m-rahu-2"
   },
   {
+   "id": "rahu-derniere-mecanique",
    "boss": "rahu",
    "kind": "mech",
    "n": "Dernière mécanique",
@@ -417,6 +440,7 @@
    "anchor": "#m-rahu-3"
   },
   {
+   "id": "ketu-mecanique-principale",
    "boss": "ketu",
    "kind": "mech",
    "n": "Mécanique principale",
@@ -442,6 +466,7 @@
    "anchor": "#m-ketu-0"
   },
   {
+   "id": "ketu-mecanique-principale-2",
    "boss": "ketu",
    "kind": "mech",
    "n": "Mécanique principale 2",
@@ -462,6 +487,7 @@
    "anchor": "#m-ketu-1"
   },
   {
+   "id": "ketu-last-mech",
    "boss": "ketu",
    "kind": "mech",
    "n": "Last Mech",
@@ -483,6 +509,7 @@
    "anchor": "#m-ketu-2"
   },
   {
+   "id": "p1-oeil-rouge",
    "boss": "p1",
    "kind": "mech",
    "n": "Œil rouge",
@@ -512,6 +539,7 @@
    "anchor": "#m-p1-0"
   },
   {
+   "id": "p1-shugo",
    "boss": "p1",
    "kind": "mech",
    "n": "Shugo",
@@ -540,6 +568,7 @@
    "anchor": "#m-p1-1"
   },
   {
+   "id": "p2-les-orbes",
    "boss": "p2",
    "kind": "mech",
    "n": "Les orbes",
@@ -565,6 +594,7 @@
    "anchor": "#m-p2-0"
   },
   {
+   "id": "p2-les-couleurs",
    "boss": "p2",
    "kind": "mech",
    "n": "Les couleurs",
@@ -590,6 +620,7 @@
    "anchor": "#m-p2-1"
   },
   {
+   "id": "p2-shugo-phase-2",
    "boss": "p2",
    "kind": "mech",
    "n": "Shugo (phase 2)",
@@ -619,6 +650,7 @@
    "anchor": "#m-p2-2"
   },
   {
+   "id": "p2-zones-de-couleurs",
    "boss": "p2",
    "kind": "mech",
    "n": "Zones de couleurs",

@@ -288,13 +288,43 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
 .ck-foot{display:flex;gap:14px;flex-wrap:wrap;padding:9px 14px;border-top:1px solid var(--line);font-size:12px;color:var(--mut)}
 .ck-foot kbd{font:600 11px var(--fm);border:1px solid var(--line);border-radius:4px;padding:0 5px;margin-right:4px}
 @media(max-width:600px){.hbtn kbd,.hbtn .t{display:none}.hbtn{padding:7px 9px}#cmdk{margin-top:8px;max-height:80vh}.ck-foot{display:none}}
+.gl-idx{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 26px}
+.gl-idx a{font:600 13px var(--fb);color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--s1);border-radius:999px;padding:6px 12px}
+.gl-idx a:hover{border-color:var(--gold);color:var(--gold)}
+.gl-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:16px}
+.gl-term{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:20px 22px;scroll-margin-top:calc(var(--hdr,60px) + 14px);transition:border-color .3s,box-shadow .3s}
+.gl-term.hl{border-color:var(--gold);box-shadow:0 0 0 3px color-mix(in srgb,var(--gold) 22%,transparent)}
+.gl-term h3{font:800 24px var(--fd);color:var(--gold);margin:0;display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px}
+.gl-term h3 small{font:500 13px var(--fb);color:var(--mut)}
+.gl-term h3 .lk{margin-left:auto;font:600 12px var(--fb);color:var(--mut);background:none;border:1px solid var(--line);border-radius:999px;padding:3px 10px;cursor:pointer}
+.gl-term h3 .lk:hover{color:var(--ink);border-color:var(--gold)}
+.gl-term .def{margin:8px 0 10px;font-weight:500}
+.gl-term ul{margin:0 0 14px;padding-left:20px;color:#d8d0c2}
+.gl-term li{margin:5px 0}
+.gl-where{border-top:1px solid var(--line);padding-top:12px}
+.gl-where>span{display:block;font:600 11px var(--fm);letter-spacing:1px;text-transform:uppercase;color:var(--mut);margin-bottom:8px}
+.gl-fs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.gl-fs b{font:600 12px var(--fm);color:var(--mut);align-self:center;margin-right:2px}
+.gl-fs button{display:inline-flex;align-items:center;gap:6px;font:500 13px var(--fb);color:var(--ink);background:var(--s2);border:1px solid var(--line);border-radius:8px;padding:5px 10px;cursor:pointer;text-align:left}
+.gl-fs button i{width:8px;height:8px;border-radius:50%;background:var(--b);flex:0 0 auto}
+.gl-fs button em{font-style:normal;color:var(--mut)}
+.gl-fs button:hover{border-color:var(--b)}
+.gl-voc{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:12px 24px;margin:16px 0 0}
+.gl-voc div{border-left:2px solid var(--line);padding:2px 0 2px 12px}
+.gl-voc dt{font-weight:700;color:var(--gold)}
+.gl-voc dd{margin:2px 0 0;color:var(--mut)}
+.dgl{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:14px;font-size:13px;color:var(--mut)}
+.dgl a{color:var(--gold);text-decoration:none;border:1px solid color-mix(in srgb,var(--gold) 40%,var(--line));border-radius:999px;padding:3px 10px}
+.dgl a:hover{background:color-mix(in srgb,var(--gold) 14%,transparent)}
+.go.cp{cursor:pointer;font-family:inherit}
+.go.cp.ok{border-color:#3fd77a;color:#3fd77a}
 </style>
 </head>
 <body>
 
 <header class="top"><div class="in">
   <a class="brand" href="#accueil">Grimoire Aion 2 <small>par Kisytloa</small></a>
-  <nav aria-label="Pages" id="mainNav"><a href="#accueil" data-nav="accueil">Accueil</a><div class="dd"><button type="button" class="ddb" id="raidBtn" aria-expanded="false" aria-controls="raidPanel">Raids <span id="raidCur"></span><i aria-hidden="true">▾</i></button></div><a href="#mecaniques" data-nav="mecaniques">Mécaniques</a></nav>
+  <nav aria-label="Pages" id="mainNav"><a href="#accueil" data-nav="accueil">Accueil</a><div class="dd"><button type="button" class="ddb" id="raidBtn" aria-expanded="false" aria-controls="raidPanel">Raids <span id="raidCur"></span><i aria-hidden="true">▾</i></button></div><a href="#mecaniques" data-nav="mecaniques">Mécaniques</a><a href="#glossaire" data-nav="glossaire">Glossaire</a></nav>
   <button type="button" class="hbtn" id="ckBtn" aria-label="Rechercher" title="Rechercher (Ctrl K)"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span class="t">Rechercher</span><kbd>Ctrl K</kbd></button><button type="button" class="hbtn lang" id="langBtn" title="Read in English" aria-label="Read in English"><b>FR</b>/EN</button>
   <button type="button" class="dc top-dc" data-copy="Kiss_loa" title="Copier mon pseudo Discord"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M19.3 5.3A16.6 16.6 0 0 0 15.2 4l-.5 1a15.4 15.4 0 0 0-5.4 0l-.5-1a16.5 16.5 0 0 0-4.1 1.3C2 9.2 1.3 13 1.6 16.7a16.7 16.7 0 0 0 5 2.5l1.1-1.7c-.6-.2-1.2-.5-1.7-.9l.4-.3a11.9 11.9 0 0 0 11.2 0l.4.3c-.5.4-1.1.7-1.7.9l1.1 1.7a16.6 16.6 0 0 0 5-2.5c.4-4.3-.7-8-3.1-11.4ZM8.7 14.4c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Z"/></svg><span>Kiss_loa</span><em>Copié</em></button>
 </div><div class="ddp" id="raidPanel" hidden></div></header>
@@ -350,6 +380,8 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
   <div class="empty" id="empty" hidden>Aucune fiche ne correspond. Essayez un autre mot ou retirez un filtre.</div>
 </div></section>
 
+<section class="band view" data-view="glossaire" id="glossaire" hidden><div class="in" id="glBody"></div></section>
+
 <section class="band view" data-view="quiz" id="quiz" hidden><div class="in">
   <h2>Prêt pour le raid ?</h2>
   <p class="sub" id="quizSub">Chaque réponse est expliquée, avec un lien vers la fiche.</p>
@@ -381,14 +413,18 @@ const ST={"par Kisytloa":"by Kisytloa","Accueil":"Home","Mécaniques":"Mechanics
 "Aucune fiche ne correspond. Essayez un autre mot ou retirez un filtre.":"No card matches. Try another word or remove a filter.","Prêt pour le raid ?":"Ready for the raid?",
 "Chaque réponse est expliquée, avec un lien vers la fiche.":"Each answer is explained, with a link to the card.","Site conçu et réalisé par Kisytloa · Discord :":"Site designed and built by Kisytloa · Discord:",
 "Guide fan non officiel. Mécaniques, images et schémas : guides d'Iruminati sur guidemmo.com, reformulés. Aion 2 et ses personnages appartiennent à leurs ayants droit.":"Unofficial fan guide. Mechanics, images and diagrams: Iruminati's guides on guidemmo.com, reworded. Aion 2 and its characters belong to their respective owners.",
-"Rechercher":"Search","Rechercher (Ctrl K)":"Search (Ctrl K)","Recherche rapide":"Quick search","Boss, mécanique, raid…":"Boss, mechanic, raid…","Échap":"Esc","Résultats":"Results","naviguer":"navigate","Entrée":"Enter","ouvrir":"open","fermer":"close"};
+"Glossaire":"Glossary","Rechercher":"Search","Rechercher (Ctrl K)":"Search (Ctrl K)","Recherche rapide":"Quick search","Boss, mécanique, raid…":"Boss, mechanic, raid…","Échap":"Esc","Résultats":"Results","naviguer":"navigate","Entrée":"Enter","ouvrir":"open","fermer":"close"};
 if(EN){const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while((n=w.nextNode())){const t=n.nodeValue.trim();if(t&&ST[t])n.nodeValue=n.nodeValue.replace(t,ST[t])}
  document.querySelectorAll('[title],[aria-label],[placeholder]').forEach(el=>['title','aria-label','placeholder'].forEach(a=>{const v=el.getAttribute(a);if(v&&ST[v])el.setAttribute(a,ST[v])}));
  const lb=document.getElementById('langBtn');lb.innerHTML='FR/<b>EN</b>';lb.title='Lire en français';lb.setAttribute('aria-label','Lire en français');
  document.querySelector('meta[name=description]').content="Every Aion 2 raid mechanic, boss by boss: Ludra, Corroded. Cards, HP thresholds, fight walkthrough and quiz. By Kisytloa."}
 document.getElementById('langBtn').addEventListener('click',()=>{try{localStorage.setItem('grimoire-lang',EN?'fr':'en')}catch(e){}
  const u=new URL(location.href);u.searchParams.set('lang',EN?'fr':'en');location.replace(u.href)});
-function run(CFG,DATA,QZ){
+/* ===== compteur de visites GoatCounter ===== */
+let gcLast='';const GC=location.hostname==='kisytloa.github.io';
+const gcHit=()=>{if(!GC||!window.goatcounter||!window.goatcounter.count)return;const p=(EN?'/en/':'/')+(decodeURIComponent((location.hash||'').slice(1))||'accueil');if(p===gcLast)return;gcLast=p;try{window.goatcounter.count({path:p,title:document.title})}catch(e){}};
+if(GC){window.goatcounter={no_onload:true};const s=document.createElement('script');s.async=true;s.src='https://gc.zgo.at/count.js';s.setAttribute('data-goatcounter','https://kisytloa.goatcounter.com/count');s.setAttribute('data-goatcounter-settings','{"no_onload":true}');s.onload=gcHit;document.head.appendChild(s)}
+function run(CFG,DATA,QZ,GL){
 const RAIDS=CFG.raids;
 const SITE={},RAID={},BOSS={},FIGHTS={},FN={},STATES={},FX={},FRAID={};
 RAIDS.forEach(r=>{SITE[r.id]=r.site;RAID[r.id]=r.short;r.bosses.forEach(b=>BOSS[b.id]=[b.name,b.color,r.id,b.sub]);
@@ -396,7 +432,11 @@ RAIDS.forEach(r=>{SITE[r.id]=r.site;RAID[r.id]=r.short;r.bosses.forEach(b=>BOSS[
 const order={};Object.keys(BOSS).forEach((k,i)=>order[k]=i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const rich=s=>esc(s).replace(/&lt;br&gt;/g,'<br>');
+const slug=t=>String(t).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[œŒ]/g,'oe').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const FID={};DATA.forEach((d,i)=>{if(!d.id)d.id=d.boss+'-'+slug(d.n);FID[d.id]=i});
 DATA.forEach((d,i)=>{d.i=i;d.txt=[d.n,d.k,d.hp,...d.p,...(d.ol||[]),d.tip,d.warn,d.vid,BOSS[d.boss][0],RAID[d.raid]].join(' ').toLowerCase()});
+const GT=(GL&&GL.terms)||[],FGL={};
+GT.forEach(t=>{const rx=t.match?new RegExp(t.match,'i'):null;t.hits=DATA.filter(d=>(t.ids||[]).includes(d.id)||(rx&&rx.test(d.txt))).map(d=>d.i);t.hits.forEach(i=>(FGL[i]=FGL[i]||[]).push(t))});
 const hpNums=d=>{if(d.kind!=='mech'||!d.hp)return[];let n=(d.hp.match(/\d+/g)||[]).map(Number).filter(x=>x<=100);if(/^\+/.test(d.hp2||''))n=n.concat((d.hp2.match(/\d+/g)||[]).map(Number));if(/→/.test(d.hp))n=[n[0]];return n};
 
 /* ===== construction depuis data/raids.json ===== */
@@ -461,8 +501,14 @@ function open(i){const d=DATA[i],b=BOSS[d.boss],site=SITE[d.raid],img=d.img||(d.
  ${d.p.map(x=>`<p>${esc(x)}</p>`).join('')}${d.ol&&d.ol.length?`<ol>${d.ol.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`:''}
  ${d.tip?`<div class="box" style="--c:#3fd77a"><b>${L('Astuce','Tip')}</b>${esc(d.tip)}</div>`:''}${d.warn?`<div class="box" style="--c:#ff5a4a"><b>${L('Attention','Warning')}</b>${esc(d.warn)}</div>`:''}${d.vid?`<div class="box" style="--c:#d4a85a"><b>${L('Vidéo','Video')}</b>${rich(d.vid)}</div>`:''}
  ${d.diag.length?`<div class="diags">${d.diag.map(([f,c])=>`<figure><img src="img/${esc(f)}.webp" alt="${esc(c)}" loading="lazy"><figcaption>${esc(c)}</figcaption></figure>`).join('')}</div>`:''}
- <div class="acts"><a class="go big" style="--c:${b[1]}" href="${site+d.anchor}" target="_blank" rel="noopener">${L('Voir dans le guide '+esc(RAID[d.raid])+' ↗','Open in the '+esc(RAID[d.raid])+' guide (French) ↗')}</a>${d.sim?`<a class="go" style="--c:var(--gold)" href="${site}#sim-${esc(d.sim)}" target="_blank" rel="noopener">${L('Schéma 3D animé ↗','Animated 3D diagram ↗')}</a>`:''}</div></div>`;
- dlg.showModal();dBody.querySelector('.x').focus()}
+ <div class="acts"><a class="go big" style="--c:${b[1]}" href="${site+d.anchor}" target="_blank" rel="noopener">${L('Voir dans le guide '+esc(RAID[d.raid])+' ↗','Open in the '+esc(RAID[d.raid])+' guide (French) ↗')}</a>${d.sim?`<a class="go" style="--c:var(--gold)" href="${site}#sim-${esc(d.sim)}" target="_blank" rel="noopener">${L('Schéma 3D animé ↗','Animated 3D diagram ↗')}</a>`:''}<button type="button" class="go cp" style="--c:var(--mut)" data-link="fiche-${esc(d.id)}">${L('Copier le lien de la fiche','Copy link to this card')}</button></div>
+ ${FGL[i]?`<div class="dgl">${L('Glossaire :','Glossary:')} ${FGL[i].map(t=>`<a href="#glossaire-${esc(t.id)}">${esc(t.name)}</a>`).join('')}</div>`:''}</div>`;
+ if(!dlg.open)dlg.showModal();dBody.scrollTop=0;dBody.querySelector('.x').focus()}
+const pageURL=h=>location.origin+location.pathname+(EN?'?lang=en':'')+'#'+h;
+document.addEventListener('click',e=>{const b=e.target.closest('[data-link]');if(!b)return;const u=pageURL(b.dataset.link),t=b.textContent;
+ const ok=()=>{b.classList.add('ok');b.textContent=L('Lien copié ✓','Link copied ✓');setTimeout(()=>{b.classList.remove('ok');b.textContent=t},1600)};
+ try{navigator.clipboard.writeText(u).then(ok,()=>prompt(L('Copiez ce lien :','Copy this link:'),u))}catch(err){prompt(L('Copiez ce lien :','Copy this link:'),u)}});
+dlg.addEventListener('close',()=>{if(/^#fiche-/.test(location.hash)){const d=DATA[FID[decodeURIComponent(location.hash.slice(7))]];history.replaceState(null,'',location.pathname+location.search+(d?'#raid-'+d.raid+'-fiches':'#accueil'))}});
 document.addEventListener('click',e=>{const t=e.target.closest('[data-i]');if(t&&!t.closest('dialog'))open(+t.dataset.i);if(e.target.classList.contains('x'))dlg.close()});
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 
@@ -567,9 +613,18 @@ function raidPage(r,tab){const ms=DATA.filter(d=>d.raid===r.id).sort(sortF);
  <div class="fightacts">${(r.fights||[]).map(f=>`<button type="button" class="go" style="--c:${f.color}" data-fight="${esc(f.id)}">▶ ${L('Dérouler le combat : ','Play the fight: ')}${esc(f.name)}</button>`).join('')}</div></div></section>`;
  if(tab==='fiches')return head+`<section class="band"><div class="in"><h2>${L('Toutes les fiches','All cards')}</h2><div class="grid">${ms.map(d=>cardHTML(d,[])).join('')}</div></div></section>`;
  return head}
-const PAGES={accueil:L('Accueil','Home'),mecaniques:L('Mécaniques','Mechanics')};
+const PAGES={accueil:L('Accueil','Home'),mecaniques:L('Mécaniques','Mechanics'),glossaire:L('Glossaire','Glossary')};
+$('glBody').innerHTML=`<h2>${L('Glossaire','Glossary')}</h2><p class="sub">${esc((GL&&GL.intro)||'')}</p>
+ <nav class="gl-idx" aria-label="${L('Termes','Terms')}">${GT.map(t=>`<a href="#glossaire-${esc(t.id)}">${esc(t.name)}</a>`).join('')}${GL&&GL.vocab?`<a href="#glossaire-vocabulaire">${L('Vocabulaire','Vocabulary')}</a>`:''}</nav>
+ <div class="gl-list">${GT.map(t=>`<article class="gl-term" id="g-${esc(t.id)}"><h3>${esc(t.name)}${t.aka?`<small>${esc(t.aka)}</small>`:''}<button type="button" class="lk" data-link="glossaire-${esc(t.id)}">${L('Lien','Link')}</button></h3><p class="def">${esc(t.def)}</p>
+ ${t.how&&t.how.length?`<ul>${t.how.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
+ ${t.hits.length?`<div class="gl-where"><span>${L('Où on la croise','Where it shows up')} · ${t.hits.length} ${L('fiche','card')}${t.hits.length>1?'s':''}</span>${RAIDS.filter(r=>t.hits.some(i=>DATA[i].raid===r.id)).map(r=>`<div class="gl-fs"><b>${esc(r.short)}</b>${t.hits.filter(i=>DATA[i].raid===r.id).sort((a,b)=>order[DATA[a].boss]-order[DATA[b].boss]).map(i=>{const d=DATA[i],bb=BOSS[d.boss];return `<button type="button" data-i="${i}" style="--b:${bb[1]}"><i></i><em>${esc(bb[0])} ·</em> ${esc(d.n)}</button>`}).join('')}</div>`).join('')}</div>`:''}</article>`).join('')}</div>
+ ${GL&&GL.vocab?`<h2 id="g-vocabulaire" style="margin-top:44px;scroll-margin-top:calc(var(--hdr,60px) + 14px)">${L('Vocabulaire','Vocabulary')}</h2><dl class="gl-voc">${GL.vocab.map(([a,b])=>`<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl>`:''}`;
 let lastRaid=null;
-function route(){let h=decodeURIComponent((location.hash||'').slice(1)),v=h,r=null,tab='boss';
+function route(){let h=decodeURIComponent((location.hash||'').slice(1)),v=h,r=null,tab='boss',gTo=null,fi=null;
+ if(h.startsWith('fiche-')&&FID[h.slice(6)]!=null){fi=FID[h.slice(6)];h='raid-'+DATA[fi].raid+'-fiches'}
+ else if(dlg.open)dlg.close();
+ if(h.startsWith('glossaire-')){gTo=h.slice(10);h='glossaire'}v=h;
  if(h==='combat'||h==='quiz'){location.replace('#raid-'+(FRAID[F.id]||RAIDS[0].id)+'-'+h);return}
  if(h.startsWith('raid-')){const rest=h.slice(5);r=RAIDS.slice().sort((a,b)=>b.id.length-a.id.length).find(x=>rest===x.id||rest.startsWith(x.id+'-'));
   if(r){const t=rest.slice(r.id.length+1);tab=TABS.some(([k])=>k===t)?t:'boss';v='raid'}else v='accueil'}
@@ -584,7 +639,10 @@ function route(){let h=decodeURIComponent((location.hash||'').slice(1)),v=h,r=nu
  const tl=r?TABS.find(([k])=>k===tab)[1]:'';
  document.title=(r?(tab==='boss'?'':tl+' · ')+r.name+' · ':v==='accueil'?'':PAGES[v]+' · ')+'Grimoire Aion 2';
  const same=r&&lastRaid===r.id;lastRaid=r?r.id:null;
- if(same){const t=document.getElementById('rtabs');window.scrollTo(0,t.offsetTop-document.querySelector('.top').offsetHeight)}else window.scrollTo(0,0)}
+ if(same){const t=document.getElementById('rtabs');window.scrollTo(0,t.offsetTop-document.querySelector('.top').offsetHeight)}else window.scrollTo(0,0)
+ if(gTo){const el=document.getElementById('g-'+gTo);if(el){el.scrollIntoView({block:'start',behavior:'instant'});if(el.classList.contains('gl-term')){document.querySelectorAll('.gl-term.hl').forEach(x=>x.classList.remove('hl'));el.classList.add('hl');setTimeout(()=>el.classList.remove('hl'),2200)}}}
+ if(fi!=null)open(fi);
+ gcHit()}
 const setHdr=()=>document.documentElement.style.setProperty('--hdr',document.querySelector('.top').offsetHeight+'px');setHdr();addEventListener('resize',setHdr);
 addEventListener('hashchange',route);
 document.addEventListener('click',e=>{const f=e.target.closest('[data-fight]');if(f){loadFight(f.dataset.fight);location.hash='raid-'+FRAID[f.dataset.fight]+'-combat'}
@@ -600,6 +658,7 @@ Object.entries(PAGES).forEach(([k,n])=>IDX.push({g:L('Pages','Pages'),t:n,s:'Gri
 RAIDS.forEach(r=>{IDX.push({g:'Raids',t:r.name,s:r.bosses.map(b=>b.name).join(' · '),h:'#raid-'+r.id,c:r.color,x:r.short+' '+TABS[0][1]});
  r.bosses.forEach(b=>IDX.push({g:'Boss',t:b.name,s:r.short+' · '+b.sub+' · '+L('toutes ses fiches','all its cards'),b:b.id,c:b.color,e:nF(r.id)?DATA.filter(d=>d.boss===b.id).length+' '+L('fiches','cards'):''}));
  TABS.slice(1).forEach(([k,l])=>IDX.push({g:'Raids',t:l+' · '+r.short,s:r.name,h:'#raid-'+r.id+'-'+k,c:r.color}))});
+GT.forEach(t=>IDX.push({g:L('Glossaire','Glossary'),t:t.name,s:t.def,h:'#glossaire-'+t.id,c:'var(--gold)',x:t.aka||'',body:(t.how||[]).join(' ')}));
 DATA.forEach(d=>{const b=BOSS[d.boss];IDX.push({g:L('Fiches','Cards'),t:d.n,s:(b[0].startsWith(RAID[d.raid])?'':RAID[d.raid]+' · ')+b[0]+' · '+(d.kind==='mech'?L('Mécanique','Mechanic'):d.k)+(d.hp?' · '+d.hp:''),i:d.i,c:b[1],e:d.hp||'',body:d.p.join(' ')+' '+(d.tip||'')+' '+(d.ol||[]).join(' ')})});
 IDX.forEach(o=>{o.nt=norm(o.t);o.ns=norm(o.s+' '+(o.x||''));o.nb=norm(o.body||'')});
 const ckHL=(t,ws)=>{let h=esc(t);const n=norm(t);const marks=[];ws.forEach(w=>{const j=n.indexOf(w);if(j>=0)marks.push([j,j+w.length])});
@@ -613,7 +672,7 @@ function ckRender(){const ws=norm(ckQ.value).split(/\s+/).filter(Boolean);
   :`<div class="ck-none">${L('Aucun résultat. Essayez « orbe », « Draupnir » ou un nom de boss.','No results. Try “orb”, “Draupnir” or a boss name.')}</div>`;
  ckQ.setAttribute('aria-activedescendant',res.length?'ck0':'')}
 function ckMove(k){if(!ckItems.length)return;ckSel=(k+ckItems.length)%ckItems.length;ckL.querySelectorAll('.ck-it').forEach(b=>b.setAttribute('aria-selected',+b.dataset.k===ckSel));const el=$('ck'+ckSel);el.scrollIntoView({block:'nearest'});ckQ.setAttribute('aria-activedescendant','ck'+ckSel)}
-function ckGo(k){const o=ckItems[k];if(!o)return;ck.close();if(o.i!=null)open(o.i);else if(o.b){st.boss=o.b;st.raid=BOSS[o.b][2];st.kind='all';st.q='';$('q').value='';syncSeg();render();if(location.hash==='#mecaniques')route();else location.hash='mecaniques'}else location.hash=o.h.slice(1)}
+function ckGo(k){const o=ckItems[k];if(!o)return;ck.close();if(o.i!=null)open(o.i);else if(o.b){st.boss=o.b;st.raid=BOSS[o.b][2];st.kind='all';st.q='';$('q').value='';syncSeg();render();if(location.hash==='#mecaniques')route();else location.hash='mecaniques'}else if(location.hash===o.h)route();else location.hash=o.h.slice(1)}
 function ckOpen(){if(ck.open)return;ddClose();if(dlg.open)dlg.close();ckQ.value='';ckRender();ck.showModal();ckQ.focus()}
 if(/Mac|iP(hone|ad|od)/.test(navigator.platform||''))document.querySelector('#ckBtn kbd').textContent='⌘K';
 $('ckBtn').addEventListener('click',ckOpen);
@@ -631,7 +690,8 @@ const getJ=async f=>{if(EN){try{const x=await fetch('data/en/'+f);if(x.ok)return
  if(EN){try{const e=await (await fetch('data/en/raids.json')).json();cfg=Object.assign({},cfg,{upcoming:cfg.upcoming&&e.upcoming||cfg.upcoming,raids:cfg.raids.map(r=>e.raids.find(x=>x.id===r.id)||r)})}catch(x){}}
  const packs=await Promise.all(cfg.raids.map(r=>getJ(r.file)));
  const DATA=[],QZ=[];packs.forEach((p,k)=>{p.fiches.forEach(f=>DATA.push(Object.assign({raid:cfg.raids[k].id},f)));(p.quiz||[]).forEach(q=>QZ.push([q.boss,q.ref,q.q,q.opts,q.why]))});
- run(cfg,DATA,QZ)}catch(e){document.getElementById('portals').innerHTML='<p class="loading">'+L("Les données n'ont pas pu être chargées. Rechargez la page.","The data could not be loaded. Reload the page.")+'</p>'}})();
+ let GL=null;try{GL=await getJ('glossaire.json')}catch(x){}
+ run(cfg,DATA,QZ,GL)}catch(e){document.getElementById('portals').innerHTML='<p class="loading">'+L("Les données n'ont pas pu être chargées. Rechargez la page.","The data could not be loaded. Reload the page.")+'</p>'}})();
 </script>
 </body>
 </html>

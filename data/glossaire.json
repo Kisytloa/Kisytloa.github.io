@@ -1,0 +1,257 @@
+{
+ "intro": "Les mêmes noms de mécaniques reviennent d'un boss et d'un raid à l'autre. Chaque terme est expliqué une fois ici, avec la liste des fiches où on le retrouve.",
+ "terms": [
+  {
+   "id": "draupnir",
+   "name": "Draupnir",
+   "def": "Une vague qui part du sol, du boss ou d'un joueur, et qu'on passe en sautant par-dessus au bon moment.",
+   "how": [
+    "Saute quand la vague arrive sur toi, pas avant.",
+    "Ludra P1 : du côté de la 2e patte, un seul saut passe les deux vagues ; de l'autre côté, il faut sauter deux fois.",
+    "Ketu : un CàC ciblé peut bloquer l'attaque, la vague est alors annulée. Prendre la vague donne un débuff de résistance, souvent mortel.",
+    "Ludra P2 (Shugo) : entre esquiver un Draupnir et une météorite, choisis le Draupnir."
+   ],
+   "ids": [
+    "rahu-stack-rouge",
+    "ketu-draupnir",
+    "p1-draupnir",
+    "p2-draupnir",
+    "p2-les-orbes",
+    "p2-shugo-phase-2",
+    "blatt-cercles-draupnir",
+    "barg-zone-de-feu-split-damage",
+    "blatt-zone-bleue"
+   ],
+   "match": "draupnir"
+  },
+  {
+   "id": "oeil-rouge",
+   "name": "Œil rouge",
+   "def": "Un œil rouge au-dessus de la tête d'un joueur : la prochaine attaque du boss le vise.",
+   "how": [
+    "Le joueur marqué s'éloigne du groupe pour ne pas faire toucher les autres.",
+    "Rahu (Laser rouge) : va assez loin du boss, puis dash dans la safe zone vers 90 % de sa barre de sort.",
+    "Blatt : deux joueurs marqués (un CàC, un à distance). Le CàC se colle à l'œil, bloque et reste dans la safe zone.",
+    "À ne pas confondre avec « Les yeux » de Ketu : des yeux qui apparaissent sur la carte. Œil rouge : le regarder ; œil bleu : lui tourner le dos."
+   ],
+   "ids": [
+    "ketu-draupnir",
+    "ketu-les-yeux",
+    "rahu-laser-rouge",
+    "rahu-derniere-mecanique",
+    "ketu-mecanique-principale-2",
+    "p1-oeil-rouge",
+    "blatt-yeux-rouges"
+   ],
+   "match": "œil rouge|yeux rouges|les yeux"
+  },
+  {
+   "id": "attaques-rouges",
+   "name": "Attaques rouges",
+   "def": "Une attaque ou une zone rouge ne se bloque pas et ne s'esquive pas, même avec une esquive parfaite : il faut en sortir.",
+   "how": [
+    "Ketu (Faux rouges) : reste près du boss, elles t'évitent facilement.",
+    "Klawfly (Toiles) : à partir de 50 %, une zone rouge s'ajoute au bout de chaque fil. Ne vous stackez pas.",
+    "Exception : l'orbe rouge de Ludra P2 doit au contraire être bloquée."
+   ],
+   "ids": [
+    "ketu-faux-rouges",
+    "p2-les-orbes",
+    "klaw-toiles"
+   ],
+   "match": "ni esquive|ni blocage|ni blocable|demande un blocage"
+  },
+  {
+   "id": "blocage-esquive",
+   "name": "Blocage et esquive parfaite",
+   "def": "Deux façons d'encaisser une attaque sans dégâts : le blocage, surtout pour les CàC, et l'esquive parfaite, un dash lancé juste au moment de l'impact.",
+   "how": [
+    "Les attaques rouges ne se bloquent pas et ne s'esquivent pas.",
+    "Klawfly (AoE) : l'esquive parfaite est facile, dash au moment où la zone disparaît.",
+    "Blatt (Zikel) : les CàC peuvent bloquer les lignes, les distances non.",
+    "Bargott (Roulades) : avec un bon timing, la roulade se bloque."
+   ],
+   "ids": [
+    "ketu-draupnir",
+    "ketu-faux-rouges",
+    "p1-meteorites",
+    "p2-eclairs-x2",
+    "rahu-derniere-mecanique",
+    "p1-oeil-rouge",
+    "p1-shugo",
+    "p2-les-orbes",
+    "p2-shugo-phase-2",
+    "klaw-pluie-de-poison",
+    "klaw-toiles",
+    "klaw-aoe",
+    "blatt-charge-cone",
+    "blatt-zikel",
+    "blatt-yeux-rouges",
+    "barg-roulades",
+    "barg-laser",
+    "barg-les-bombes"
+   ],
+   "match": "bloqu|blocage|esquive parfaite|en parfait"
+  },
+  {
+   "id": "zikel",
+   "name": "Zikel",
+   "def": "Le même nom désigne deux attaques différentes selon le boss.",
+   "how": [
+    "Ludra P2 : une zone explose puis devient une safe zone qui protège des lasers. Inutile d'y entrer trop tôt.",
+    "Blatt : des lignes d'attaque. Chaque joueur entre 15 et 30 m en fait apparaître une de plus : à distance, rapproche-toi à moins de 15 m."
+   ],
+   "ids": [
+    "p2-zikel",
+    "blatt-zikel"
+   ],
+   "match": "zikel"
+  },
+  {
+   "id": "shugo",
+   "name": "Shugo",
+   "def": "La grille de cases de Ludra : le sol devient un damier et il faut trouver la case sûre en découvrant un maximum de cases.",
+   "how": [
+    "Les météorites qui tombent sur les joueurs éclairent les cases.",
+    "Phase 1 : deux lasers qui one-shot traversent le milieu des cases. Commencez par les cases du centre.",
+    "Phase 2 : des vagues de Draupnir remplacent les lasers. Garde le boss dans ton champ de caméra pour les voir arriver."
+   ],
+   "ids": [
+    "p1-shugo",
+    "p2-shugo-phase-2"
+   ],
+   "match": "shugo"
+  },
+  {
+   "id": "stack",
+   "name": "Stack et partage de dégâts",
+   "aka": "Split Damage",
+   "def": "Tout le monde se regroupe au même endroit pour se partager les dégâts d'une frappe.",
+   "how": [
+    "Rahu (Stack rouge) : mettez un marqueur sur un joueur, le tank en général, et tout le monde se stack dessus.",
+    "Bargott (Split Damage) : un maximum de joueurs dans chaque zone. Le plus loin se fait attraper : évitez que ce soit un Clerc.",
+    "À l'inverse, ne vous stackez pas sur les poisons de Klawfly : deux poisons au même endroit peuvent one-shot."
+   ],
+   "ids": [
+    "rahu-stack-rouge",
+    "rahu-split-map",
+    "klaw-pluie-de-poison",
+    "klaw-toiles",
+    "barg-zone-de-feu-split-damage",
+    "blatt-zone-bleue"
+   ],
+   "match": "stack|split damage|partager les dégâts"
+  },
+  {
+   "id": "cross",
+   "name": "Cross",
+   "aka": "Croix",
+   "def": "Une frappe en forme de croix autour du boss.",
+   "how": [
+    "Rahu : une première croix sur les points cardinaux, puis une seconde sur les diagonales.",
+    "Blatt : quand il revient au centre avec une croix, une mécanique arrive (tentacules ou zones bleues). Reprenez le placement."
+   ],
+   "ids": [
+    "rahu-cross",
+    "rahu-split-map",
+    "p1-oeil-rouge",
+    "blatt-cross-grab",
+    "blatt-tentacules",
+    "blatt-zone-bleue"
+   ],
+   "match": "cross|croix"
+  },
+  {
+   "id": "grab",
+   "name": "Grab",
+   "aka": "Attraper, attirer",
+   "def": "Le boss attrape ou attire des joueurs vers lui ou vers une zone.",
+   "how": [
+    "Klawfly (Toiles) : courez ou dashez dans le sens opposé.",
+    "Bargott (Split Damage) : le joueur le plus loin se fait attraper.",
+    "Bargott (Trous noirs) : ils font des dégâts, attirent et ralentissent."
+   ],
+   "ids": [
+    "klaw-toiles",
+    "blatt-cross-grab",
+    "blatt-in-out",
+    "barg-zone-de-feu-split-damage",
+    "barg-trous-noirs",
+    "barg-la-plateforme"
+   ],
+   "match": "grab|agrippe|attrap|attir"
+  },
+  {
+   "id": "enrage",
+   "name": "Enrage",
+   "def": "Le boss passe dans un état plus dangereux : il attaque plus souvent ou ajoute des effets.",
+   "how": [
+    "Ludra P2 : après le stagger du Shugo, Ludra passe enragé et attaque beaucoup plus.",
+    "Bargott : après l'enrage, des bombes noires aveuglantes apparaissent aussi."
+   ],
+   "ids": [
+    "p2-shugo-phase-2",
+    "barg-epees-bombes"
+   ],
+   "match": "enrag"
+  }
+ ],
+ "vocab": [
+  [
+   "CàC",
+   "Corps à corps : les classes qui tapent au contact du boss."
+  ],
+  [
+   "Distances",
+   "Les classes qui attaquent de loin."
+  ],
+  [
+   "AoE",
+   "Attaque de zone, qui touche tout le monde dans une surface."
+  ],
+  [
+   "Barre de sort",
+   "La jauge qui se remplit avant que l'attaque du boss parte."
+  ],
+  [
+   "Safe zone",
+   "Zone où l'attaque ne touche pas."
+  ],
+  [
+   "Stack",
+   "Se regrouper au même endroit. Aussi : une charge d'un débuff (1 stack de poison)."
+  ],
+  [
+   "Kite",
+   "Courir pour garder le boss ou une menace derrière soi."
+  ],
+  [
+   "One-shot",
+   "Une attaque qui tue en un coup."
+  ],
+  [
+   "Wipe",
+   "Tout le raid meurt : on recommence le combat."
+  ],
+  [
+   "Pull",
+   "Le début du combat."
+  ],
+  [
+   "Stagger",
+   "Le boss est étourdi et ne peut plus attaquer pendant un moment."
+  ],
+  [
+   "Débuff",
+   "Un effet négatif posé sur un joueur."
+  ],
+  [
+   "Marqueur",
+   "Un symbole posé au sol ou sur un joueur pour organiser le placement."
+  ],
+  [
+   "Burst",
+   "Une fenêtre pour sortir un maximum de dégâts d'un coup."
+  ]
+ ]
+}

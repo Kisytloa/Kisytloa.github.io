@@ -1,6 +1,7 @@
 {
  "fiches": [
   {
+   "id": "klaw-pluie-de-poison",
    "boss": "klaw",
    "kind": "atk",
    "n": "Pluie de poison",
@@ -18,6 +19,7 @@
    "anchor": "#klawfly"
   },
   {
+   "id": "klaw-toiles",
    "boss": "klaw",
    "kind": "atk",
    "n": "Toiles",
@@ -35,6 +37,7 @@
    "anchor": "#klawfly"
   },
   {
+   "id": "klaw-aoe",
    "boss": "klaw",
    "kind": "atk",
    "n": "AoE",
@@ -52,6 +55,7 @@
    "anchor": "#klawfly"
   },
   {
+   "id": "klaw-laser",
    "boss": "klaw",
    "kind": "atk",
    "n": "Laser",
@@ -69,6 +73,7 @@
    "anchor": "#klawfly"
   },
   {
+   "id": "klaw-poursuite",
    "boss": "klaw",
    "kind": "atk",
    "n": "Poursuite",
@@ -86,6 +91,7 @@
    "anchor": "#klawfly"
   },
   {
+   "id": "blatt-charge-cone",
    "boss": "blatt",
    "kind": "atk",
    "n": "Charge + Cône",
@@ -103,6 +109,7 @@
    "anchor": "#blatt"
   },
   {
+   "id": "blatt-zikel",
    "boss": "blatt",
    "kind": "atk",
    "n": "Zikel",
@@ -120,6 +127,7 @@
    "anchor": "#blatt"
   },
   {
+   "id": "blatt-yeux-rouges",
    "boss": "blatt",
    "kind": "atk",
    "n": "Yeux rouges",
@@ -137,6 +145,7 @@
    "anchor": "#blatt"
   },
   {
+   "id": "blatt-cross-grab",
    "boss": "blatt",
    "kind": "atk",
    "n": "Cross + Grab",
@@ -154,6 +163,7 @@
    "anchor": "#blatt"
   },
   {
+   "id": "blatt-cercles-draupnir",
    "boss": "blatt",
    "kind": "atk",
    "n": "Cercles + Draupnir",
@@ -171,6 +181,7 @@
    "anchor": "#blatt"
   },
   {
+   "id": "blatt-in-out",
    "boss": "blatt",
    "kind": "atk",
    "n": "In Out",
@@ -188,6 +199,7 @@
    "anchor": "#blatt"
   },
   {
+   "id": "barg-aoe-x3",
    "boss": "barg",
    "kind": "atk",
    "n": "AoE ×3",
@@ -205,6 +217,7 @@
    "anchor": "#bargott"
   },
   {
+   "id": "barg-zone-de-feu-split-damage",
    "boss": "barg",
    "kind": "atk",
    "n": "Zone de feu + Split Damage",
@@ -227,6 +240,7 @@
    "anchor": "#bargott"
   },
   {
+   "id": "barg-roulades",
    "boss": "barg",
    "kind": "atk",
    "n": "Roulades",
@@ -244,6 +258,7 @@
    "anchor": "#bargott"
   },
   {
+   "id": "barg-laser",
    "boss": "barg",
    "kind": "atk",
    "n": "Laser",
@@ -261,6 +276,7 @@
    "anchor": "#bargott"
   },
   {
+   "id": "barg-blind-orbes",
    "boss": "barg",
    "kind": "atk",
    "n": "Blind + Orbes",
@@ -278,6 +294,7 @@
    "anchor": "#bargott"
   },
   {
+   "id": "barg-epees-bombes",
    "boss": "barg",
    "kind": "atk",
    "n": "Épées + Bombes",
@@ -295,6 +312,7 @@
    "anchor": "#bargott"
   },
   {
+   "id": "barg-trous-noirs",
    "boss": "barg",
    "kind": "atk",
    "n": "Trous noirs",
@@ -312,6 +330,7 @@
    "anchor": "#bargott"
   },
   {
+   "id": "klaw-les-pierres",
    "boss": "klaw",
    "kind": "mech",
    "n": "Les pierres",
@@ -333,6 +352,7 @@
    "anchor": "#m-klaw-0"
   },
   {
+   "id": "klaw-les-orbes",
    "boss": "klaw",
    "kind": "mech",
    "n": "Les orbes",
@@ -358,6 +378,7 @@
    "anchor": "#m-klaw-1"
   },
   {
+   "id": "blatt-tentacules",
    "boss": "blatt",
    "kind": "mech",
    "n": "Tentacules",
@@ -393,6 +414,7 @@
    "anchor": "#m-blatt-0"
   },
   {
+   "id": "blatt-zone-bleue",
    "boss": "blatt",
    "kind": "mech",
    "n": "Zone bleue",
@@ -426,6 +448,7 @@
    "anchor": "#m-blatt-1"
   },
   {
+   "id": "barg-les-bombes",
    "boss": "barg",
    "kind": "mech",
    "n": "Les bombes",
@@ -460,6 +483,7 @@
    "anchor": "#m-barg-0"
   },
   {
+   "id": "barg-la-plateforme",
    "boss": "barg",
    "kind": "mech",
    "n": "La plateforme",

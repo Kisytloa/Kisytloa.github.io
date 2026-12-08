@@ -1,0 +1,246 @@
+{
+ "intro": "The same mechanic names come back from one boss and one raid to the next. Each term is explained once here, with the list of cards where it shows up.",
+ "terms": [
+  {
+   "id": "draupnir",
+   "name": "Draupnir",
+   "def": "A wave that comes out of the ground, the boss or a player, and that you clear by jumping over it at the right time.",
+   "how": [
+    "Jump when the wave reaches you, not before.",
+    "Ludra P1: on the side of the 2nd leg, a single jump clears both waves; on the other side, you must jump twice.",
+    "Ketu: a targeted melee player can block the attack, which cancels the wave. Taking the wave gives a resistance debuff, often deadly.",
+    "Ludra P2 (Shugo): between dodging a Draupnir and a meteor, pick the Draupnir."
+   ],
+   "ids": [
+    "rahu-stack-rouge",
+    "ketu-draupnir",
+    "p1-draupnir",
+    "p2-draupnir",
+    "p2-les-orbes",
+    "p2-shugo-phase-2",
+    "blatt-cercles-draupnir",
+    "barg-zone-de-feu-split-damage",
+    "blatt-zone-bleue"
+   ]
+  },
+  {
+   "id": "oeil-rouge",
+   "name": "Red eye",
+   "def": "A red eye above a player's head: the boss's next attack targets them.",
+   "how": [
+    "The marked player moves away from the group so the others don't get hit.",
+    "Rahu (Red laser): go far enough from the boss, then dash into the safe zone at around 90 % of its cast bar.",
+    "Blatt: two marked players (one melee, one ranged). The melee sticks to the eye, blocks and stays in the safe zone.",
+    "Not to be confused with Ketu's \"The eyes\": eyes that appear on the map. Red eye: look at it; blue eye: turn your back to it."
+   ],
+   "ids": [
+    "ketu-draupnir",
+    "ketu-les-yeux",
+    "rahu-laser-rouge",
+    "rahu-derniere-mecanique",
+    "ketu-mecanique-principale-2",
+    "p1-oeil-rouge",
+    "blatt-yeux-rouges"
+   ]
+  },
+  {
+   "id": "attaques-rouges",
+   "name": "Red attacks",
+   "def": "A red attack or zone can't be blocked or dodged, not even with a perfect dodge: you have to get out of it.",
+   "how": [
+    "Ketu (Red scythes): stay close to the boss, they miss you easily.",
+    "Klawfly (Webs): from 50 %, a red zone is added at the end of each thread. Don't stack.",
+    "Exception: Ludra P2's red orb must be blocked instead."
+   ],
+   "ids": [
+    "ketu-faux-rouges",
+    "p2-les-orbes",
+    "klaw-toiles"
+   ]
+  },
+  {
+   "id": "blocage-esquive",
+   "name": "Block and perfect dodge",
+   "def": "Two ways to take an attack without damage: blocking, mostly for melee, and the perfect dodge, a dash done right at the moment of impact.",
+   "how": [
+    "Red attacks can't be blocked or dodged.",
+    "Klawfly (AoE): the perfect dodge is easy, dash just as the zone disappears.",
+    "Blatt (Zikel): melee can block the lines, ranged can't.",
+    "Bargott (Rolls): with good timing, the roll can be blocked."
+   ],
+   "ids": [
+    "ketu-draupnir",
+    "ketu-faux-rouges",
+    "p1-meteorites",
+    "p2-eclairs-x2",
+    "rahu-derniere-mecanique",
+    "p1-oeil-rouge",
+    "p1-shugo",
+    "p2-les-orbes",
+    "p2-shugo-phase-2",
+    "klaw-pluie-de-poison",
+    "klaw-toiles",
+    "klaw-aoe",
+    "blatt-charge-cone",
+    "blatt-zikel",
+    "blatt-yeux-rouges",
+    "barg-roulades",
+    "barg-laser",
+    "barg-les-bombes"
+   ]
+  },
+  {
+   "id": "zikel",
+   "name": "Zikel",
+   "def": "The same name covers two different attacks depending on the boss.",
+   "how": [
+    "Ludra P2: a zone explodes, then becomes a safe zone that protects from the lasers. No need to enter too early.",
+    "Blatt: attack lines. Every player between 15 and 30 m spawns one more: at range, move within 15 m."
+   ],
+   "ids": [
+    "p2-zikel",
+    "blatt-zikel"
+   ]
+  },
+  {
+   "id": "shugo",
+   "name": "Shugo",
+   "def": "Ludra's tile grid: the floor turns into a checkerboard and you must find the safe tile by revealing as many tiles as possible.",
+   "how": [
+    "Meteors falling on players light up the tiles.",
+    "Phase 1: two one-shot lasers cross the middle of the tiles. Start with the center tiles.",
+    "Phase 2: Draupnir waves replace the lasers. Keep the boss in your camera view to see them coming."
+   ],
+   "ids": [
+    "p1-shugo",
+    "p2-shugo-phase-2"
+   ]
+  },
+  {
+   "id": "stack",
+   "name": "Stack and shared damage",
+   "aka": "Split Damage",
+   "def": "Everyone groups up in the same spot to share the damage of a hit.",
+   "how": [
+    "Rahu (Red stack): put a marker on a player, usually the tank, and everyone stacks on them.",
+    "Bargott (Split Damage): as many players as possible in each zone. The farthest one gets grabbed: make sure it's not a Cleric.",
+    "On the other hand, don't stack on Klawfly's poisons: two poisons in the same spot can one-shot."
+   ],
+   "ids": [
+    "rahu-stack-rouge",
+    "rahu-split-map",
+    "klaw-pluie-de-poison",
+    "klaw-toiles",
+    "barg-zone-de-feu-split-damage",
+    "blatt-zone-bleue"
+   ]
+  },
+  {
+   "id": "cross",
+   "name": "Cross",
+   "def": "A cross-shaped strike around the boss.",
+   "how": [
+    "Rahu: a first cross on the cardinal points, then a second one on the diagonals.",
+    "Blatt: when he comes back to the center with a cross, a mechanic is coming (tentacles or blue zones). Take your spots again."
+   ],
+   "ids": [
+    "rahu-cross",
+    "rahu-split-map",
+    "p1-oeil-rouge",
+    "blatt-cross-grab",
+    "blatt-tentacules",
+    "blatt-zone-bleue"
+   ]
+  },
+  {
+   "id": "grab",
+   "name": "Grab",
+   "aka": "Pull in",
+   "def": "The boss grabs or pulls players toward him or toward a zone.",
+   "how": [
+    "Klawfly (Webs): run or dash the opposite way.",
+    "Bargott (Split Damage): the farthest player gets grabbed.",
+    "Bargott (Black holes): they deal damage, pull and slow."
+   ],
+   "ids": [
+    "klaw-toiles",
+    "blatt-cross-grab",
+    "blatt-in-out",
+    "barg-zone-de-feu-split-damage",
+    "barg-trous-noirs",
+    "barg-la-plateforme"
+   ]
+  },
+  {
+   "id": "enrage",
+   "name": "Enrage",
+   "def": "The boss enters a more dangerous state: it attacks more often or adds effects.",
+   "how": [
+    "Ludra P2: after the Shugo stagger, Ludra enrages and attacks a lot more.",
+    "Bargott: after the enrage, blinding black bombs also appear."
+   ],
+   "ids": [
+    "p2-shugo-phase-2",
+    "barg-epees-bombes"
+   ]
+  }
+ ],
+ "vocab": [
+  [
+   "Melee",
+   "Classes that hit the boss up close."
+  ],
+  [
+   "Ranged",
+   "Classes that attack from afar."
+  ],
+  [
+   "AoE",
+   "Area attack that hits everyone in a zone."
+  ],
+  [
+   "Cast bar",
+   "The gauge that fills before the boss's attack goes off."
+  ],
+  [
+   "Safe zone",
+   "A spot the attack doesn't hit."
+  ],
+  [
+   "Stack",
+   "Group up in the same spot. Also: one charge of a debuff (1 poison stack)."
+  ],
+  [
+   "Kite",
+   "Run to keep the boss or a threat behind you."
+  ],
+  [
+   "One-shot",
+   "An attack that kills in one hit."
+  ],
+  [
+   "Wipe",
+   "The whole raid dies: the fight starts over."
+  ],
+  [
+   "Pull",
+   "The start of the fight."
+  ],
+  [
+   "Stagger",
+   "The boss is stunned and can't attack for a while."
+  ],
+  [
+   "Debuff",
+   "A negative effect placed on a player."
+  ],
+  [
+   "Marker",
+   "A symbol placed on the ground or on a player to organize positions."
+  ],
+  [
+   "Burst",
+   "A window to deal as much damage as possible at once."
+  ]
+ ]
+}
