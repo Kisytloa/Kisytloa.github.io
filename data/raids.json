@@ -93,6 +93,11 @@
        "hp": 45,
        "boss": "p2",
        "ref": "Les orbes"
+      },
+      {
+       "hp": 45,
+       "boss": "p2",
+       "ref": "Zikel"
       }
      ]
     }

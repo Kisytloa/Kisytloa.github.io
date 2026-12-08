@@ -174,7 +174,7 @@ h2{font:800 clamp(28px,3.4vw,38px)/1.1 var(--fd);margin:0}
 .card p{margin:0;color:#cfc6b8;font-size:14px;line-height:1.5}
 .badges{display:flex;gap:6px;flex-wrap:wrap}
 .badges span{font:600 12px var(--fb);padding:2px 7px;border-radius:5px;background:var(--s2);color:var(--mut)}
-.badges .b3{color:var(--gold)}.badges .bv{color:var(--cy)}.badges .br{color:#17120a;background:var(--gold)}
+.badges .b3{color:var(--gold)}.badges .bv{color:var(--cy)}.badges .br{color:#17120a;background:var(--gold)}.badges .bt{color:#b98cff}
 .card .pic .luv{position:absolute;left:8px;bottom:8px;display:none;font:600 12px var(--fb);padding:2px 8px;border-radius:5px;background:rgba(15,13,20,.85);color:var(--mut);border:1px solid var(--line)}
 .card.islu .pic .luv{display:block}
 .rolerow{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
@@ -376,6 +376,7 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
 .scr-row p{margin:0;font-size:17px;line-height:1.45;color:#dcd4c6}
 .scr-row ol{margin:2px 0 0;padding-left:22px;font-size:16px;line-height:1.45;color:#dcd4c6}
 .scr-row .tp{color:#7fe3a3}
+.scr-row .tq{color:#cdb2ff}
 .scr-a{display:grid;gap:8px}
 .scr-a button{display:grid;gap:2px;text-align:left;font:inherit;color:var(--ink);background:var(--s1);border:1px solid var(--line);border-radius:10px;padding:10px 14px;cursor:pointer}
 .scr-a button:hover{border-color:var(--b)}
@@ -536,7 +537,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const rich=s=>esc(s).replace(/&lt;br&gt;/g,'<br>');
 const slug=t=>String(t).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[œŒ]/g,'oe').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const FID={};DATA.forEach((d,i)=>{if(!d.id)d.id=d.boss+'-'+slug(d.n);FID[d.id]=i});
-DATA.forEach((d,i)=>{d.i=i;d.txt=[d.n,d.k,d.hp,...d.p,...(d.ol||[]),d.tip,d.warn,d.vid,BOSS[d.boss][0],RAID[d.raid]].join(' ').toLowerCase()});
+DATA.forEach((d,i)=>{d.i=i;d.txt=[d.n,d.k,d.hp,...d.p,...(d.ol||[]),d.p2||'',d.tip,d.warn,d.tech||'',d.vid,BOSS[d.boss][0],RAID[d.raid]].join(' ').toLowerCase()});
 const GT=(GL&&GL.terms)||[],FGL={};
 GT.forEach(t=>{const rx=t.match?new RegExp(t.match,'i'):null;t.hits=DATA.filter(d=>(t.ids||[]).includes(d.id)||(rx&&rx.test(d.txt))).map(d=>d.i);t.hits.forEach(i=>(FGL[i]=FGL[i]||[]).push(t))});
 /* définitions : mots du glossaire repérés dans les fiches */
@@ -596,7 +597,7 @@ const sortF0=(a,b)=>order[a.boss]-order[b.boss]||(a.kind===b.kind?0:a.kind==='me
 function cardHTML(d,words){const b=BOSS[d.boss],img=d.img||(d.diag[0]&&d.diag[0][0]);
   return `<button type="button" class="card${FAV.has(d.id)?' isfav':''}${LUS.has(d.id)?' islu':''}" data-i="${d.i}" style="--b:${b[1]}"><div class="pic"><span class="fv" aria-hidden="true">★</span><span class="luv">✓ ${L('Lue','Read')}</span>${img?`<img src="img/${esc(img)}.webp" alt="" loading="lazy">`:`<div class="ph">${esc(b[0])}</div>`}${d.hp?`<span class="hpb">${esc(d.hp)}</span>`:''}</div>
   <div class="body"><div class="meta"><span>${esc(b[0])}</span><em>${d.kind==='mech'?L('Mécanique','Mechanic'):esc(d.k)}</em></div><h4>${hl(d.n,words)}</h4><p>${hl(d.p[0].length>150?d.p[0].slice(0,147)+'…':d.p[0],words)}</p>
-  <div class="badges">${hasRole(d)?`<span class="br">${L('Ton rôle','Your role')}</span>`:''}${d.sim?`<span class="b3">${L('Schéma 3D','3D diagram')}</span>`:''}${d.vid?`<span class="bv">${L('Précisions vidéo','Video notes')}</span>`:''}${d.warn?`<span>${L('Attention','Warning')}</span>`:''}</div></div></button>`}
+  <div class="badges">${hasRole(d)?`<span class="br">${L('Ton rôle','Your role')}</span>`:''}${d.tech?`<span class="bt">${L('Technique','Strategy')}</span>`:''}${d.sim?`<span class="b3">${L('Schéma 3D','3D diagram')}</span>`:''}${d.vid?`<span class="bv">${L('Précisions vidéo','Video notes')}</span>`:''}${d.warn?`<span>${L('Attention','Warning')}</span>`:''}</div></div></button>`}
 function render(){const words=st.q.split(/\s+/).filter(Boolean);
  const list=DATA.filter(d=>(st.raid==='all'||d.raid===st.raid)&&(st.kind==='all'||d.kind===st.kind)&&(!st.boss||d.boss===st.boss)&&(!st.only3d||d.sim)&&(!st.onlyFav||FAV.has(d.id))&&(!st.onlyRole||hasRole(d))&&(!st.unread||!LUS.has(d.id))&&words.every(w=>d.txt.includes(w)))
   .sort((a,b)=>order[a.boss]-order[b.boss]||(a.kind===b.kind?0:a.kind==='mech'?-1:1)||(Math.max(...hpNums(b),0)-Math.max(...hpNums(a),0)));
@@ -611,8 +612,8 @@ let CURF=-1;
 function open(i){CURF=i;const d=DATA[i],b=BOSS[d.boss],site=SITE[d.raid],img=d.img||(d.diag[0]&&d.diag[0][0]),U=new Set(),G=t=>gloss(esc(t),U),GR=t=>roleMark(G(t),d);LUS.add(d.id);lusSync();$('gtPop').hidden=true;
  dBody.innerHTML=`<div class="dh">${img?`<img src="img/${esc(img)}.webp" alt="">`:''}${d.clips&&d.clips.length?`<button type="button" class="playc" data-clip="0">▶ ${L('Voir le clip','Watch the clip')}${d.clips.length>1?' ('+d.clips.length+')':''}</button>`:''}<button class="x" type="button" aria-label="${L('Fermer','Close')}">×</button></div>
  <div class="db" style="--b:${b[1]}"><div class="clipbar" id="clipBar" hidden></div><div class="meta">${esc(RAID[d.raid])} · ${esc(b[0])} · ${d.kind==='mech'?L('Mécanique','Mechanic'):esc(d.k)}${d.hp?' · '+esc(d.hp):''}${d.hp2?' '+esc(d.hp2):''}</div><div class="dtt"><h3 id="dTitle">${esc(d.n)}</h3><button type="button" class="star" data-fav="${esc(d.id)}" aria-pressed="${FAV.has(d.id)}"><b aria-hidden="true">★</b><span>${FAV.has(d.id)?L('Dans mes fiches','In my cards'):L('Ajouter à mes fiches','Add to my cards')}</span></button></div>
- ${hasRole(d)?`<div class="rnote">${L('Surligné : ce qui concerne ton rôle','Highlighted: what concerns your role')} (${esc(RNAME(ROLE))})</div>`:''}${d.p.map(x=>`<p>${GR(x)}</p>`).join('')}${d.ol&&d.ol.length?`<ol>${d.ol.map(x=>`<li>${GR(x)}</li>`).join('')}</ol>`:''}
- ${d.tip?`<div class="box" style="--c:#3fd77a"><b>${L('Astuce','Tip')}</b>${GR(d.tip)}</div>`:''}${d.warn?`<div class="box" style="--c:#ff5a4a"><b>${L('Attention','Warning')}</b>${GR(d.warn)}</div>`:''}${d.vid?`<div class="box" style="--c:#d4a85a"><b>${L('Vidéo','Video')}</b>${gloss(rich(d.vid),U)}</div>`:''}
+ ${hasRole(d)?`<div class="rnote">${L('Surligné : ce qui concerne ton rôle','Highlighted: what concerns your role')} (${esc(RNAME(ROLE))})</div>`:''}${d.p.map(x=>`<p>${GR(x)}</p>`).join('')}${d.ol&&d.ol.length?`<ol>${d.ol.map(x=>`<li>${GR(x)}</li>`).join('')}</ol>`:''}${d.p2?`<p>${GR(d.p2)}</p>`:''}
+ ${d.tip?`<div class="box" style="--c:#3fd77a"><b>${L('Astuce','Tip')}</b>${GR(d.tip)}</div>`:''}${d.tech?`<div class="box" style="--c:#b98cff"><b>${L('Technique','Strategy')}</b>${GR(d.tech)}</div>`:''}${d.warn?`<div class="box" style="--c:#ff5a4a"><b>${L('Attention','Warning')}</b>${GR(d.warn)}</div>`:''}${d.vid?`<div class="box" style="--c:#d4a85a"><b>${L('Vidéo','Video')}</b>${gloss(rich(d.vid),U)}</div>`:''}
  ${d.diag.length?`<div class="diags">${d.diag.map(([f,c])=>`<figure><img src="img/${esc(f)}.webp" alt="${esc(c)}" loading="lazy"><figcaption>${esc(c)}</figcaption></figure>`).join('')}</div>`:''}
  <div class="acts"><a class="go big" style="--c:${b[1]}" href="${site+d.anchor}" target="_blank" rel="noopener">${L('Voir dans le guide '+esc(RAID[d.raid])+' ↗','Open in the '+esc(RAID[d.raid])+' guide (French) ↗')}</a>${d.sim?`<a class="go" style="--c:var(--gold)" href="${site}#sim-${esc(d.sim)}" target="_blank" rel="noopener">${L('Schéma 3D animé ↗','Animated 3D diagram ↗')}</a>`:''}<button type="button" class="go cp" style="--c:var(--mut)" data-link="fiche-${esc(d.id)}">${L('Copier le lien de la fiche','Copy link to this card')}</button></div>
  ${FGL[i]?`<div class="dgl">${L('Glossaire :','Glossary:')} ${FGL[i].map(t=>`<a href="#glossaire-${esc(t.id)}">${esc(t.name)}</a>`).join('')}</div>`:''}
@@ -833,8 +834,8 @@ function ecranPage(k){const b=BOSS[k],r=RAIDS.find(x=>x.id===b[2]),ms=DATA.filte
  return `<div class="in" style="--b:${b[1]}"><div class="scr-top"><h2>${esc(b[0])}</h2><span class="r">${esc(r.short)} · ${esc(b[3])}</span><span class="sp"></span>
  <button type="button" class="btn" id="scrFull">${L('Plein écran','Full screen')}</button><a class="btn" href="#raid-${esc(r.id)}">${L('Retour au raid','Back to the raid')}</a></div>
  <nav class="scr-bosses" aria-label="Boss">${r.bosses.map(x=>`<a href="#ecran-${esc(x.id)}" style="--bb:${x.color}" class="${x.id===k?'cur':''}">${esc(x.name)}</a>`).join('')}</nav>
- <div class="scr-grid"><div><h3>${L('Mécaniques, dans l\'ordre des PV','Mechanics, in HP order')}</h3><div class="scr-m">${mech.map(d=>`<button type="button" class="scr-row" data-i="${d.i}"><span class="hp">${esc(d.hp||'—')}${d.hp2?`<small>${esc(d.hp2)}</small>`:''}</span><span class="c"><b>${esc(d.n)}</b><p>${esc(sent(d.p[0]))}</p>${d.ol&&d.ol.length?`<ol>${d.ol.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`:''}${d.tip?`<p class="tp">${esc(sent(d.tip))}</p>`:''}</span></button>`).join('')||`<p class="sub">${L('Pas de mécanique à palier pour ce boss.','No HP-based mechanic for this boss.')}</p>`}</div></div>
- <div><h3>${L('Attaques du cycle','Cycle attacks')}</h3><div class="scr-a">${atk.map(d=>`<button type="button" data-i="${d.i}"><em>${esc(d.k||'')}</em><b>${esc(d.n)}</b><span>${esc(sent(d.tip||d.p[0]))}</span></button>`).join('')}</div>
+ <div class="scr-grid"><div><h3>${L('Mécaniques, dans l\'ordre des PV','Mechanics, in HP order')}</h3><div class="scr-m">${mech.map(d=>`<button type="button" class="scr-row" data-i="${d.i}"><span class="hp">${esc(d.hp||'—')}${d.hp2?`<small>${esc(d.hp2)}</small>`:''}</span><span class="c"><b>${esc(d.n)}</b><p>${esc(sent(d.p[0]))}</p>${d.ol&&d.ol.length?`<ol>${d.ol.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`:''}${d.tip?`<p class="tp">${esc(sent(d.tip))}</p>`:''}${d.tech?`<p class="tp tq">${esc(d.tech)}</p>`:''}</span></button>`).join('')||`<p class="sub">${L('Pas de mécanique à palier pour ce boss.','No HP-based mechanic for this boss.')}</p>`}</div></div>
+ <div><h3>${L('Attaques du cycle','Cycle attacks')}</h3><div class="scr-a">${atk.map(d=>`<button type="button" data-i="${d.i}"><em>${esc(d.k||'')}${d.hp?' · '+esc(d.hp):''}</em><b>${esc(d.n)}</b><span>${esc(sent(d.tip||d.p[0]))}</span></button>`).join('')}</div>
  <p class="scr-note">${L("Touchez une ligne pour ouvrir la fiche complète. L'écran reste allumé tant que cette page est ouverte (si le navigateur le permet).","Tap a row to open the full card. The screen stays on while this page is open (if the browser allows it).")}</p></div></div></div>`}
 document.addEventListener('click',e=>{if(e.target.closest('#scrFull')){try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}catch(x){}}});
 const PAGES={accueil:L('Accueil','Home'),mecaniques:L('Mécaniques','Mechanics'),glossaire:L('Glossaire','Glossary')};

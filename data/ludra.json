@@ -341,7 +341,7 @@
    "kind": "atk",
    "n": "Zikel",
    "k": "Attaque 2",
-   "hp": null,
+   "hp": "~45 %",
    "img": "l-ludra-phase-2-attaque-zikel",
    "p": [
     "Ludra s'envole loin de l'arène. Il montre une zone, elle explose puis devient une safe zone qui protège des lasers. 4 étapes, toujours aux mêmes endroits : lasers depuis le bas, la gauche, la droite puis le haut. Groupe bleu à gauche, groupe rouge à droite, puis chacun tourne autour du centre d'un Zikel à l'autre."
@@ -638,8 +638,7 @@
    "p": [
     "Ludra la refait en boucle jusqu'à 50 %.",
     "Les orbes : les bleues apparaissent au hasard hors de l'arène, on les prend avec un saut à leur pied. La rouge apparaît devant le boss, derrière le tank : elle doit être interceptée avec un BLOCAGE.",
-    "L'œil rouge, en 6 temps :",
-    "Pour finir, une énorme attaque prend tout le centre : soyez prêts à sortir et dash out dès que la zone extérieure est terminée."
+    "L'œil rouge, en 6 temps :"
    ],
    "ol": [
     "La carte rétrécit. Un joueur a l'œil rouge : il est la cible du boss jusqu'à la fin (s'il meurt, un autre le reprend).",
@@ -663,7 +662,9 @@
     "soin",
     "cac",
     "dist"
-   ]
+   ],
+   "tech": "Greed DPS : ne descendez pas Ludra sous 61 % avant les orbes. Il refait alors une fois de plus la mécanique de l'œil rouge : vous tapez pendant ce temps et vous arrivez au Shugo vers 46 % de PV.",
+   "p2": "Pour finir, une énorme attaque prend tout le centre : soyez prêts à sortir et dash out dès que la zone extérieure est terminée."
   },
   {
    "id": "p1-shugo",
@@ -672,7 +673,7 @@
    "n": "Shugo",
    "k": "Mécanique",
    "hp": "~50 %",
-   "hp2": "",
+   "hp2": "(~46 % en greed DPS)",
    "img": "l-ludra-phase-1-mecanique-shugo",
    "p": [
     "Météorites, puis Ludra disparaît dans un portail. Le sol devient une grille de cases.",
