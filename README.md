@@ -48,10 +48,6 @@ les fiches d'un nouveau raid qui parlent de « Draupnir » apparaissent donc seu
 - **Définitions au survol** : dans les fiches, les mots listés en `kw` dans `data/glossaire.json` (termes) et en 3e colonne de `vocab` sont soulignés en pointillé ; survol ou toucher = définition et lien vers le glossaire. Un mot n'est marqué qu'une fois par fiche.
 - **Quoi de neuf** : `data/nouveautes.json` (et `data/en/nouveautes.json`), le plus récent en premier. `link` : un hash du site (`raid-ludra`, `glossaire`…) ou une adresse complète.
 
-## Appli installable
-
-`manifest.webmanifest` + `sw.js` : le site s'installe sur l'écran d'accueil (bouton « Installer l'appli » sur l'accueil quand le navigateur le propose) et reste lisible hors ligne avec la dernière version vue. Le service worker charge toujours le réseau d'abord, et ne touche pas aux guides `/LudraAion2/` et `/CorrodedAion2/`.
-
 ## Compteur de visites
 
 GoatCounter (gratuit, sans cookies), actif uniquement sur kisytloa.github.io. Tableau de bord : https://kisytloa.goatcounter.com

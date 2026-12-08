@@ -13,9 +13,6 @@
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="manifest" href="manifest.webmanifest">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Grimoire">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Grimoire Aion 2">
 <meta property="og:title" content="Grimoire Aion 2 · guides des raids">
@@ -367,8 +364,6 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
 .scr-a em{font-style:normal;font:600 11px var(--fm);color:var(--mut)}
 .scr-note{font-size:13px;color:var(--mut);margin-top:14px}
 @media(max-width:860px){.scr-grid{grid-template-columns:1fr}.scr-row{grid-template-columns:1fr}.scr-row .hp small{display:inline;margin-left:8px}}
-.inst{display:none}
-.inst.on{display:inline-flex}
 .gt{all:unset;cursor:help;border-bottom:1px dotted color-mix(in srgb,var(--gold) 75%,transparent);color:inherit}
 .gt:hover,.gt:focus-visible{color:var(--gold)}
 #gtPop{position:fixed;z-index:5;max-width:min(320px,calc(100vw - 24px));background:var(--s2);border:1px solid color-mix(in srgb,var(--gold) 45%,var(--line));border-radius:10px;padding:10px 12px;box-shadow:0 14px 40px -10px rgba(0,0,0,.8);font-size:14px;line-height:1.45}
@@ -417,7 +412,7 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
     <p class="byline">Un site de <b>Kisytloa</b> · <button type="button" class="dc hero-dc" data-copy="Kiss_loa" title="Copier mon pseudo Discord"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M19.3 5.3A16.6 16.6 0 0 0 15.2 4l-.5 1a15.4 15.4 0 0 0-5.4 0l-.5-1a16.5 16.5 0 0 0-4.1 1.3C2 9.2 1.3 13 1.6 16.7a16.7 16.7 0 0 0 5 2.5l1.1-1.7c-.6-.2-1.2-.5-1.7-.9l.4-.3a11.9 11.9 0 0 0 11.2 0l.4.3c-.5.4-1.1.7-1.7.9l1.1 1.7a16.6 16.6 0 0 0 5-2.5c.4-4.3-.7-8-3.1-11.4ZM8.7 14.4c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Z"/></svg><span>Kiss_loa</span><em>Copié</em></button></p>
     <h1>Grimoire Aion 2</h1>
     <p class="sub">Tous les raids d'Aion 2, leurs boss et toutes leurs mécaniques au même endroit. Chaque fiche renvoie au guide complet du raid, avec ses clips et son arène 3D.</p>
-    <div class="acts"><button type="button" class="go big" style="--c:var(--gold)" id="toRaids">Choisir un raid</button><a class="go" style="--c:var(--gold)" href="#mecaniques">Toutes les mécaniques</a><button type="button" class="go inst" style="--c:var(--mut)" id="instBtn">Installer l'appli</button></div>
+    <div class="acts"><button type="button" class="go big" style="--c:var(--gold)" id="toRaids">Choisir un raid</button><a class="go" style="--c:var(--gold)" href="#mecaniques">Toutes les mécaniques</a></div>
   </div>
   <span class="credit">Illustration : Aion 2</span>
 </section>
@@ -497,7 +492,7 @@ const ST={"par Kisytloa":"by Kisytloa","Accueil":"Home","Mécaniques":"Mechanics
 "Aucune fiche ne correspond. Essayez un autre mot ou retirez un filtre.":"No card matches. Try another word or remove a filter.","Prêt pour le raid ?":"Ready for the raid?",
 "Chaque réponse est expliquée, avec un lien vers la fiche.":"Each answer is explained, with a link to the card.","Site conçu et réalisé par Kisytloa · Discord :":"Site designed and built by Kisytloa · Discord:",
 "Guide fan non officiel. Mécaniques, images et schémas : guides d'Iruminati sur guidemmo.com, reformulés. Aion 2 et ses personnages appartiennent à leurs ayants droit.":"Unofficial fan guide. Mechanics, images and diagrams: Iruminati's guides on guidemmo.com, reworded. Aion 2 and its characters belong to their respective owners.",
-"Glossaire":"Glossary","Révision express":"Quick review","Quoi de neuf":"What's new","Tout voir":"See all","Installer l'appli":"Install the app","Mes fiches":"My cards","Les fiches marquées d'une étoile, gardées sur cet appareil. Pratique pour relire avant le raid.":"Cards you starred, saved on this device. Handy to reread before the raid.","Rechercher":"Search","Rechercher (Ctrl K)":"Search (Ctrl K)","Recherche rapide":"Quick search","Boss, mécanique, raid…":"Boss, mechanic, raid…","Échap":"Esc","Résultats":"Results","naviguer":"navigate","Entrée":"Enter","ouvrir":"open","fermer":"close"};
+"Glossaire":"Glossary","Révision express":"Quick review","Quoi de neuf":"What's new","Tout voir":"See all","Mes fiches":"My cards","Les fiches marquées d'une étoile, gardées sur cet appareil. Pratique pour relire avant le raid.":"Cards you starred, saved on this device. Handy to reread before the raid.","Rechercher":"Search","Rechercher (Ctrl K)":"Search (Ctrl K)","Recherche rapide":"Quick search","Boss, mécanique, raid…":"Boss, mechanic, raid…","Échap":"Esc","Résultats":"Results","naviguer":"navigate","Entrée":"Enter","ouvrir":"open","fermer":"close"};
 if(EN){const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while((n=w.nextNode())){const t=n.nodeValue.trim();if(t&&ST[t])n.nodeValue=n.nodeValue.replace(t,ST[t])}
  document.querySelectorAll('[title],[aria-label],[placeholder]').forEach(el=>['title','aria-label','placeholder'].forEach(a=>{const v=el.getAttribute(a);if(v&&ST[v])el.setAttribute(a,ST[v])}));
  const lb=document.getElementById('langBtn');lb.innerHTML='FR/<b>EN</b>';lb.title='Lire en français';lb.setAttribute('aria-label','Lire en français');
@@ -508,10 +503,8 @@ document.getElementById('langBtn').addEventListener('click',()=>{try{localStorag
 let gcLast='';const GC=location.hostname==='kisytloa.github.io';
 const gcHit=()=>{if(!GC||!window.goatcounter||!window.goatcounter.count)return;const p=(EN?'/en/':'/')+(decodeURIComponent((location.hash||'').slice(1))||'accueil');if(p===gcLast)return;gcLast=p;try{window.goatcounter.count({path:p,title:document.title})}catch(e){}};
 if(GC){window.goatcounter={no_onload:true};const s=document.createElement('script');s.async=true;s.src='https://gc.zgo.at/count.js';s.setAttribute('data-goatcounter','https://kisytloa.goatcounter.com/count');s.setAttribute('data-goatcounter-settings','{"no_onload":true}');s.onload=gcHit;document.head.appendChild(s)}
-if(GC&&'serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
-let instEv=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();instEv=e;document.getElementById('instBtn').classList.add('on')});
-document.getElementById('instBtn').addEventListener('click',async()=>{if(!instEv)return;instEv.prompt();try{await instEv.userChoice}catch(e){}instEv=null;document.getElementById('instBtn').classList.remove('on')});
-addEventListener('appinstalled',()=>document.getElementById('instBtn').classList.remove('on'));
+if('serviceWorker' in navigator)navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister())).catch(()=>{});
+if(self.caches)caches.keys().then(ks=>ks.filter(k=>k.startsWith('grimoire-')).forEach(k=>caches.delete(k))).catch(()=>{});
 function run(CFG,DATA,QZ,GL){
 const RAIDS=CFG.raids;
 const SITE={},RAID={},BOSS={},FIGHTS={},FN={},STATES={},FX={},FRAID={};
