@@ -54,6 +54,10 @@ les fiches d'un nouveau raid qui parlent de « Draupnir » apparaissent donc seu
 - **Fiches lues** : une fiche ouverte est marquée « Lue » (`grimoire-lus`). Barre de progression dans l'onglet Fiches (avec « Remettre à zéro »), compteur sur l'accueil, filtre « Pas encore lues » sur la page Mécaniques.
 - **Clips** : champ `clips` de chaque fiche, chemins relatifs au guide du raid (`media/….mp4`, lus depuis `site` dans `data/raids.json`). Bouton « Voir le clip » sur l'image de la fiche, vitesse ×0,25 / ×0,5 / ×1 (gardée en mémoire), plusieurs clips possibles. Un fichier qui commence par `vid-` est crédité « vidéo Iruminati », les autres « clip guidemmo.com ».
 
+## Entraînement au Zikel
+
+Onglet « Entraînement Zikel » du raid Ludra (`#raid-ludra-zikel`), code dans `zikel.js`. Arène 3D (three.js r128 chargé depuis cdnjs à l'ouverture de l'onglet) avec mini-carte, ou vue du dessus seule. Timings et placements repris de l'entraîneur coréen de la chaîne YouTube 굳손 : 4 étapes (bande orange, explosion de la bande, explosion extérieure, 10 lasers depuis le bas, la gauche, la droite puis le haut), cercle sous les pieds en Difficile. ZQSD/WASD relatifs à la caméra, clic au sol, Maj pour le dash de 5 m, glisser pour tourner la caméra. Statistiques gardées dans le navigateur (`grimoire-zk-*`). Si la 3D ne peut pas s'afficher, la vue du dessus prend le relais.
+
 ## Compteur de visites
 
 GoatCounter (gratuit, sans cookies), actif uniquement sur kisytloa.github.io. Tableau de bord : https://kisytloa.goatcounter.com

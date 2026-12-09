@@ -278,6 +278,47 @@ mark{background:color-mix(in srgb,var(--gold) 40%,transparent);color:inherit;bor
 .score dl{margin:0;display:grid;grid-template-columns:1fr auto;gap:6px 12px;font-size:15px}
 .score dt{color:var(--mut)}.score dd{margin:0;font:600 15px var(--fm);text-align:right}
 .streak{font:600 15px var(--fb);color:var(--fire)}
+.zk{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:18px;align-items:start;margin-top:18px}
+.zk-stage{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:8px;min-width:0}
+.zk-view{position:relative;max-width:100%}
+.zk-view canvas{display:block;outline:none;border-radius:8px;touch-action:none}
+.zk-view canvas:focus-visible{box-shadow:0 0 0 1px rgba(212,168,90,.45)}
+#zk3{cursor:grab}#zk3:active{cursor:grabbing}#zkCv{cursor:crosshair}
+#zkCv.mini{position:absolute;top:8px;right:8px;pointer-events:none;border-radius:6px;box-shadow:0 2px 10px rgba(0,0,0,.5)}
+.zk-flash{position:absolute;inset:0;pointer-events:none;border-radius:8px;opacity:0;background:radial-gradient(ellipse at center,rgba(255,40,50,0) 45%,rgba(255,40,50,.55))}
+.zk-cam{position:absolute;left:8px;top:8px;font:600 13px var(--fb);color:var(--ink);background:rgba(15,13,20,.7);border:1px solid var(--line);border-radius:8px;padding:6px 10px;cursor:pointer}
+.zk-cam[hidden]{display:none}
+.zk-over{position:absolute;inset:0;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:24px;background:rgba(15,13,20,.78);border-radius:8px}
+.zk-over[hidden]{display:none}
+.zk-over b{font:700 clamp(22px,3vw,30px) var(--fd);color:var(--ink)}
+.zk-over>span{max-width:440px;color:var(--mut);font-size:15px;display:flex;flex-direction:column;gap:4px}
+.zk-h{color:#ff9d8f}.zk-h small{color:var(--mut)}
+.zk-dash{align-self:stretch;min-height:52px;border-radius:10px;font:700 16px var(--fb);color:#17120a;background:var(--gold);border:0;display:none;touch-action:none;user-select:none;-webkit-user-select:none}
+@media(pointer:coarse){.zk-dash:not([hidden]){display:block}}
+.zk-side{display:flex;flex-direction:column;gap:14px;background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:16px}
+.zk-side h4{margin:0 0 6px;font:600 13px var(--fb);color:var(--mut);text-transform:uppercase;letter-spacing:.06em}
+.zk-timer{font:500 14px var(--fm);color:var(--mut)}.zk-timer b{font-size:22px;color:var(--ink)}
+.zk-track{height:4px;background:var(--s2);border-radius:2px;margin-top:6px;overflow:hidden}.zk-track i{display:block;height:100%;width:0;background:var(--lud)}
+.zk-msg{margin:0;align-self:stretch;min-height:2.6em;padding:4px 6px 0;font-size:15px;color:var(--ink);text-align:center}
+.zk-ctl{display:flex;gap:8px}.zk-ctl .btn{flex:1}
+.zk-row{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px;color:var(--mut)}
+.zk-row .seg button{padding:6px 10px;min-height:34px}
+.zk-steps{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.zk-steps li{display:flex;justify-content:space-between;align-items:center;padding:7px 10px;border-radius:8px;border:1px solid var(--line);font-size:14px;color:var(--mut)}
+.zk-steps li small{color:var(--mut);opacity:.75;margin-left:4px}.zk-steps li b{color:#d9b8ff}
+.zk-steps li.on{border-color:var(--lud);color:var(--ink);background:rgba(163,92,255,.12)}
+.zk-steps li.ok{opacity:.55}
+.zk-stats{margin:0;font-size:14px;color:var(--mut)}.zk-stats b{color:var(--ink)}
+.zk-side details summary{cursor:pointer;font-size:14px;color:var(--mut)}
+.zk-keys{margin:8px 0 0;padding-left:18px;font-size:14px;color:var(--mut);display:grid;gap:4px}
+.zk-keys kbd,.zk-how kbd{font:500 12px var(--fm);background:var(--s2);border:1px solid var(--line);border-radius:4px;padding:1px 5px;color:var(--ink)}
+.zk-how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px;margin:16px 0 0;padding:0;list-style:none;counter-reset:z}
+.zk-how li{background:var(--s1);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px;color:var(--mut)}
+.zk-how li b{display:block;color:var(--ink);font-size:15px;margin-bottom:2px}
+.zk-how li b::before{counter-increment:z;content:counter(z)" · ";color:var(--lud)}
+.zk-cred{margin-top:14px;font-size:13px;color:var(--mut)}
+@media(max-width:900px){.zk{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.zk-stage{padding:4px}.zk-over{padding:14px;gap:6px}.zk-over>span{font-size:13px}.zk-msg{font-size:14px}}
 @media(max-width:900px){.player,.quiz{grid-template-columns:minmax(0,1fr)}.log{max-height:300px}}
 footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
 @media(max-width:600px){.rtabs a{padding:12px 9px 10px;font-size:14px}.top-dc{display:none}.top .in{row-gap:6px}.brand small{display:none}.hero{min-height:560px;padding-block:90px 48px}.hero>img{object-position:32% 30%}.hero::after{background:linear-gradient(180deg,rgba(10,14,30,.25),rgba(10,14,30,.62) 45%,var(--bg) 96%)}.top nav{order:3;flex-basis:100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.top nav a{white-space:nowrap;flex:0 0 auto;padding:6px 9px}.top nav{gap:2px;-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent);mask-image:linear-gradient(90deg,#000 90%,transparent)}.brand{font-size:17px;white-space:nowrap}.top .in{gap:10px}.brand{flex:1}}
@@ -466,6 +507,8 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
 
 
 
+<section class="band view" data-view="zikel" id="zikelView" hidden><div class="in" id="zkIn"></div></section>
+
 <section class="band view" data-view="mecaniques" id="mecas" hidden><div class="in">
   <h2>Toutes les mécaniques</h2>
   <div class="tools">
@@ -498,6 +541,7 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
 <dialog id="dlg" aria-labelledby="dTitle"><div id="dBody"></div><div id="gtPop" role="tooltip" hidden></div></dialog>
 <dialog id="cmdk" aria-label="Recherche rapide"><div class="ck-in"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><input id="ckQ" type="text" enterkeyhint="go" autocomplete="off" spellcheck="false" placeholder="Boss, mécanique, raid…" aria-label="Rechercher" aria-controls="ckList" role="combobox" aria-expanded="true"><kbd>Échap</kbd></div><div class="ck-list" id="ckList" role="listbox" aria-label="Résultats"></div><div class="ck-foot"><span><kbd>↑</kbd><kbd>↓</kbd>naviguer</span><span><kbd>Entrée</kbd>ouvrir</span><span><kbd>Échap</kbd>fermer</span></div></dialog>
 
+<script src="zikel.js"></script>
 <script>
 /* ===== langue ===== */
 const LANG=(()=>{let v=null;try{const q=new URLSearchParams(location.search).get('lang');if(q==='fr'||q==='en'){localStorage.setItem('grimoire-lang',q);return q}v=localStorage.getItem('grimoire-lang')}catch(e){}
@@ -813,12 +857,24 @@ document.addEventListener('click',e=>{const b=e.target.closest('.dc');if(!b)retu
 
 /* ===== pages ===== */
 const sortF=(a,b)=>order[a.boss]-order[b.boss]||(a.kind===b.kind?0:a.kind==='mech'?-1:1)||(Math.max(...hpNums(b),0)-Math.max(...hpNums(a),0));
-const TABS=[['boss',L('Boss et paliers','Bosses & thresholds')],['fiches',L('Fiches','Cards')],['combat',L('Combat','Fight')],['quiz','Quiz']];
+const TABS=[['boss',L('Boss et paliers','Bosses & thresholds')],['fiches',L('Fiches','Cards')],['combat',L('Combat','Fight')],['quiz','Quiz'],['zikel',L('Entraînement Zikel','Zikel drill'),'ludra']];
+const rTabs=r=>TABS.filter(x=>!x[2]||x[2]===r.id);
+let ZK=null;
+function zkOpen(){if(!ZK&&window.ZikelDrill){$('zkIn').innerHTML=`<h2>${L('Entraînement au Zikel','Zikel training')}</h2>
+ <p class="sub">${L("Ludra P2, vers 45 % : Ludra s'envole et lance 4 fois la même séquence, chaque fois dans une autre direction. Entraîne-toi à la faire sans prendre de dégâts, vue du dessus, Ludra en haut (12 h).","Ludra P2, around 45%: Ludra flies off and casts the same sequence 4 times, each time from another direction. Practise clearing it without taking damage, seen from above, Ludra at the top (12 o'clock).")}</p>
+ <ol class="zk-how"><li><b>${L('Bande orange','Orange band')}</b>${L("Une bande s'affiche puis disparaît. Retiens où elle était.","A band shows up then fades. Remember where it was.")}</li>
+ <li><b>${L('Elle explose','It blows')}</b>${L("Des éclairs violets la parcourent : sois dehors à ce moment-là.","Purple lightning runs along it: be outside at that moment.")}</li>
+ <li><b>${L("Tout l'extérieur explose","The whole outside blows")}</b>${L("Juste après, entre dans la bande : c'est le seul endroit sûr.","Right after, step into the band: it is the only safe spot.")}</li>
+ <li><b>${L('10 lasers','10 lasers')}</b>${L("Ils traversent l'arène en ligne. Place-toi entre deux rayons. Ordre : bas, gauche, droite, haut.","They sweep across the arena in a row. Stand between two beams. Order: bottom, left, right, top.")}</li></ol>
+ <div id="zkRoot"></div>
+ <p class="zk-cred">${L("Timings et placements repris de l'entraîneur coréen de la chaîne YouTube 굳손. En Difficile, un cercle te suit à chaque étape puis se fige : sors-en avant qu'il éclate.","Timings and positions taken from the Korean trainer by the 굳손 YouTube channel. In Hard mode, a circle follows you each step then locks: leave it before it bursts.")}</p>`;
+  ZK=ZikelDrill.mount($('zkRoot'),{EN})}
+ if(ZK)ZK.show(true)}
 function raidPage(r,tab){const ms=DATA.filter(d=>d.raid===r.id).sort(sortF);
  const head=`<section class="hero rhero" style="--c:${r.color}"><img src="${esc(r.cover)}" alt=""><div class="in"><p class="kick">Raid · ${esc(r.bosses.length)} ${L('boss',r.bosses.length>1?'bosses':'boss')}</p><h1>${esc(r.name)}</h1><p class="sub">${esc(r.desc)}</p>
  <div class="facts">${(r.facts||[]).map(f=>`<span>${esc(f)}</span>`).join('')}<span>${ms.length} ${L('fiches','cards')}</span></div>
  <div class="acts"><a class="go big" style="--c:${r.color}" href="${esc(r.site)}" target="_blank" rel="noopener">${L('Ouvrir le guide complet ↗','Open the full guide (French) ↗')}</a>${r.cheat?`<a class="go" style="--c:var(--gold)" href="${esc(r.cheat)}" target="_blank" rel="noopener">${L('Antisèche ↗','Cheat sheet (French) ↗')}</a>`:''}</div></div></section>
- <div class="rtabwrap" id="rtabs" style="--c:${r.color}"><nav class="rtabs in" aria-label="${L('Rubriques du raid','Raid sections')}">${TABS.map(([k,l])=>`<a href="#raid-${esc(r.id)}${k==='boss'?'':'-'+k}" class="${k===tab?'cur':''}"${k===tab?' aria-current="page"':''}>${l}</a>`).join('')}</nav></div>`;
+ <div class="rtabwrap" id="rtabs" style="--c:${r.color}"><nav class="rtabs in" aria-label="${L('Rubriques du raid','Raid sections')}">${rTabs(r).map(([k,l])=>`<a href="#raid-${esc(r.id)}${k==='boss'?'':'-'+k}" class="${k===tab?'cur':''}"${k===tab?' aria-current="page"':''}>${l}</a>`).join('')}</nav></div>`;
  if(tab==='boss')return head+`<section class="band"><div class="in"><h2>${L('Boss et paliers de PV','Bosses and HP thresholds')}</h2><p class="sub">${L('Chaque point est une mécanique déclenchée à ce pourcentage de PV. Cliquez sur un point ou un nom pour ouvrir la fiche.','Each dot is a mechanic triggered at that HP percentage. Click a dot or a name to open its card.')}</p>
  <div class="rgrp" style="--c:${r.color};margin-top:18px">${r.bosses.map(b=>rail(b.id,BOSS[b.id])).join('')}</div>
  <div class="fightacts">${(r.fights||[]).map(f=>`<button type="button" class="go" style="--c:${f.color}" data-fight="${esc(f.id)}">▶ ${L('Dérouler le combat : ','Play the fight: ')}${esc(f.name)}</button>`).join('')}</div></div></section>`;
@@ -852,12 +908,14 @@ function route(){let h=decodeURIComponent((location.hash||'').slice(1)),v=h,r=nu
  if(h.startsWith('glossaire-')){gTo=h.slice(10);h='glossaire'}let eb=null;if(h.startsWith('ecran-')&&BOSS[h.slice(6)]){eb=h.slice(6);h='ecran'}v=h;
  if(h==='combat'||h==='quiz'){location.replace('#raid-'+(FRAID[F.id]||RAIDS[0].id)+'-'+h);return}
  if(h.startsWith('raid-')){const rest=h.slice(5);r=RAIDS.slice().sort((a,b)=>b.id.length-a.id.length).find(x=>rest===x.id||rest.startsWith(x.id+'-'));
-  if(r){const t=rest.slice(r.id.length+1);tab=TABS.some(([k])=>k===t)?t:'boss';v='raid'}else v='accueil'}
+  if(r){const t=rest.slice(r.id.length+1);tab=rTabs(r).some(([k])=>k===t)?t:'boss';v='raid'}else v='accueil'}
  else if(!PAGES[h]&&!eb)v='accueil';
  if(eb){$('ecranView').innerHTML=ecranPage(eb);wakeOn()}else{wakeOff();if(document.fullscreenElement)try{document.exitFullscreen()}catch(x){}}
  document.querySelectorAll('.view').forEach(x=>x.hidden=!(x.dataset.view===v||(r&&x.dataset.view===tab)));
+ if(ZK&&tab!=='zikel')ZK.show(false);
  if(r){document.getElementById('raidView').innerHTML=raidPage(r,tab);
   if(tab==='combat'){if(FRAID[F.id]!==r.id)loadFight(r.fights[0].id);fightChips(r.id);document.querySelectorAll('#fightChips button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===F.id))}
+  if(tab==='zikel')zkOpen();
   if(tab==='quiz'&&Q.raid!==r.id){Q.raid=r.id;Q.pool=QZ.filter(q=>BOSS[q[0]]&&BOSS[q[0]][2]===r.id);qStart()}
   if(tab==='quiz'){quizRaid=r;if(QM==='rev'&&R.raid!==r.id)revStart();else if(QM==='rev')revRender();quizSubTxt()}}
  const key=r?'raid-'+r.id:eb?'raid-'+BOSS[eb][2]:v;document.querySelectorAll('#mainNav a[data-nav]').forEach(a=>a.classList.toggle('cur',a.dataset.nav===key));
@@ -887,7 +945,7 @@ const IDX=[];
 Object.entries(PAGES).forEach(([k,n])=>IDX.push({g:L('Pages','Pages'),t:n,s:'Grimoire Aion 2',h:'#'+k,c:'var(--gold)'}));
 RAIDS.forEach(r=>{IDX.push({g:'Raids',t:r.name,s:r.bosses.map(b=>b.name).join(' · '),h:'#raid-'+r.id,c:r.color,x:r.short+' '+TABS[0][1]});
  r.bosses.forEach(b=>IDX.push({g:'Boss',t:b.name,s:r.short+' · '+b.sub+' · '+L('toutes ses fiches','all its cards'),b:b.id,c:b.color,e:nF(r.id)?DATA.filter(d=>d.boss===b.id).length+' '+L('fiches','cards'):''}));
- TABS.slice(1).forEach(([k,l])=>IDX.push({g:'Raids',t:l+' · '+r.short,s:r.name,h:'#raid-'+r.id+'-'+k,c:r.color}))});
+ rTabs(r).slice(1).forEach(([k,l])=>IDX.push({g:'Raids',t:l+' · '+r.short,s:r.name,h:'#raid-'+r.id+'-'+k,c:r.color}))});
 GT.forEach(t=>IDX.push({g:L('Glossaire','Glossary'),t:t.name,s:t.def,h:'#glossaire-'+t.id,c:'var(--gold)',x:t.aka||'',body:(t.how||[]).join(' ')}));
 DATA.forEach(d=>{const b=BOSS[d.boss];IDX.push({g:L('Fiches','Cards'),t:d.n,s:(b[0].startsWith(RAID[d.raid])?'':RAID[d.raid]+' · ')+b[0]+' · '+(d.kind==='mech'?L('Mécanique','Mechanic'):d.k)+(d.hp?' · '+d.hp:''),i:d.i,c:b[1],e:d.hp||'',body:d.p.join(' ')+' '+(d.tip||'')+' '+(d.ol||[]).join(' ')})});
 IDX.forEach(o=>{o.nt=norm(o.t);o.ns=norm(o.s+' '+(o.x||''));o.nb=norm(o.body||'')});
