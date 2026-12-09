@@ -285,6 +285,14 @@ mark{background:color-mix(in srgb,var(--gold) 40%,transparent);color:inherit;bor
 .zk-view canvas:focus-visible{box-shadow:0 0 0 1px rgba(212,168,90,.45)}
 #zk3{cursor:grab}#zk3:active{cursor:grabbing}#zkCv{cursor:crosshair}
 #zkCv.mini{position:absolute;top:8px;right:8px;pointer-events:none;border-radius:6px;box-shadow:0 2px 10px rgba(0,0,0,.5)}
+.zk-hp{align-self:stretch;display:flex;align-items:center;gap:10px;padding:0 6px;font:600 13px var(--fb);color:var(--mut)}
+.zk-hp b{font:600 13px var(--fm);color:var(--ink);min-width:4.5em;text-align:right}
+.zk-hpbar{position:relative;flex:1;height:12px;background:#2a1418;border:1px solid #4a2a30;border-radius:3px;overflow:hidden}
+.zk-hpbar i,.zk-hpbar u{position:absolute;left:0;top:0;bottom:0;width:100%}
+.zk-hpbar u{background:#f2d7a0}
+.zk-hpbar i{background:linear-gradient(#5be38a,#2fa862);transition:width .12s}
+.zk-hp.low .zk-hpbar i{background:linear-gradient(#ffb04a,#d9771f)}
+.zk-hp.ko b{color:#ff8a7a}
 .zk-flash{position:absolute;inset:0;pointer-events:none;border-radius:8px;opacity:0;background:radial-gradient(ellipse at center,rgba(255,40,50,0) 45%,rgba(255,40,50,.55))}
 .zk-cam{position:absolute;left:8px;top:8px;font:600 13px var(--fb);color:var(--ink);background:rgba(15,13,20,.7);border:1px solid var(--line);border-radius:8px;padding:6px 10px;cursor:pointer}
 .zk-cam[hidden]{display:none}
@@ -865,7 +873,7 @@ function zkOpen(){if(!ZK&&window.ZikelDrill){$('zkIn').innerHTML=`<h2>${L('Entra
  <ol class="zk-how"><li><b>${L('Bande orange','Orange band')}</b>${L("Une bande s'affiche puis disparaît. Retiens où elle était.","A band shows up then fades. Remember where it was.")}</li>
  <li><b>${L('Elle explose','It blows')}</b>${L("Des éclairs violets la parcourent : sois dehors à ce moment-là.","Purple lightning runs along it: be outside at that moment.")}</li>
  <li><b>${L("Tout l'extérieur explose","The whole outside blows")}</b>${L("Juste après, entre dans la bande : c'est le seul endroit sûr.","Right after, step into the band: it is the only safe spot.")}</li>
- <li><b>${L('10 lasers','10 lasers')}</b>${L("Ils traversent l'arène en ligne. Place-toi entre deux rayons. Ordre : bas, gauche, droite, haut.","They sweep across the arena in a row. Stand between two beams. Order: bottom, left, right, top.")}</li></ol>
+ <li><b>${L('10 lasers','10 lasers')}</b>${L("Ils traversent l'arène en ligne. Place-toi entre deux rayons : un seul laser te tue. Ordre : bas, gauche, droite, haut.","They sweep across the arena in a row. Stand between two beams: a single laser kills you. Order: bottom, left, right, top.")}</li></ol>
  <div id="zkRoot"></div>
  <p class="zk-cred">${L("Timings et placements repris de l'entraîneur coréen de la chaîne YouTube 굳손. En Difficile, un cercle te suit à chaque étape puis se fige : sors-en avant qu'il éclate.","Timings and positions taken from the Korean trainer by the 굳손 YouTube channel. In Hard mode, a circle follows you each step then locks: leave it before it bursts.")}</p>`;
   ZK=ZikelDrill.mount($('zkRoot'),{EN})}

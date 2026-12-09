@@ -33,6 +33,7 @@ function mount(root,opt){
   const touch=matchMedia('(pointer:coarse)').matches;
   root.innerHTML=`<div class="zk">
   <div class="zk-stage" id="zkStage"><p class="zk-msg" id="zkMsg" aria-live="polite"></p>
+   <div class="zk-hp" id="zkHp" role="meter" aria-label="${L('Points de vie','Health')}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><span>${L('PV','HP')}</span><div class="zk-hpbar"><u id="zkHpG"></u><i id="zkHpF"></i></div><b id="zkHpT">100 %</b></div>
    <div class="zk-view" id="zkView">
     <canvas id="zk3" tabindex="0" aria-label="${L("Arène 3D. Ludra est au nord (12 h). Déplace-toi avec Z Q S D ou en cliquant au sol, fais glisser pour tourner la caméra.","3D arena. Ludra is north (12 o'clock). Move with W A S D or by clicking the ground, drag to turn the camera.")}" hidden></canvas>
     <canvas id="zkCv" tabindex="0" aria-label="${L("Arène vue du dessus. Ludra est en haut.","Arena seen from above. Ludra is at the top.")}"></canvas>
@@ -65,26 +66,30 @@ function mount(root,opt){
   let want3=ls('grimoire-zk-view')!=='top',no3=false;
   $('zkLoop').checked=ls('grimoire-zk-loop')==='1';$('zkPath').checked=ls('grimoire-zk-path')!=='0';$('zkLook').checked=ls('grimoire-zk-look')==='1';
   let stats={};try{stats=JSON.parse(ls('grimoire-zk-stats')||'{}')||{}}catch(e){stats={}}
-  let state='ready',t=0,last=0,player,goal=null,dash=null,face=Math.PI,walkPh=0,held=new Set(),hits=[],hitKeys=new Set(),circles=[],flash=0,again=0,active=false,raf=0;
+  let state='ready',t=0,last=0,player,goal=null,dash=null,face=Math.PI,walkPh=0,held=new Set(),hits=[],hitKeys=new Set(),circles=[],flash=0,again=0,active=false,raf=0,hp=100,ghost=100,dead=null;
+  const DMG={s:50,o:50,c:35,r:100};
   let camYaw=0,camTilt=.62,camDist=22,E=null;
   const v3=()=>want3&&!!E;
 
-  function reset(run){t=0;player={x:.5,y:.66};goal=null;dash=null;face=Math.PI;walkPh=0;held.clear();hits=[];hitKeys=new Set();circles=[];flash=0;camYaw=0;state=run?'run':'ready';last=performance.now();sync();frame()}
+  function reset(run){t=0;player={x:.5,y:.66};goal=null;dash=null;face=Math.PI;walkPh=0;held.clear();hits=[];hitKeys=new Set();circles=[];flash=0;hp=100;ghost=100;dead=null;camYaw=0;state=run?'run':'ready';last=performance.now();sync();frame()}
   function sync(){
     $('zkPlay').textContent=({ready:L('▶ Lancer','▶ Start'),run:L('Pause','Pause'),pause:L('▶ Reprendre','▶ Resume'),done:L('▶ Rejouer','▶ Play again')})[state];
     root.querySelectorAll('#zkMode button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===mode));
     root.querySelectorAll('#zkSpeed button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.v===speed));
     root.querySelectorAll('#zkViewSeg button').forEach(b=>{b.setAttribute('aria-pressed',(b.dataset.v==='3d')===want3);if(b.dataset.v==='3d'){b.disabled=no3;b.title=no3?L('La 3D ne peut pas s\'afficher sur cet appareil.','3D cannot be shown on this device.'):''}});
     const ov=$('zkOver');ov.hidden=state==='run';
-    if(state==='ready'){$('zkOverT').textContent='Zikel · Ludra P2';$('zkOverS').textContent=L("4 étapes. Reste hors de la bande quand elle explose, entre dedans avant l'explosion extérieure, puis passe entre les lasers.","4 steps. Stay out of the band when it blows, get inside before the outer blast, then slip between the lasers.");$('zkOverB').textContent=L('▶ Lancer','▶ Start')}
+    if(state==='ready'){$('zkOverT').textContent='Zikel · Ludra P2';$('zkOverS').textContent=L("4 étapes. Reste hors de la bande quand elle explose, entre dedans avant l'explosion extérieure, puis passe entre les lasers. Un seul laser te tue, chaque autre erreur coûte 50 % de tes PV (35 % pour le cercle).","4 steps. Stay out of the band when it blows, get inside before the outer blast, then slip between the lasers. A single laser kills you, every other mistake costs 50% of your HP (35% for the circle).");$('zkOverB').textContent=L('▶ Lancer','▶ Start')}
     else if(state==='pause'){$('zkOverT').textContent=L('Pause','Paused');$('zkOverS').textContent='';$('zkOverB').textContent=L('▶ Reprendre','▶ Resume')}
+    else if(state==='done'&&dead){$('zkOverT').textContent=L('Tu es mort','You died');
+      $('zkOverS').innerHTML=hits.map(h=>`<span class="zk-h">${h.label} <small>${h.t.toFixed(2)} s · ${h.d>=100?L('mortel','lethal'):'−'+h.d+' %'}</small></span>`).join('');$('zkOverB').textContent=L('▶ Réessayer','▶ Try again')}
     else if(state==='done'){$('zkOverT').textContent=hits.length?L(`${hits.length} touche${hits.length>1?'s':''}`,`${hits.length} hit${hits.length>1?'s':''}`):L('Sans dégât !','No damage!');
-      $('zkOverS').innerHTML=hits.length?hits.map(h=>`<span class="zk-h">${h.label} <small>${h.t.toFixed(2)} s</small></span>`).join(''):L('Les 4 étapes passées proprement.','All 4 steps cleared.');$('zkOverB').textContent=L('▶ Rejouer','▶ Play again')}
+      $('zkOverS').innerHTML=hits.length?hits.map(h=>`<span class="zk-h">${h.label} <small>${h.t.toFixed(2)} s · −${h.d} %</small></span>`).join('')+`<span>${L(`Survécu avec ${hp} % de PV.`,`Survived with ${hp}% HP.`)}</span>`:L('Les 4 étapes passées proprement.','All 4 steps cleared.');$('zkOverB').textContent=L('▶ Rejouer','▶ Play again')}
     const st=stats[mode]||{n:0,ok:0,streak:0,best:0};
     $('zkStats').innerHTML=`${L('Essais :','Runs:')} <b>${st.n}</b> · ${L('sans dégât :','clean:')} <b>${st.ok}</b> · ${L('série :','streak:')} <b>${st.streak}</b> · ${L('record :','best:')} <b>${st.best}</b> <small>(${mode==='hard'?L('difficile','hard'):'normal'})</small>`;
     $('zkDash').hidden=state!=='run';$('zkCam').hidden=!v3()||state!=='run';$('zkLookL').hidden=touch||!v3()}
   function msg(){
     if(state==='ready')return L('Lance quand tu es prêt. Tu peux aussi appuyer sur Espace.','Start when ready. You can also press Space.');
+    if(state==='done'&&dead)return L(`Mort : ${dead}.`,`Dead: ${dead}.`);
     if(state==='done')return hits.length?L('Regarde ce qui t\'a touché, puis rejoue.','Check what hit you, then try again.'):L('Parfait. Essaie en Difficile ou à vitesse ×1.','Perfect. Try Hard mode or ×1 speed.');
     const k=TL.show.reduce((a,s,i)=>t>=s-1.2?i:a,0);
     if(t<TL.show[0]-1.2)return L('Ludra s\'envole loin de l\'arène…','Ludra flies away from the arena…');
@@ -97,7 +102,7 @@ function mount(root,opt){
 
   /* ---------- simulation ---------- */
   const KEYS={KeyW:[0,-1],ArrowUp:[0,-1],KeyS:[0,1],ArrowDown:[0,1],KeyA:[-1,0],ArrowLeft:[-1,0],KeyD:[1,0],ArrowRight:[1,0]};
-  function hit(key,label){if(hitKeys.has(key))return;hitKeys.add(key);hits.push({label,t});flash=1}
+  function hit(key,label){if(hitKeys.has(key)||hp<=0)return;hitKeys.add(key);const d=DMG[key[0]];hits.push({label,t,d});flash=1;hp=Math.max(0,hp-d);if(!hp)dead=label}
   function intent(){let x=0,y=0;for(const k of held){const v=KEYS[k];x+=v[0];y+=v[1]}
     if((x||y)&&v3()){const c=Math.cos(camYaw),s=Math.sin(camYaw);return [x*c+y*s,-x*s+y*c]}
     if(!x&&!y&&goal)return [goal.x-player.x,goal.y-player.y];return [x,y]}
@@ -120,7 +125,7 @@ function mount(root,opt){
       if(prev<TL.strip[i]&&t>=TL.strip[i]&&ins)hit('s'+i,L(`Dans la bande quand elle explose (étape ${i+1})`,`Inside the band when it blew (step ${i+1})`));
       if(prev<TL.outside[i]&&t>=TL.outside[i]&&!ins)hit('o'+i,L(`Hors de la bande à l'explosion extérieure (étape ${i+1})`,`Outside the band at the outer blast (step ${i+1})`));
       for(let j=0;j<COUNT;j++){const r=ray(i,j,t);if(r&&Math.hypot(player.x-r.x,player.y-r.y)<CONTACT)hit('r'+i,L(`Lasers ${['du bas','de gauche','de droite','du haut'][i]} (étape ${i+1})`,`Lasers from the ${['bottom','left','right','top'][i]} (step ${i+1})`))}}
-    if(t>=END){state='done';held.clear();goal=null;const st=stats[mode]||{n:0,ok:0,streak:0,best:0};st.n++;if(!hits.length){st.ok++;st.streak++;st.best=Math.max(st.best,st.streak)}else st.streak=0;stats[mode]=st;ls('grimoire-zk-stats',JSON.stringify(stats));
+    if(hp<=0||t>=END){state='done';held.clear();goal=null;const st=stats[mode]||{n:0,ok:0,streak:0,best:0};st.n++;if(!hits.length){st.ok++;st.streak++;st.best=Math.max(st.best,st.streak)}else st.streak=0;stats[mode]=st;ls('grimoire-zk-stats',JSON.stringify(stats));
       again=$('zkLoop').checked?performance.now()+1600:0;unlock();sync()}}
   function loop(){cancelAnimationFrame(raf);last=performance.now();raf=requestAnimationFrame(function f(now){
     if(!active)return;
@@ -133,6 +138,7 @@ function mount(root,opt){
     draw();if(v3())render3((now||performance.now())/1000);
     $('zkTime').textContent=t.toFixed(2).padStart(5,'0');$('zkBar').style.width=(t/END*100)+'%';$('zkMsg').textContent=msg();
     $('zkFlash').style.opacity=flash.toFixed(3);
+    ghost=ghost>hp?Math.max(hp,ghost-.9):hp;$('zkHpF').style.width=hp+'%';$('zkHpG').style.width=ghost+'%';$('zkHpT').textContent=hp+' %';$('zkHp').setAttribute('aria-valuenow',hp);$('zkHp').className='zk-hp'+(hp<=0?' ko':hp<=50?' low':'');
     const k=state==='ready'?-1:TL.show.reduce((a,s,i)=>t>=s-1.2?i:a,0);root.querySelectorAll('#zkSteps li').forEach((li,i)=>{li.classList.toggle('on',i===k&&state!=='done');li.classList.toggle('ok',state!=='ready'&&(i<k||state==='done'))})}
 
   /* ---------- mise en page ---------- */
@@ -299,7 +305,7 @@ function mount(root,opt){
         else{const a=clamp(1-age/(c.fade-c.burst),0,1);o.base.visible=true;o.base.material.opacity=.4*a;o.ring.visible=true;o.ring.material.color.setHex(0xf6acff);o.ring.material.opacity=a;o.burst.visible=true;o.burst.material.opacity=.45*a}}
       else{o.ring.material.opacity=.95;o.base.material.opacity=.2}
       o.grp.visible=vis});
-    const px=W(player.x),pz=W(player.y);pl.position.set(px,0,pz);pl.rotation.y=face;
+    const px=W(player.x),pz=W(player.y);pl.position.set(px,dead?.25:0,pz);pl.rotation.set(0,face,dead?1.5:0);
     const moving=state==='run'&&(held.size||goal||dash),sw=moving?Math.sin(walkPh)*.55:0;legs[0].rotation.x=sw;legs[1].rotation.x=-sw;
     const red=flash>.1;pm.color.setHex(red?0xff6b5e:0x9dfce5);pm.emissive.setHex(red?0x6b1d1d:0x1d6b5e);
     goalM.visible=!!goal&&state==='run';if(goal)goalM.position.set(W(goal.x),.04,W(goal.y));

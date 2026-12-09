@@ -56,7 +56,7 @@ les fiches d'un nouveau raid qui parlent de « Draupnir » apparaissent donc seu
 
 ## Entraînement au Zikel
 
-Onglet « Entraînement Zikel » du raid Ludra (`#raid-ludra-zikel`), code dans `zikel.js`. Arène 3D (three.js r128 chargé depuis cdnjs à l'ouverture de l'onglet) avec mini-carte, ou vue du dessus seule. Timings et placements repris de l'entraîneur coréen de la chaîne YouTube 굳손 : 4 étapes (bande orange, explosion de la bande, explosion extérieure, 10 lasers depuis le bas, la gauche, la droite puis le haut), cercle sous les pieds en Difficile. ZQSD/WASD relatifs à la caméra, clic au sol, Maj pour le dash de 5 m, glisser pour tourner la caméra. Statistiques gardées dans le navigateur (`grimoire-zk-*`). Si la 3D ne peut pas s'afficher, la vue du dessus prend le relais.
+Onglet « Entraînement Zikel » du raid Ludra (`#raid-ludra-zikel`), code dans `zikel.js`. Arène 3D (three.js r128 chargé depuis cdnjs à l'ouverture de l'onglet) avec mini-carte, ou vue du dessus seule. Timings et placements repris de l'entraîneur coréen de la chaîne YouTube 굳손 : 4 étapes (bande orange, explosion de la bande, explosion extérieure, 10 lasers depuis le bas, la gauche, la droite puis le haut), cercle sous les pieds en Difficile. Barre de vie : un laser tue sur le coup, la bande ou l'explosion extérieure coûtent 50 % des PV, le cercle 35 % (valeurs dans `DMG`). ZQSD/WASD relatifs à la caméra, clic au sol, Maj pour le dash de 5 m, glisser pour tourner la caméra. Statistiques gardées dans le navigateur (`grimoire-zk-*`). Si la 3D ne peut pas s'afficher, la vue du dessus prend le relais.
 
 ## Compteur de visites
 
